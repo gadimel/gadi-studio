@@ -1,0 +1,86 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-17-tt-gmail-undo-send",
+ "intro": false,
+ "theme": "blue",
+ "music": {
+  "bpm": 108,
+  "progression": 3,
+  "semitones": 3
+ },
+ "cover": {
+  "title": "Sent it to the *wrong* person?",
+  "face": "wow",
+  "move": "jolt",
+  "emote": "surprised",
+  "badge": "GMAIL FIX"
+ },
+ "scenes": [
+  {
+   "kind": "talk",
+   "title": "You just hit send",
+   "say": [
+    {
+     "t": "Oh no! *Wrong* person!",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": "5",
+   "label": "seconds to undo in Gmail, unless you change it",
+   "source": "Google",
+   "say": [
+    {
+     "t": "You get *five* seconds to undo that.",
+     "emo": "firm"
+    },
+    {
+     "t": "Five! That's barely *enough* to panic.",
+     "emo": "playful"
+    }
+   ]
+  },
+  {
+   "kind": "media",
+   "title": "Gmail: Undo Send > 30",
+   "media": {
+    "source": "screen",
+    "url": "https://support.google.com/mail/answer/2645922?hl=en",
+    "device": "mobile",
+    "label": "support.google.com"
+   },
+   "say": [
+    {
+     "t": "So on your *computer*, open all settings.",
+     "emo": "neutral"
+    },
+    {
+     "t": "Find Undo Send, pick *thirty* seconds, and save.",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "headline": [
+    "30 seconds",
+    "to change",
+    "your mind"
+   ],
+   "stamp": "SAVED",
+   "say": [
+    {
+     "t": "Now you can *breathe* a little.",
+     "emo": "warm"
+    },
+    {
+     "t": "Because one day you'll hit send, and *notice* the name.",
+     "emo": "thinking"
+    }
+   ]
+  }
+ ]
+}

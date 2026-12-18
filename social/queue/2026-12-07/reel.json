@@ -1,0 +1,30 @@
+{
+  "type": "reel",
+  "slug": "2026-12-07-notification-boxes",
+  "intro_style": "drop",
+  "intro": [
+    {"t": "Hey! Phone in your hand?", "emo": "playful", "pause_after": 0.4},
+    {"t": "Perfect. I'm *Gadi*!", "emo": "excited"}
+  ],
+  "cover": {"title": "Tame your phone's *notifications*", "face": "wow", "move": "point", "emote": "surprised", "badge": "3 BOXES"},
+  "scenes": [
+    {"kind": "hook", "headline": ["Your phone", "buzzes", "all day?"], "stamp": "PING",
+     "say": [{"t": "Does your phone *buzz* all day long?", "emo": "surprised"},
+             {"t": "Sort every app into one of *three* boxes.", "emo": "playful"}],
+     "bubbles": [{"who": "you", "text": "Someone liked your post!", "verdict": "bad", "at": 0.3}]},
+    {"kind": "tip", "n": "01", "title": "Keep",
+     "say": [{"t": "Box one. *Keep*.", "emo": "excited"},
+             {"t": "Real people who need you fast, like family or your boss.", "emo": "warm"}],
+     "bubbles": [{"who": "you", "text": "Mom: call me when you can", "verdict": "good", "at": 0.4}]},
+    {"kind": "tip", "n": "02", "title": "Batch",
+     "say": [{"t": "Box two. *Batch*.", "emo": "firm"},
+             {"t": "Email and group chats. Check them a few times a day, on *purpose*.", "emo": "neutral"}]},
+    {"kind": "tip", "n": "03", "title": "Silence",
+     "say": [{"t": "Box three. *Silence*.", "emo": "firm"},
+             {"t": "Games, shopping and social likes. Turn those alerts off. You won't *miss* them!", "emo": "playful"}],
+     "bubbles": [{"who": "you", "text": "Flash sale ends soon!", "verdict": "bad", "at": 0.35}]},
+    {"kind": "outro", "title": "Free 7-day plan", "button": "Free e-book on gadimel.com",
+     "say": [{"t": "Want the full seven-day plan? Grab the *free* e-book. Just search Gadimel.", "emo": "warm"},
+             {"t": "See you tomorrow!", "emo": "excited"}]}
+  ]
+}

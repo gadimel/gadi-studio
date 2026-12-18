@@ -1,0 +1,10 @@
+{"type": "carousel", "slug": "2026-12-07-week-in-tech",
+ "slides": [
+  {"kind": "cover", "eyebrow": "Week in tech", "title": "You missed these 5 tech stories", "body": "One swipe, the whole week. Save it for later.", "image": "uploads/news/gemini-4-live-translate-ai.jpg"},
+  {"kind": "story", "eyebrow": "AI agents", "title": "ChatGPT Dots go worldwide", "body": "OpenAI's always-on agents are rolling out to Plus subscribers, now including the EU, UK and Switzerland, at no extra charge.", "image": "uploads/news/chatgpt-dots-plus-worldwide-ai.jpg"},
+  {"kind": "story", "eyebrow": "Translation", "title": "Gemini 4 Live Translate gets faster", "body": "Google says spoken translations now start in under two seconds, in more than 70 languages, in Google Translate and Google Meet.", "image": "uploads/news/gemini-4-live-translate-ai.jpg"},
+  {"kind": "story", "eyebrow": "Web security", "title": "Chrome sets a March 2027 deadline", "body": "From March 15, 2027, sites whose certificate chain uses P-256 CA keys will show a full-page warning. Site owners: check your chain.", "image": "uploads/news/chrome-p256-certificate-distrust-ai.jpg"},
+  {"kind": "story", "eyebrow": "Encryption", "title": "OpenAI and Anthropic speed up post-quantum plans", "body": "Both say unreleased AI models surfaced weaknesses in some cryptography. They now aim to finish their post-quantum move in the first half of 2027.", "image": "uploads/news/openai-anthropic-post-quantum-cryptography-ai.jpg"},
+  {"kind": "story", "eyebrow": "Cybersecurity", "title": "FBI warns of AI-automated attacks", "body": "A December 5 FBI alert says attackers use autonomous AI frameworks against US agencies and infrastructure, with humans still directing them.", "image": "uploads/news/fbi-ai-cyberattack-warning-ai.jpg"},
+  {"kind": "cta", "title": "Read the full stories, free", "body": "Every story is sourced and explained on gadimel.com/news.", "button": "Link in bio"}
+ ]}

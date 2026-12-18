@@ -1,0 +1,132 @@
+{
+  "type": "reel",
+  "slug": "2026-12-13-tired-screen-eyes",
+  "intro_style": "flyin",
+  "intro": [
+    {
+      "t": "Hey, screen friend!",
+      "emo": "playful",
+      "pause_after": 0.4
+    },
+    {
+      "t": "I'm *Gadi*!",
+      "emo": "excited"
+    }
+  ],
+  "cover": {
+    "title": "Tired *eyes* after screens?",
+    "face": "wow",
+    "move": "point",
+    "emote": "surprised",
+    "badge": "3 FIXES"
+  },
+  "scenes": [
+    {
+      "kind": "hook",
+      "headline": [
+        "Tired eyes",
+        "by 3 PM?",
+        "3 fixes"
+      ],
+      "stamp": "TIRED",
+      "say": [
+        {
+          "t": "Long screen days leave your eyes *tired*.",
+          "emo": "firm"
+        },
+        {
+          "t": "Here are *three* fixes you can try today.",
+          "emo": "playful"
+        }
+      ],
+      "bubbles": [
+        {
+          "who": "you",
+          "text": "my eyes feel gritty",
+          "verdict": "bad",
+          "at": 0.25
+        }
+      ]
+    },
+    {
+      "kind": "tip",
+      "n": "01",
+      "title": "Look far away",
+      "say": [
+        {
+          "t": "Number one. Every twenty minutes, look at something *far* away.",
+          "emo": "excited"
+        },
+        {
+          "t": "Hold it for twenty seconds. A window is perfect.",
+          "emo": "warm"
+        }
+      ],
+      "bubbles": [
+        {
+          "who": "you",
+          "text": "Every 20 min: look 6 m away for 20 s",
+          "verdict": "good",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "kind": "tip",
+      "n": "02",
+      "title": "Arm's length",
+      "say": [
+        {
+          "t": "Number two. Move your screen about an arm's *length* away.",
+          "emo": "firm"
+        },
+        {
+          "t": "The *top* should sit at, or just below, your eyes.",
+          "emo": "warm"
+        }
+      ],
+      "bubbles": [
+        {
+          "who": "you",
+          "text": "Screen 50-70 cm away, top at eye level",
+          "verdict": "good",
+          "at": 0.45
+        }
+      ]
+    },
+    {
+      "kind": "tip",
+      "n": "03",
+      "title": "Blink all the way",
+      "say": [
+        {
+          "t": "Number three. Blink all the way.",
+          "emo": "excited"
+        },
+        {
+          "t": "On screens, we do more *half* blinks, and our eyes dry out.",
+          "emo": "thinking"
+        }
+      ],
+      "bubbles": [
+        {
+          "who": "you",
+          "text": "Close fully, open, repeat a few times",
+          "verdict": "good",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "title": "One smart habit every day",
+      "button": "Follow @gadimel.co",
+      "say": [
+        {
+          "t": "Save this for your next long *screen* day. See you tomorrow!",
+          "emo": "warm"
+        }
+      ]
+    }
+  ]
+}

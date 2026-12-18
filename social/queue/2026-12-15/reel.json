@@ -1,0 +1,107 @@
+{
+ "type": "reel",
+ "platform": "instagram",
+ "slug": "2026-12-15-forgetting-curve",
+ "intro": false,
+ "theme": "teal",
+ "music": {
+  "bpm": 100,
+  "progression": 3,
+  "semitones": 1
+ },
+ "cover": {
+  "title": "The *70%* memory myth",
+  "face": "wow",
+  "move": "point",
+  "emote": "surprised",
+  "badge": "MYTH"
+ },
+ "scenes": [
+  {
+   "kind": "myth",
+   "myth": "You forget 70% in a day",
+   "fact": "A day later, relearning took a third less work",
+   "at": 0.55,
+   "say": [
+    {
+     "t": "You forget *seventy* percent in a day? Nope.",
+     "emo": "firm"
+    },
+    {
+     "t": "The original study measured something else.",
+     "emo": "thinking"
+    }
+   ]
+  },
+  {
+   "kind": "media",
+   "title": "The first forgetting curve",
+   "gadi": "right",
+   "media": {
+    "source": "stock",
+    "query": "student studying notes at desk close up",
+    "kind": "video"
+   },
+   "say": [
+    {
+     "t": "In eighteen eighty-five, one researcher timed how fast he could *relearn* old lists.",
+     "emo": "neutral"
+    },
+    {
+     "t": "One day later, it took about a *third* less work.",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "left": {
+    "label": "First hours",
+    "text": "Steep drop"
+   },
+   "right": {
+    "label": "After day one",
+    "text": "Slow, gentle slope"
+   },
+   "at": 0.5,
+   "say": [
+    {
+     "t": "Most of the *forgetting* happens in the first few hours.",
+     "emo": "thinking"
+    },
+    {
+     "t": "After that, the curve gets much flatter.",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "title": "Try this tonight",
+   "say": [
+    {
+     "t": "So quiz *yourself* tonight, with your notes closed.",
+     "emo": "excited"
+    },
+    {
+     "t": "Then quiz again in two or three days.",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "headline": [
+    "Quiz,",
+    "don't reread"
+   ],
+   "stamp": "SAVE",
+   "say": [
+    {
+     "t": "A quick *test* beats reading it again. Save this for your next exam!",
+     "emo": "playful"
+    }
+   ]
+  }
+ ]
+}

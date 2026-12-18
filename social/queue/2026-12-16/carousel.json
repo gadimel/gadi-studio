@@ -1,0 +1,56 @@
+{
+ "type": "carousel",
+ "slug": "2026-12-16-text-codes-vs-app",
+ "slides": [
+  {
+   "kind": "cover",
+   "eyebrow": "Account security",
+   "title": "Still logging in with text codes?",
+   "body": "Three login checks, ranked from okay to best.",
+   "image": "uploads/articles/authenticator-app-vs-sms-ai.jpg"
+  },
+  {
+   "kind": "tip",
+   "n": "01",
+   "title": "Text codes: better than nothing",
+   "body": "Weak spot: your number. If a scammer gets your carrier to move it to their SIM, your codes go with it."
+  },
+  {
+   "kind": "story",
+   "eyebrow": "The evidence",
+   "title": "Great against bots, weaker against people",
+   "body": "In Google's 2019 study, text codes stopped every automated bot, but only 76% of targeted attacks.",
+   "image": "uploads/articles/authenticator-app-vs-sms-chart-2.png"
+  },
+  {
+   "kind": "tip",
+   "n": "02",
+   "title": "Authenticator app: your everyday default",
+   "body": "The code is made on your phone, so moving your number won't expose it. It works with no signal, too."
+  },
+  {
+   "kind": "tip",
+   "n": "03",
+   "title": "Passkey: pick it when you can",
+   "body": "There's no code to steal. It only answers the real website, so a fake login page gets nothing."
+  },
+  {
+   "kind": "tip",
+   "n": "!",
+   "title": "A fake page can steal any code",
+   "body": "Text or app, both can be phished. Open important sites from a bookmark, and never read a code to a caller."
+  },
+  {
+   "kind": "tip",
+   "n": "+",
+   "title": "Before you switch, save backup codes",
+   "body": "Lost phone? They let you back in. Keep them somewhere other than your phone, then remove text codes if the site allows it."
+  },
+  {
+   "kind": "cta",
+   "title": "Lock down your accounts in one afternoon",
+   "body": "Our free e-book walks you through it, starting with your main email.",
+   "button": "Link in bio"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+  "type": "reel",
+  "slug": "2026-12-10-battery-real-enemy",
+  "intro_style": "pop",
+  "intro": [
+    {
+      "t": "Hey, low battery friend!",
+      "emo": "playful",
+      "pause_after": 0.4
+    },
+    {
+      "t": "I'm *Gadi*!",
+      "emo": "excited"
+    }
+  ],
+  "cover": {
+    "title": "Your battery's real *enemy*",
+    "face": "wow",
+    "move": "point",
+    "emote": "surprised",
+    "badge": "3 HABITS"
+  },
+  "scenes": [
+    {
+      "kind": "hook",
+      "headline": [
+        "Battery's",
+        "worst enemy?",
+        "Not the charger"
+      ],
+      "stamp": "MYTH",
+      "say": [
+        {
+          "t": "The *charger* isn't your battery's worst enemy.",
+          "emo": "firm"
+        },
+        {
+          "t": "Here's what is.",
+          "emo": "playful"
+        }
+      ],
+      "bubbles": [
+        {
+          "who": "you",
+          "text": "my charger is ruining my battery",
+          "verdict": "bad",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "kind": "tip",
+      "n": "01",
+      "title": "Overnight is fine",
+      "say": [
+        {
+          "t": "Number one. Charging *overnight* is fine.",
+          "emo": "excited"
+        },
+        {
+          "t": "Keep smart charging on. It waits at *eighty* percent, then finishes before you wake up.",
+          "emo": "warm"
+        }
+      ],
+      "bubbles": [
+        {
+          "who": "you",
+          "text": "Optimized Charging: ON",
+          "verdict": "good",
+          "at": 0.55
+        }
+      ]
+    },
+    {
+      "kind": "tip",
+      "n": "02",
+      "title": "Skip the zero",
+      "say": [
+        {
+          "t": "Number two. No need to wait for *zero* percent.",
+          "emo": "firm"
+        },
+        {
+          "t": "Top up whenever you like. Short top-ups are totally fine.",
+          "emo": "playful"
+        }
+      ],
+      "bubbles": [
+        {
+          "who": "you",
+          "text": "Wait for 0% before charging",
+          "verdict": "bad",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "kind": "tip",
+      "n": "03",
+      "title": "Heat is the enemy",
+      "say": [
+        {
+          "t": "Number three. The real enemy is *heat*.",
+          "emo": "surprised"
+        },
+        {
+          "t": "So don't charge it under your pillow, or on a hot car dashboard.",
+          "emo": "firm"
+        }
+      ],
+      "bubbles": [
+        {
+          "who": "you",
+          "text": "Charging under my pillow",
+          "verdict": "bad",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "title": "One smart habit every day",
+      "button": "Follow @gadimel.co",
+      "say": [
+        {
+          "t": "Keep it *cool*, and save this for later. See you tomorrow!",
+          "emo": "warm"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "tiktok": {
+  "title": "AI homework help: hints or answers?",
+  "text": "Nearly 1,000 high school students took part in the study. Try this prompt: \"Don't solve it. Give me one hint.\" More study habits: search Gadimel.\n#studytips #aiforstudents #mathhelp #examprep"
+ },
+ "instagram_carousel": "Authenticator app or text codes? Both beat a password alone, but one is much harder to steal.\n\nText codes follow your phone number, and a number can be moved.\nApp codes are made on your phone.\nPasskeys have no code at all, so start there if a site offers one.\n\nSave this for the next time you open your security settings 🔐\n\nOur e-book Lock Down Your Accounts is free to read on gadimel.com (link in bio). @gadimel.co shares one smart habit a day.\n\n#twofactorauthentication #cybersecuritytips #onlinesafety #passkeys #techtips",
+ "instagram_story_link": "https://gadimel.com/articles/authenticator-app-vs-sms",
+ "x": [
+  "The new Health Age score gets the headlines, but iOS 27.3 also fixes 137 security flaws, by one count. One bug could have let an app record what you type in other apps.\nUpdate your iPhone today.\nhttps://gadimel.com/news/ios-27-3",
+  [
+   "Your text-message login codes have a weak spot: your phone number. If a scammer talks your carrier into moving it to their SIM, the codes go to them.\n\nHere's what to use instead, account by account 🧵",
+   "1. An authenticator app makes the code on your phone, so there's no text to redirect.\n\nIn a 2023 Microsoft study of accounts with leaked passwords, text codes failed 1.66% of the time and app codes 0.99%. Both beat a password alone by a mile.",
+   "2. Neither one stops a convincing fake login page. Type the code there and an attacker can use it within seconds.\n\nA passkey can: it only answers the real website. Use one for your main email first, since that inbox can reset your other passwords.",
+   "3. Before you switch, save your backup codes somewhere other than your phone.\n\nThen check whether text codes are still on as a fallback. If they are, the weaker door is still open.",
+   "Short version: passkey if offered, app if not, text codes if that's all there is.\n\nFull comparison, with every source:\nhttps://gadimel.com/articles/authenticator-app-vs-sms"
+  ]
+ ]
+}

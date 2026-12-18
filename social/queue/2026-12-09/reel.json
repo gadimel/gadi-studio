@@ -1,0 +1,120 @@
+{
+  "type": "reel",
+  "slug": "2026-12-09-passkey-myths",
+  "intro_style": "slide",
+  "intro": [
+    {
+      "t": "Wait, quick one!",
+      "emo": "playful",
+      "pause_after": 0.3
+    },
+    {
+      "t": "I'm *Gadi*!",
+      "emo": "excited"
+    }
+  ],
+  "cover": {
+    "title": "3 passkey *myths*, busted",
+    "face": "wow",
+    "move": "point",
+    "emote": "surprised",
+    "badge": "MYTH VS FACT"
+  },
+  "scenes": [
+    {
+      "kind": "hook",
+      "headline": [
+        "Passkeys:",
+        "3 myths",
+        "busted"
+      ],
+      "stamp": "MYTH",
+      "say": [
+        {
+          "t": "Still using *passwords*? Let's bust three passkey myths.",
+          "emo": "playful"
+        }
+      ],
+      "bubbles": [
+        {
+          "who": "you",
+          "text": "password123",
+          "verdict": "bad",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "kind": "tip",
+      "n": "01",
+      "title": "Just a new password?",
+      "say": [
+        {
+          "t": "Myth one. It's just a *new* password.",
+          "emo": "firm"
+        },
+        {
+          "t": "Nope! Nothing *secret* is stored on the site. Your fingerprint or face unlocks it, right on your phone.",
+          "emo": "excited"
+        }
+      ],
+      "bubbles": [
+        {
+          "who": "you",
+          "text": "Unlock with fingerprint",
+          "verdict": "good",
+          "at": 0.6
+        }
+      ]
+    },
+    {
+      "kind": "tip",
+      "n": "02",
+      "title": "Fake sites can steal it?",
+      "say": [
+        {
+          "t": "Myth two. *Fake* sites can steal it.",
+          "emo": "surprised"
+        },
+        {
+          "t": "Nope! A passkey only works on the *real* site. Fake login pages get nothing.",
+          "emo": "firm"
+        }
+      ],
+      "bubbles": [
+        {
+          "who": "you",
+          "text": "Verify your account here!",
+          "verdict": "bad",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "kind": "tip",
+      "n": "03",
+      "title": "Lost phone, lost account?",
+      "say": [
+        {
+          "t": "Myth three. Lose your *phone*, lose your account.",
+          "emo": "thinking"
+        },
+        {
+          "t": "Nope! Most passkeys are *saved* in an encrypted backup, so they come back on your new phone.",
+          "emo": "warm"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "title": "One smart habit every day",
+      "button": "Follow @gadimel.co",
+      "say": [
+        {
+          "t": "Set one up for your main *email* today. See you tomorrow!",
+          "emo": "warm"
+        }
+      ]
+    }
+  ]
+}

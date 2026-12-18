@@ -1,0 +1,9 @@
+Sound effects in this folder come from Kenney's audio packs (www.kenney.nl):
+  - Interface Sounds (1.0), Impact Sounds (1.0), Sci-Fi Sounds (1.0), UI SFX Set
+
+License: Creative Commons Zero (CC0) — http://creativecommons.org/publicdomain/zero/1.0/
+Free to use in personal, educational and commercial projects. Credit is not required,
+but we thank Kenney (www.kenney.nl).
+
+The files were trimmed, faded and level-matched by scripts in this repo; see
+scripts/social/sfx/README.md for which original file each role/variant came from.

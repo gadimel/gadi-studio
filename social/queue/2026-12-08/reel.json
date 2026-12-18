@@ -1,0 +1,30 @@
+{
+  "type": "reel",
+  "slug": "2026-12-08-ai-asks-first",
+  "intro_style": "zoom",
+  "intro": [
+    {"t": "Hey, hold on!", "emo": "playful", "pause_after": 0.3},
+    {"t": "I'm *Gadi*!", "emo": "excited"}
+  ],
+  "cover": {"title": "Make AI ask *you* first", "face": "wink", "move": "point", "emote": "playful", "badge": "1-LINE FIX"},
+  "scenes": [
+    {"kind": "hook", "headline": ["One line", "fixes", "AI answers"], "stamp": "FIX",
+     "say": [{"t": "Before: write my cover letter. Super *generic*.", "emo": "firm"},
+             {"t": "After: one extra line, and it sounds like *you*!", "emo": "excited"}],
+     "bubbles": [{"who": "you", "text": "Write my cover letter", "verdict": "bad", "at": 0.2},
+                 {"who": "you", "text": "...Ask me 5 questions first.", "verdict": "good", "at": 0.7}]},
+    {"kind": "tip", "n": "01", "title": "Ask me first",
+     "say": [{"t": "Step one. End your prompt with this: ask me *five* questions first.", "emo": "excited"},
+             {"t": "Now it stops guessing.", "emo": "warm"}],
+     "bubbles": [{"who": "you", "text": "Ask me 5 questions first.", "verdict": "good", "at": 0.45}]},
+    {"kind": "tip", "n": "02", "title": "Answer in notes",
+     "say": [{"t": "Step two. Answer in quick *notes*.", "emo": "firm"},
+             {"t": "No perfect sentences needed. Your real details do the work.", "emo": "playful"}]},
+    {"kind": "tip", "n": "03", "title": "Ask what's missing",
+     "say": [{"t": "Step three. Read the draft. Then ask what's still *missing*.", "emo": "thinking"},
+             {"t": "Fix those parts, and you're done.", "emo": "warm"}],
+     "bubbles": [{"who": "you", "text": "What's still missing?", "verdict": "good", "at": 0.4}]},
+    {"kind": "outro", "title": "One smart habit every day", "button": "Follow @gadimel.co",
+     "say": [{"t": "Try it on your next email. Save this, and see you *tomorrow*!", "emo": "warm"}]}
+  ]
+}

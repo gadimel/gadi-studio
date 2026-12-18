@@ -1,0 +1,1413 @@
+{
+ "posts": [
+  {
+   "date": "2026-12-06",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "smart tech habits",
+   "hook": "question",
+   "topic": "ai-chat-privacy teaser",
+   "intro_greeting": null,
+   "buffer_id": "6b1460f3b4760ec00e08fa0b",
+   "dueAt": "2026-12-06T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-06",
+   "channel": "instagram",
+   "type": "reel",
+   "pillar": "smart tech habits",
+   "hook": "stop doing X",
+   "topic": "ai-chat-privacy",
+   "intro_greeting": "Shh, come closer! / It's Gadi, and this one stays between us.",
+   "buffer_id": "6b1460f31835e1e9e9d8fcf5",
+   "dueAt": "2026-12-06T20:00:00+04:00"
+  },
+  {
+   "date": "2026-12-06",
+   "channel": "x",
+   "type": "post",
+   "pillar": "career & online income",
+   "hook": "surprising number",
+   "topic": "wef-future-of-jobs-report-2027",
+   "intro_greeting": null,
+   "buffer_id": "6b1460f46f7991d6c5d3cac1",
+   "dueAt": "2026-12-06T12:00:00+04:00"
+  },
+  {
+   "date": "2026-12-07",
+   "channel": "tiktok",
+   "type": "video",
+   "pillar": "Gadimel e-books",
+   "hook": "question",
+   "topic": "notification-boxes",
+   "intro_greeting": "Hey! Phone in your hand? / Perfect. I'm Gadi!",
+   "buffer_id": "6b153f16917a597febb22817",
+   "dueAt": "2026-12-07T21:00:00+04:00"
+  },
+  {
+   "date": "2026-12-07",
+   "channel": "instagram",
+   "type": "carousel",
+   "pillar": "tech & science news",
+   "hook": "bold claim",
+   "topic": "week-in-tech",
+   "intro_greeting": null,
+   "buffer_id": "6b153f176f7991d6c538c968",
+   "dueAt": "2026-12-07T13:00:00+04:00"
+  },
+  {
+   "date": "2026-12-07",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "Gadimel e-books",
+   "hook": "question",
+   "topic": "tame-your-notifications e-book highlight",
+   "intro_greeting": null,
+   "buffer_id": "6b153f181835e1e9e93ee7a5",
+   "dueAt": "2026-12-07T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-07",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "hook": "surprising number",
+   "topic": "chrome-p256-certificate-distrust",
+   "intro_greeting": null,
+   "buffer_id": "6b153f188f3fff7d72e3eaa1",
+   "dueAt": "2026-12-07T09:30:00+04:00"
+  },
+  {
+   "date": "2026-12-07",
+   "channel": "x",
+   "type": "post",
+   "pillar": "career & online income",
+   "hook": "myth vs fact",
+   "topic": "how-to-get-your-first-freelance-client",
+   "intro_greeting": null,
+   "buffer_id": "6b153f18917a597febb228b5",
+   "dueAt": "2026-12-07T18:30:00+04:00"
+  },
+  {
+   "date": "2026-12-08",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "hook": "question",
+   "topic": "stepstone-survey-workers-ask-ai",
+   "intro_greeting": null,
+   "buffer_id": "6b1691800215682ff0b35433",
+   "dueAt": "2026-12-08T09:30:00+04:00"
+  },
+  {
+   "date": "2026-12-08",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "smart tech habits",
+   "hook": "bold claim",
+   "topic": "ai-asks-first teaser",
+   "intro_greeting": null,
+   "buffer_id": "6b16917f3564661f451cd381",
+   "dueAt": "2026-12-08T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-08",
+   "channel": "x",
+   "type": "post",
+   "pillar": "smart tech habits",
+   "hook": "bold claim",
+   "topic": "how-to-stop-procrastinating",
+   "intro_greeting": null,
+   "buffer_id": "6b1691800215682ff0b35471",
+   "dueAt": "2026-12-08T18:30:00+04:00"
+  },
+  {
+   "date": "2026-12-08",
+   "channel": "instagram",
+   "type": "reel",
+   "pillar": "smart tech habits",
+   "hook": "before/after",
+   "topic": "ai-asks-first (end prompt with 'ask me 5 questions first')",
+   "intro_greeting": "Hey, hold on! / I'm Gadi!",
+   "buffer_id": "6b16917f7efd394917f3b37b",
+   "dueAt": "2026-12-08T20:00:00+04:00"
+  },
+  {
+   "date": "2026-12-08",
+   "channel": "tiktok",
+   "type": "video",
+   "pillar": "smart tech habits",
+   "hook": "before/after",
+   "topic": "ai-asks-first (end prompt with 'ask me 5 questions first')",
+   "intro_greeting": "Hey, hold on! / I'm Gadi!",
+   "buffer_id": "6b16917e7fdb9995a0815185",
+   "dueAt": "2026-12-08T21:00:00+04:00"
+  },
+  {
+   "date": "2026-12-09",
+   "channel": "tiktok",
+   "type": "video",
+   "pillar": "smart tech habits",
+   "hook": "myth vs fact",
+   "topic": "passkey-myths",
+   "intro_greeting": "Wait, quick one! / I'm Gadi!",
+   "buffer_id": "6b17e3248962363c2501aad3",
+   "dueAt": "2026-12-09T21:00:00+04:00"
+  },
+  {
+   "date": "2026-12-09",
+   "channel": "instagram",
+   "type": "carousel",
+   "pillar": "career & online income",
+   "hook": "surprising number",
+   "topic": "side-hustle-real-numbers",
+   "intro_greeting": null,
+   "buffer_id": "6b17e03707c0aaa851d63564",
+   "dueAt": "2026-12-09T13:00:00+04:00"
+  },
+  {
+   "date": "2026-12-09",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "career & online income",
+   "hook": "surprising number",
+   "topic": "side-hustle-real-numbers teaser",
+   "intro_greeting": null,
+   "buffer_id": "6b17e0388962363c250032ac",
+   "dueAt": "2026-12-09T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-09",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "hook": "surprising number",
+   "topic": "doordash-data-breach",
+   "intro_greeting": null,
+   "buffer_id": "6b17e0382ad9763be733bb99",
+   "dueAt": "2026-12-09T09:30:00+04:00"
+  },
+  {
+   "date": "2026-12-09",
+   "channel": "x",
+   "type": "thread",
+   "pillar": "smart tech habits",
+   "hook": "question",
+   "topic": "do-power-naps-work",
+   "intro_greeting": null,
+   "buffer_id": "6b17e0398962363c2500337d",
+   "dueAt": "2026-12-09T18:30:00+04:00"
+  },
+  {
+   "date": "2026-12-10",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "hook": "surprising number",
+   "topic": "microsoft-december-patch-tuesday",
+   "intro_greeting": null,
+   "buffer_id": "6b19353493670c79de15f35c",
+   "dueAt": "2026-12-10T09:30:00+04:00"
+  },
+  {
+   "date": "2026-12-10",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "smart tech habits",
+   "hook": "bold claim",
+   "topic": "battery-real-enemy teaser",
+   "intro_greeting": null,
+   "buffer_id": "6b193533d814485e6b441d5c",
+   "dueAt": "2026-12-10T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-10",
+   "channel": "x",
+   "type": "post",
+   "pillar": "smart tech habits",
+   "hook": "question",
+   "topic": "is-multitasking-bad",
+   "intro_greeting": null,
+   "buffer_id": "6b1935349ed241940f4d1e97",
+   "dueAt": "2026-12-10T18:30:00+04:00"
+  },
+  {
+   "date": "2026-12-10",
+   "channel": "instagram",
+   "type": "reel",
+   "pillar": "smart tech habits",
+   "hook": "bold claim (open loop)",
+   "topic": "battery-real-enemy (phone battery myths)",
+   "intro_greeting": "Hey, low battery friend! / I'm Gadi!",
+   "buffer_id": "6b1935320c15b93086655a05",
+   "dueAt": "2026-12-10T20:00:00+04:00"
+  },
+  {
+   "date": "2026-12-10",
+   "channel": "tiktok",
+   "type": "video",
+   "pillar": "smart tech habits",
+   "hook": "bold claim (open loop)",
+   "topic": "battery-real-enemy (phone battery myths)",
+   "intro_greeting": "Hey, low battery friend! / I'm Gadi!",
+   "buffer_id": "6b193528f3695070411a9aab",
+   "dueAt": "2026-12-10T21:00:00+04:00"
+  },
+  {
+   "date": "2026-12-12",
+   "pillar": "tech & science news",
+   "hook": "week-in-tech recap",
+   "topic": "week-in-tech recap (Patch Tuesday, DoorDash breach, Vevo shutdown, EVE 100C battery)",
+   "channel": "x",
+   "type": "post",
+   "intro_greeting": null,
+   "buffer_id": "6b1bd5ee829a22c579a9d5c2",
+   "dueAt": "2026-12-12T12:00:00+04:00"
+  },
+  {
+   "date": "2026-12-12",
+   "pillar": "smart tech habits",
+   "hook": "numbered promise",
+   "topic": "phone-storage-full (3 fixes: iPhone Storage list, offload apps, Google Photos free up space)",
+   "channel": "tiktok",
+   "type": "video",
+   "intro_greeting": "Hey, space saver! / It's Gadi!",
+   "buffer_id": "6b1bd5e41a689bed6611b6f5",
+   "dueAt": "2026-12-12T13:00:00+04:00"
+  },
+  {
+   "date": "2026-12-12",
+   "pillar": "smart tech habits",
+   "hook": "numbered promise",
+   "topic": "phone-storage-full teaser",
+   "channel": "instagram",
+   "type": "story",
+   "intro_greeting": null,
+   "buffer_id": "6b1bd5eebaead1aa1bfd2bdb",
+   "dueAt": "2026-12-12T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-12",
+   "pillar": "smart tech habits",
+   "hook": "numbered promise",
+   "topic": "phone-storage-full (3 fixes: iPhone Storage list, offload apps, Google Photos free up space)",
+   "channel": "instagram",
+   "type": "reel",
+   "intro_greeting": "Hey, space saver! / It's Gadi!",
+   "buffer_id": "6b1bd5ede028284d399580d7",
+   "dueAt": "2026-12-12T20:00:00+04:00"
+  },
+  {
+   "date": "2026-12-13",
+   "channel": "tiktok",
+   "type": "video",
+   "pillar": "smart tech habits",
+   "hook": "numbered promise",
+   "topic": "tired-screen-eyes (20-20-20, arm's length, full blinks)",
+   "intro_greeting": "Hey, screen friend! / I'm Gadi!",
+   "buffer_id": "6b1d28e5eb81417f3703304d",
+   "dueAt": "2026-12-13T13:00:00+04:00"
+  },
+  {
+   "date": "2026-12-13",
+   "channel": "x",
+   "type": "post",
+   "pillar": "career & online income",
+   "hook": "surprising number",
+   "topic": "remote-work-statistics",
+   "intro_greeting": null,
+   "buffer_id": "6b1d28e66424bceeb210349f",
+   "dueAt": "2026-12-13T12:00:00+04:00"
+  },
+  {
+   "date": "2026-12-13",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "smart tech habits",
+   "hook": "question",
+   "topic": "tired-screen-eyes teaser",
+   "intro_greeting": null,
+   "buffer_id": "6b1d28e6bc9ba00e325edf23",
+   "dueAt": "2026-12-13T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-13",
+   "channel": "instagram",
+   "type": "reel",
+   "pillar": "smart tech habits",
+   "hook": "numbered promise",
+   "topic": "tired-screen-eyes (20-20-20, arm's length, full blinks)",
+   "intro_greeting": "Hey, screen friend! / I'm Gadi!",
+   "buffer_id": "6b1d28e66424bceeb210349e",
+   "dueAt": "2026-12-13T20:00:00+04:00"
+  },
+  {
+   "date": "2026-12-14",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "news one-liner",
+   "hook": "bold claim",
+   "topic": "india-sim-binding-whatsapp",
+   "intro_greeting": null,
+   "buffer_id": "6b1e7962cc218f1d979c00ac",
+   "dueAt": "2026-12-14T09:30:00+04:00"
+  },
+  {
+   "date": "2026-12-14",
+   "channel": "instagram",
+   "type": "carousel",
+   "pillar": "smart tech habits",
+   "format": "myth vs fact verdicts (8 slides)",
+   "hook": "bold claim",
+   "topic": "phone-battery-myths carousel (best-saved/shared topic, 6 verdicts)",
+   "intro_greeting": null,
+   "buffer_id": "6b1e797374fb13340947f68d",
+   "dueAt": "2026-12-14T13:00:00+04:00"
+  },
+  {
+   "date": "2026-12-14",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "smart tech habits",
+   "format": "question teaser",
+   "hook": "question",
+   "topic": "battery-myths carousel teaser",
+   "intro_greeting": null,
+   "buffer_id": "6b1e797274fb13340947f68c",
+   "dueAt": "2026-12-14T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-14",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "surprising fact",
+   "hook": "surprising number",
+   "topic": "how-does-gps-work",
+   "intro_greeting": null,
+   "buffer_id": "6b1e796274fb13340947f1ef",
+   "dueAt": "2026-12-14T18:30:00+04:00"
+  },
+  {
+   "date": "2026-12-14",
+   "channel": "tiktok",
+   "type": "video",
+   "platform": "tiktok",
+   "pillar": "smart tech habits",
+   "hook": "question",
+   "topic": "email-leak-check (haveibeenpwned.com, then new password + 2-step login)",
+   "intro_greeting": null,
+   "buffer_id": "6b1e79722efac0defc0f16fc",
+   "dueAt": "2026-12-14T21:00:00+04:00",
+   "format": "quick demo of a real tool (breach check)",
+   "scene_kinds": [
+    "text",
+    "media",
+    "compare",
+    "talk"
+   ],
+   "theme": "night",
+   "music": {
+    "bpm": 122,
+    "progression": 2,
+    "semitones": -2
+   },
+   "opening": "question (cold open)",
+   "ending": "question to the comments",
+   "media_credits": [
+    "Video: Coverr-Free-Footage / Pixabay (Pixabay Content License, no attribution required)"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "news one-liner",
+   "hook": "bold claim",
+   "topic": "azure-storage-outage",
+   "intro_greeting": null,
+   "buffer_id": "6b1fcd2fe345135a9e2faa0d",
+   "dueAt": "2026-12-15T09:30:00+04:00"
+  },
+  {
+   "date": "2026-12-15",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "smart tech habits",
+   "format": "question teaser",
+   "hook": "question",
+   "topic": "forgetting-curve reel teaser",
+   "intro_greeting": null,
+   "buffer_id": "6b1fcd2e81ab73bf46d383a8",
+   "dueAt": "2026-12-15T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-15",
+   "channel": "x",
+   "type": "post",
+   "pillar": "smart tech habits",
+   "format": "myth correction",
+   "hook": "myth vs fact",
+   "topic": "forgetting-curve (70% myth)",
+   "intro_greeting": null,
+   "buffer_id": "6b1fcd2f276a44646a614ad7",
+   "dueAt": "2026-12-15T18:30:00+04:00"
+  },
+  {
+   "date": "2026-12-15",
+   "channel": "instagram",
+   "type": "reel",
+   "platform": "instagram",
+   "hook": "myth vs fact",
+   "topic": "forgetting-curve (70% myth, steep first hours, quiz yourself + spaced review)",
+   "intro_greeting": null,
+   "media_credits": [
+    "Video: Dx21 / Pixabay (Pixabay Content License, no attribution required)"
+   ],
+   "buffer_id": "6b1fcd2e87cff5d00271b60b",
+   "dueAt": "2026-12-15T20:00:00+04:00",
+   "pillar": "smart tech habits",
+   "format": "myth vs fact + one surprising number explained",
+   "scene_kinds": [
+    "myth",
+    "media",
+    "compare",
+    "talk",
+    "text"
+   ],
+   "theme": "teal",
+   "music": {
+    "bpm": 100,
+    "progression": 3,
+    "semitones": 1
+   },
+   "opening": "myth question (cold open, no greeting)",
+   "ending": "call to save"
+  },
+  {
+   "date": "2026-12-15",
+   "channel": "tiktok",
+   "type": "video",
+   "platform": "tiktok",
+   "pillar": "smart tech habits",
+   "format": "challenge (try this today) with quiz",
+   "scene_kinds": [
+    "media",
+    "quiz",
+    "compare",
+    "talk"
+   ],
+   "theme": "sunset",
+   "music": {
+    "bpm": 114,
+    "progression": 1,
+    "semitones": 2
+   },
+   "hook": "question",
+   "opening": "question over real footage (cold open)",
+   "ending": "comment your plan, then do it",
+   "topic": "if-then-plan for procrastination",
+   "intro_greeting": null,
+   "media_credits": [
+    "Video: Coverr-Free-Footage / Pixabay (Pixabay Content License, no attribution required)"
+   ],
+   "buffer_id": "6b1fcd2281ab73bf46d37e1e",
+   "dueAt": "2026-12-15T21:00:00+04:00"
+  },
+  {
+   "date": "2026-12-16",
+   "intro_greeting": null,
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "news one-liner",
+   "hook": "surprising number",
+   "topic": "ios-27-3",
+   "buffer_id": "6b211bb9e773efa2260d5de2",
+   "dueAt": "2026-12-16T09:30:00+04:00"
+  },
+  {
+   "date": "2026-12-16",
+   "intro_greeting": null,
+   "channel": "instagram",
+   "type": "carousel",
+   "pillar": "smart tech habits",
+   "format": "ranking (3 login checks, 8 slides)",
+   "hook": "question",
+   "topic": "authenticator-app-vs-sms carousel (free e-book Lock Down Your Accounts in CTA)",
+   "buffer_id": "6b211bc672da545c1b4223fe",
+   "dueAt": "2026-12-16T13:00:00+04:00"
+  },
+  {
+   "date": "2026-12-16",
+   "intro_greeting": null,
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "smart tech habits",
+   "format": "question teaser",
+   "hook": "question",
+   "topic": "authenticator-app-vs-sms carousel teaser",
+   "buffer_id": "6b211bc772da545c1b4223ff",
+   "dueAt": "2026-12-16T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-16",
+   "intro_greeting": null,
+   "channel": "x",
+   "type": "thread",
+   "pillar": "smart tech habits",
+   "format": "5-post how-to-choose thread",
+   "hook": "bold claim",
+   "topic": "authenticator-app-vs-sms",
+   "buffer_id": "6b211bbae773efa2260d5de4",
+   "dueAt": "2026-12-16T18:30:00+04:00"
+  },
+  {
+   "date": "2026-12-16",
+   "intro_greeting": null,
+   "channel": "tiktok",
+   "type": "video",
+   "platform": "tiktok",
+   "pillar": "smart tech habits",
+   "format": "one surprising number explained",
+   "scene_kinds": [
+    "stat",
+    "media",
+    "compare",
+    "text"
+   ],
+   "theme": "emerald",
+   "music": {
+    "bpm": 126,
+    "progression": 0,
+    "semitones": -1
+   },
+   "hook": "result first",
+   "opening": "surprised question over the 17% result (cold open)",
+   "ending": "question to the comments",
+   "topic": "ai-homework-hints (PNAS 2025 study: answers vs hints)",
+   "media_credits": [
+    "Video: Dx21 / Pixabay id-131990 (Pixabay Content License, no attribution required; same clip as 15 Dec IG reel, use another next time)"
+   ],
+   "buffer_id": "6b211bb9d886d15729b8eef7",
+   "dueAt": "2026-12-16T21:00:00+04:00"
+  },
+  {
+   "date": "2026-12-17",
+   "channel": "x",
+   "type": "post",
+   "intro_greeting": null,
+   "buffer_id": "6b22706172fba15f742e2931",
+   "dueAt": "2026-12-17T09:30:00+04:00",
+   "pillar": "tech & science news",
+   "format": "news one-liner",
+   "hook": "bold claim",
+   "topic": "rocket-lab-iridium-fcc-approval"
+  },
+  {
+   "date": "2026-12-17",
+   "channel": "instagram",
+   "type": "story",
+   "intro_greeting": null,
+   "buffer_id": "6b22706b72fba15f742e2e5c",
+   "dueAt": "2026-12-17T18:00:00+04:00",
+   "pillar": "smart tech habits",
+   "format": "question teaser",
+   "hook": "question",
+   "topic": "lost-phone-plan reel teaser (links free e-book Lock Down Your Accounts)"
+  },
+  {
+   "date": "2026-12-17",
+   "channel": "x",
+   "type": "post",
+   "intro_greeting": null,
+   "buffer_id": "6b2270612df6227ba0387f4e",
+   "dueAt": "2026-12-17T18:30:00+04:00",
+   "pillar": "smart tech habits",
+   "format": "question + evidence",
+   "hook": "question",
+   "topic": "handwriting-vs-typing-notes"
+  },
+  {
+   "date": "2026-12-17",
+   "channel": "instagram",
+   "type": "reel",
+   "intro_greeting": null,
+   "buffer_id": "6b22706a72fba15f742e2db2",
+   "dueAt": "2026-12-17T20:00:00+04:00",
+   "pillar": "smart tech habits",
+   "hook": "POV",
+   "topic": "lost-phone-plan (icloud.com/find, android.com/find, Mark as lost)",
+   "platform": "instagram",
+   "format": "POV mini story",
+   "scene_kinds": [
+    "media",
+    "text",
+    "compare",
+    "media",
+    "talk",
+    "text"
+   ],
+   "theme": "violet",
+   "music": {
+    "bpm": 118,
+    "progression": 0,
+    "semitones": -2
+   },
+   "opening": "POV over real footage (cold open, no greeting)",
+   "ending": "send this to a friend",
+   "media_credits": [
+    "Video: Coverr-Free-Footage / Pixabay id-1043 (Pixabay Content License, no attribution required)",
+    "Screen: support.google.com (Android Help)"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "channel": "tiktok",
+   "type": "video",
+   "intro_greeting": null,
+   "buffer_id": "6b2270602df6227ba0387f42",
+   "dueAt": "2026-12-17T21:00:00+04:00",
+   "pillar": "smart tech habits",
+   "hook": "POV",
+   "topic": "gmail-undo-send (5 to 30 seconds)",
+   "platform": "tiktok",
+   "format": "mistake-and-fix",
+   "scene_kinds": [
+    "talk",
+    "stat",
+    "media",
+    "text"
+   ],
+   "theme": "blue",
+   "music": {
+    "bpm": 108,
+    "progression": 3,
+    "semitones": 3
+   },
+   "opening": "Gadi mid-panic, one 4-word line (cold open)",
+   "ending": "loops back to the opening",
+   "media_credits": [
+    "Screen: support.google.com (Gmail Help)"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "channel": "x",
+   "type": "post",
+   "intro_greeting": null,
+   "buffer_id": "6b23beeeb516047b46074923",
+   "dueAt": "2026-12-18T09:30:00+04:00",
+   "pillar": "tech & science news",
+   "format": "news one-liner",
+   "hook": "surprising number",
+   "topic": "gemini-titanium"
+  },
+  {
+   "date": "2026-12-18",
+   "channel": "instagram",
+   "type": "carousel",
+   "intro_greeting": null,
+   "buffer_id": "6b23befbb516047b460750d6",
+   "dueAt": "2026-12-18T13:00:00+04:00",
+   "pillar": "Gadimel e-books",
+   "format": "one idea explained with numbers (7 slides)",
+   "hook": "bold claim",
+   "topic": "sync-is-not-a-backup (free e-book Back Up Everything)"
+  },
+  {
+   "date": "2026-12-18",
+   "channel": "instagram",
+   "type": "story",
+   "intro_greeting": null,
+   "buffer_id": "6b23befcb516047b460750d8",
+   "dueAt": "2026-12-18T18:00:00+04:00",
+   "pillar": "Gadimel e-books",
+   "format": "question teaser",
+   "hook": "question",
+   "topic": "sync-is-not-a-backup teaser (links Back Up Everything)"
+  },
+  {
+   "date": "2026-12-18",
+   "channel": "x",
+   "type": "post",
+   "intro_greeting": null,
+   "buffer_id": "6b23beef8cfd9177f9291411",
+   "dueAt": "2026-12-18T18:30:00+04:00",
+   "pillar": "career & online income",
+   "format": "question + evidence",
+   "hook": "question",
+   "topic": "ai-at-work-helps-newer-staff (NBER, 34%)"
+  },
+  {
+   "date": "2026-12-18",
+   "channel": "tiktok",
+   "type": "video",
+   "intro_greeting": null,
+   "buffer_id": "6b23beee77c31a06189ffc1b",
+   "dueAt": "2026-12-18T21:00:00+04:00",
+   "pillar": "tech & science news",
+   "format": "quiz/guess with answer revealed",
+   "hook": "question",
+   "topic": "guess-the-power-hog (fridge vs oven vs dryer, kw-vs-kwh)",
+   "platform": "tiktok",
+   "scene_kinds": [
+    "text",
+    "quiz",
+    "stat",
+    "media",
+    "talk"
+   ],
+   "theme": "violet",
+   "music": {
+    "bpm": 118,
+    "progression": 2,
+    "semitones": -3
+   },
+   "opening": "challenge to guess, one 4-word line (cold open)",
+   "ending": "question to the comments (first guess)",
+   "media_credits": [
+    "Video: conte_public / Pixabay id-199841 (Pixabay Content License, no attribution required)"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "intro_greeting": null,
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "week-in-tech recap",
+   "hook": "bold claim",
+   "topic": "week-in-tech recap (TikTok EU fine, Samsung Texas, Mac mini Houston, iOS 27.3)",
+   "buffer_id": "6b2518fe860507697de19122",
+   "dueAt": "2026-12-19T12:00:00+04:00"
+  },
+  {
+   "date": "2026-12-19",
+   "intro_greeting": null,
+   "channel": "tiktok",
+   "type": "video",
+   "pillar": "smart tech habits",
+   "hook": "myth vs fact",
+   "topic": "night-mode-sleep (Night Shift study, 24 min per hour in bed, charge across the room)",
+   "buffer_id": "6b2518f170da5208e0624a60",
+   "dueAt": "2026-12-19T13:00:00+04:00",
+   "platform": "tiktok",
+   "format": "myth vs fact",
+   "scene_kinds": [
+    "media",
+    "myth",
+    "stat",
+    "compare",
+    "talk"
+   ],
+   "theme": "night",
+   "music": {
+    "bpm": 104,
+    "progression": 1,
+    "semitones": 0
+   },
+   "cover": {
+    "layout": "photo",
+    "palette": "navy"
+   },
+   "opening": "bold claim, one 5-word line over real footage (cold open)",
+   "ending": "joke to the viewer in bed (go to sleep)",
+   "media_credits": [
+    "Video: mephala1980 / Pixabay id-38084 (Pixabay Content License, no attribution required)"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "intro_greeting": null,
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "smart tech habits",
+   "format": "question teaser",
+   "hook": "question",
+   "topic": "old-phone-handover reel teaser (links free e-book Back Up Everything)",
+   "buffer_id": "6b2518fd860507697de19120",
+   "dueAt": "2026-12-19T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-19",
+   "intro_greeting": null,
+   "channel": "instagram",
+   "type": "reel",
+   "pillar": "smart tech habits",
+   "hook": "stop doing X",
+   "topic": "old-phone-handover (back up, sign out, erase; free e-book in caption)",
+   "buffer_id": "6b2518fd18f908a548cd1702",
+   "dueAt": "2026-12-19T20:00:00+04:00",
+   "platform": "instagram",
+   "format": "countdown (3-2-1)",
+   "scene_kinds": [
+    "media",
+    "compare",
+    "count",
+    "count",
+    "media",
+    "talk"
+   ],
+   "theme": "emerald",
+   "music": {
+    "bpm": 112,
+    "progression": 2,
+    "semitones": 2
+   },
+   "cover": {
+    "layout": "split",
+    "palette": "coral"
+   },
+   "opening": "'don't do it yet' warning over real footage (cold open, no greeting)",
+   "ending": "question to the comments",
+   "media_credits": [
+    "Video: Vimeo-Free-Videos / Pixabay id-568 (Pixabay Content License, no attribution required; letterboxed and dark, use another next time)",
+    "Screen: support.apple.com (HT201351)"
+   ]
+  }
+ ],
+ "greetings": [
+  {
+   "date": "2026-12-06",
+   "intro": "Shh, come closer! / It's Gadi, and this one stays between us.",
+   "intro_style": "peek"
+  },
+  {
+   "date": "2026-12-07",
+   "intro": "Hey! Phone in your hand? / Perfect. I'm Gadi!",
+   "intro_style": "drop"
+  },
+  {
+   "date": "2026-12-08",
+   "intro": "Hey, hold on! / I'm Gadi!",
+   "intro_style": "zoom"
+  },
+  {
+   "date": "2026-12-09",
+   "intro": "Wait, quick one! / I'm Gadi!",
+   "intro_style": "slide"
+  },
+  {
+   "date": "2026-12-10",
+   "intro": "Hey, low battery friend! / I'm Gadi!",
+   "intro_style": "pop"
+  },
+  {
+   "date": "2026-12-12",
+   "intro": "Hey, space saver! / It's Gadi!",
+   "intro_style": "drop"
+  },
+  {
+   "date": "2026-12-13",
+   "intro": "Hey, screen friend! / I'm Gadi!",
+   "intro_style": "flyin"
+  }
+ ],
+ "topics": [
+  {
+   "date": "2026-12-06",
+   "topic": "ai-chat-privacy",
+   "pillar": "smart tech habits",
+   "hook": "stop doing X"
+  },
+  {
+   "date": "2026-12-06",
+   "topic": "wef-future-of-jobs-report-2027",
+   "pillar": "career & online income",
+   "hook": "surprising number"
+  },
+  {
+   "date": "2026-12-07",
+   "topic": "notification-boxes (Tame Your Notifications e-book)",
+   "pillar": "Gadimel e-books",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-07",
+   "topic": "week-in-tech carousel (Dots, Gemini Live Translate, Chrome P-256, post-quantum, FBI AI warning)",
+   "pillar": "tech & science news",
+   "hook": "bold claim"
+  },
+  {
+   "date": "2026-12-07",
+   "topic": "chrome-p256-certificate-distrust",
+   "pillar": "tech & science news",
+   "hook": "surprising number"
+  },
+  {
+   "date": "2026-12-07",
+   "topic": "how-to-get-your-first-freelance-client",
+   "pillar": "career & online income",
+   "hook": "myth vs fact"
+  },
+  {
+   "date": "2026-12-08",
+   "topic": "ai-asks-first (end prompt with 'ask me 5 questions first')",
+   "pillar": "smart tech habits",
+   "hook": "before/after"
+  },
+  {
+   "date": "2026-12-08",
+   "topic": "stepstone-survey-workers-ask-ai",
+   "pillar": "tech & science news",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-08",
+   "topic": "how-to-stop-procrastinating",
+   "pillar": "smart tech habits",
+   "hook": "bold claim"
+  },
+  {
+   "date": "2026-12-09",
+   "topic": "passkey-myths",
+   "pillar": "smart tech habits",
+   "hook": "myth vs fact"
+  },
+  {
+   "date": "2026-12-09",
+   "topic": "side-hustle-real-numbers (median $200 vs average $885)",
+   "pillar": "career & online income",
+   "hook": "surprising number"
+  },
+  {
+   "date": "2026-12-09",
+   "topic": "doordash-data-breach",
+   "pillar": "tech & science news",
+   "hook": "surprising number"
+  },
+  {
+   "date": "2026-12-09",
+   "topic": "do-power-naps-work (thread)",
+   "pillar": "smart tech habits",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "battery-real-enemy (phone battery myths: overnight, zero, heat)",
+   "pillar": "smart tech habits",
+   "hook": "bold claim (open loop)"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "microsoft-december-patch-tuesday",
+   "pillar": "tech & science news",
+   "hook": "surprising number"
+  },
+  {
+   "date": "2026-12-10",
+   "topic": "is-multitasking-bad",
+   "pillar": "smart tech habits",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-12",
+   "topic": "phone-storage-full (3 fixes)",
+   "pillar": "smart tech habits",
+   "hook": "numbered promise"
+  },
+  {
+   "date": "2026-12-12",
+   "topic": "week-in-tech recap (X)",
+   "pillar": "tech & science news",
+   "hook": "week-in-tech recap"
+  },
+  {
+   "date": "2026-12-13",
+   "topic": "tired-screen-eyes (20-20-20, arm's length, full blinks)",
+   "pillar": "smart tech habits",
+   "hook": "numbered promise"
+  },
+  {
+   "date": "2026-12-13",
+   "topic": "remote-work-statistics (6% want on-site vs 21% are)",
+   "pillar": "career & online income",
+   "hook": "surprising number"
+  },
+  {
+   "date": "2026-12-14",
+   "topic": "india-sim-binding-whatsapp",
+   "pillar": "tech & science news",
+   "hook": "bold claim"
+  },
+  {
+   "date": "2026-12-14",
+   "topic": "phone-battery-myths carousel (best-saved/shared topic, 6 verdicts)",
+   "pillar": "smart tech habits",
+   "hook": "bold claim"
+  },
+  {
+   "date": "2026-12-14",
+   "topic": "how-does-gps-work",
+   "pillar": "tech & science news",
+   "hook": "surprising number"
+  },
+  {
+   "date": "2026-12-14",
+   "topic": "email-leak-check (haveibeenpwned.com, then new password + 2-step login)",
+   "pillar": "smart tech habits",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "azure-storage-outage",
+   "pillar": "tech & science news",
+   "hook": "bold claim"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "forgetting-curve reel teaser",
+   "pillar": "smart tech habits",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "forgetting-curve (70% myth)",
+   "pillar": "smart tech habits",
+   "hook": "myth vs fact"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "forgetting-curve (70% myth, steep first hours, quiz yourself + spaced review)",
+   "pillar": "smart tech habits",
+   "hook": "myth vs fact"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "if-then-plan for procrastination",
+   "pillar": "smart tech habits",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "ai-homework-hints (17% lower exam grades, ask for hints)",
+   "pillar": "smart tech habits",
+   "hook": "result first"
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "authenticator-app-vs-sms",
+   "pillar": "smart tech habits",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "ios-27-3",
+   "pillar": "tech & science news",
+   "hook": "surprising number"
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "rocket-lab-iridium-fcc-approval",
+   "pillar": "tech & science news",
+   "hook": "bold claim"
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "lost-phone-plan reel teaser (links free e-book Lock Down Your Accounts)",
+   "pillar": "smart tech habits",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "handwriting-vs-typing-notes",
+   "pillar": "smart tech habits",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "lost-phone-plan (icloud.com/find, android.com/find, Mark as lost)",
+   "pillar": "smart tech habits",
+   "hook": "POV"
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "gmail-undo-send (5 to 30 seconds)",
+   "pillar": "smart tech habits",
+   "hook": "POV"
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "gemini-titanium",
+   "pillar": "tech & science news",
+   "hook": "surprising number"
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "sync-is-not-a-backup (free e-book Back Up Everything)",
+   "pillar": "Gadimel e-books",
+   "hook": "bold claim"
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "sync-is-not-a-backup teaser (links Back Up Everything)",
+   "pillar": "Gadimel e-books",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "ai-at-work-helps-newer-staff (NBER, 34%)",
+   "pillar": "career & online income",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "guess-the-power-hog (fridge vs oven vs dryer, kw-vs-kwh)",
+   "pillar": "tech & science news",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "week-in-tech recap (TikTok EU fine, Samsung Texas, Mac mini Houston, iOS 27.3)",
+   "pillar": "tech & science news",
+   "hook": "bold claim"
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "night-mode-sleep (Night Shift study, 24 min per hour in bed, charge across the room)",
+   "pillar": "smart tech habits",
+   "hook": "myth vs fact"
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "old-phone-handover reel teaser (links free e-book Back Up Everything)",
+   "pillar": "smart tech habits",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "old-phone-handover (back up, sign out, erase; free e-book in caption)",
+   "pillar": "smart tech habits",
+   "hook": "stop doing X"
+  }
+ ],
+ "videos": [
+  {
+   "date": "2026-12-14",
+   "platform": "tiktok",
+   "slug": "2026-12-14-tt-email-leak-check",
+   "format": "quick demo of a real tool (breach check)",
+   "scene_kinds": [
+    "text",
+    "media",
+    "compare",
+    "talk"
+   ],
+   "theme": "night",
+   "music": {
+    "bpm": 122,
+    "progression": 2,
+    "semitones": -2
+   },
+   "opening": "question (cold open)",
+   "ending": "question to the comments",
+   "media_credits": [
+    "Video: Coverr-Free-Footage / Pixabay (Pixabay Content License, no attribution required)"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "platform": "instagram",
+   "slug": "2026-12-15-forgetting-curve",
+   "format": "myth vs fact + one surprising number explained",
+   "scene_kinds": [
+    "myth",
+    "media",
+    "compare",
+    "talk",
+    "text"
+   ],
+   "theme": "teal",
+   "music": {
+    "bpm": 100,
+    "progression": 3,
+    "semitones": 1
+   },
+   "opening": "myth question (cold open, no greeting)",
+   "ending": "call to save",
+   "media_credits": [
+    "Video: Dx21 / Pixabay (Pixabay Content License)"
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "platform": "tiktok",
+   "slug": "2026-12-15-tt-if-then-plan",
+   "format": "challenge (try this today) with quiz",
+   "scene_kinds": [
+    "media",
+    "quiz",
+    "compare",
+    "talk"
+   ],
+   "theme": "sunset",
+   "music": {
+    "bpm": 114,
+    "progression": 1,
+    "semitones": 2
+   },
+   "opening": "question over real footage (cold open)",
+   "ending": "comment your plan, then do it",
+   "media_credits": [
+    "Video: Coverr-Free-Footage / Pixabay (Pixabay Content License)"
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "platform": "tiktok",
+   "slug": "2026-12-16-tt-ai-homework-hints",
+   "format": "one surprising number explained",
+   "scene_kinds": [
+    "stat",
+    "media",
+    "compare",
+    "text"
+   ],
+   "theme": "emerald",
+   "music": {
+    "bpm": 126,
+    "progression": 0,
+    "semitones": -1
+   },
+   "opening": "surprised question over the 17% result (cold open)",
+   "ending": "question to the comments",
+   "media_credits": [
+    "Video: Dx21 / Pixabay id-131990 (Pixabay Content License, no attribution required; same clip as 15 Dec IG reel, use another next time)"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "slug": "2026-12-17-lost-phone-plan",
+   "platform": "instagram",
+   "format": "POV mini story",
+   "scene_kinds": [
+    "media",
+    "text",
+    "compare",
+    "media",
+    "talk",
+    "text"
+   ],
+   "theme": "violet",
+   "music": {
+    "bpm": 118,
+    "progression": 0,
+    "semitones": -2
+   },
+   "opening": "POV over real footage (cold open, no greeting)",
+   "ending": "send this to a friend",
+   "media_credits": [
+    "Video: Coverr-Free-Footage / Pixabay id-1043 (Pixabay Content License, no attribution required)",
+    "Screen: support.google.com (Android Help)"
+   ]
+  },
+  {
+   "date": "2026-12-17",
+   "slug": "2026-12-17-tt-gmail-undo-send",
+   "platform": "tiktok",
+   "format": "mistake-and-fix",
+   "scene_kinds": [
+    "talk",
+    "stat",
+    "media",
+    "text"
+   ],
+   "theme": "blue",
+   "music": {
+    "bpm": 108,
+    "progression": 3,
+    "semitones": 3
+   },
+   "opening": "Gadi mid-panic, one 4-word line (cold open)",
+   "ending": "loops back to the opening",
+   "media_credits": [
+    "Screen: support.google.com (Gmail Help)"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "slug": "2026-12-18-tt-guess-the-power-hog",
+   "format": "quiz/guess with answer revealed",
+   "platform": "tiktok",
+   "scene_kinds": [
+    "text",
+    "quiz",
+    "stat",
+    "media",
+    "talk"
+   ],
+   "theme": "violet",
+   "music": {
+    "bpm": 118,
+    "progression": 2,
+    "semitones": -3
+   },
+   "opening": "challenge to guess, one 4-word line (cold open)",
+   "ending": "question to the comments (first guess)",
+   "media_credits": [
+    "Video: conte_public / Pixabay id-199841 (Pixabay Content License, no attribution required)"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "slug": "2026-12-19-tt-night-mode-sleep",
+   "platform": "tiktok",
+   "format": "myth vs fact",
+   "scene_kinds": [
+    "media",
+    "myth",
+    "stat",
+    "compare",
+    "talk"
+   ],
+   "theme": "night",
+   "music": {
+    "bpm": 104,
+    "progression": 1,
+    "semitones": 0
+   },
+   "cover": {
+    "layout": "photo",
+    "palette": "navy"
+   },
+   "opening": "bold claim, one 5-word line over real footage (cold open)",
+   "ending": "joke to the viewer in bed (go to sleep)",
+   "media_credits": [
+    "Video: mephala1980 / Pixabay id-38084 (Pixabay Content License, no attribution required)"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "slug": "2026-12-19-old-phone-handover",
+   "platform": "instagram",
+   "format": "countdown (3-2-1)",
+   "scene_kinds": [
+    "media",
+    "compare",
+    "count",
+    "count",
+    "media",
+    "talk"
+   ],
+   "theme": "emerald",
+   "music": {
+    "bpm": 112,
+    "progression": 2,
+    "semitones": 2
+   },
+   "cover": {
+    "layout": "split",
+    "palette": "coral"
+   },
+   "opening": "'don't do it yet' warning over real footage (cold open, no greeting)",
+   "ending": "question to the comments",
+   "media_credits": [
+    "Video: Vimeo-Free-Videos / Pixabay id-568 (Pixabay Content License, no attribution required; letterboxed and dark, use another next time)",
+    "Screen: support.apple.com (HT201351)"
+   ]
+  }
+ ]
+}

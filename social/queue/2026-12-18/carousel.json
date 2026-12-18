@@ -1,0 +1,48 @@
+{
+ "type": "carousel",
+ "slug": "2026-12-18-sync-is-not-a-backup",
+ "slides": [
+  {
+   "kind": "cover",
+   "eyebrow": "Phone photos",
+   "title": "Your photos are synced. Not backed up.",
+   "body": "One wrong delete shows you the difference."
+  },
+  {
+   "kind": "tip",
+   "n": "1",
+   "title": "Delete once, gone everywhere",
+   "body": "Delete a photo with iCloud Photos or Google Photos backup on, and it disappears from your other synced devices too."
+  },
+  {
+   "kind": "tip",
+   "n": "30",
+   "title": "Days to change your mind",
+   "body": "Both apps keep deleted photos for 30 days. Google Photos cut that from 60 days in September. After that, they're gone for good."
+  },
+  {
+   "kind": "tip",
+   "n": "3-2-1",
+   "title": "The rule that fixes it",
+   "body": "3 copies of what matters, on 2 kinds of storage, with 1 kept somewhere else. Your phone and the cloud are a start. Add a drive."
+  },
+  {
+   "kind": "tip",
+   "n": "+1",
+   "title": "Make the copy sync can't touch",
+   "body": "Google Photos: export at takeout.google.com. Apple: sign in at icloud.com and download from Photos. Move the files to an external drive, then unplug it."
+  },
+  {
+   "kind": "tip",
+   "n": "OK?",
+   "title": "Open one photo from the drive",
+   "body": "A file name in a list proves little. If the picture opens, your backup works. Repeat the export twice a year."
+  },
+  {
+   "kind": "cta",
+   "title": "Back up everything in one weekend",
+   "body": "Our new e-book is free: iPhone, Android, Windows and Mac, step by step.",
+   "button": "Link in bio"
+  }
+ ]
+}

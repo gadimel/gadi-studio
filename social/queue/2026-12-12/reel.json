@@ -1,0 +1,30 @@
+{
+  "type": "reel",
+  "slug": "2026-12-12-phone-storage-full",
+  "intro_style": "drop",
+  "intro": [
+    {"t": "Hey, space saver!", "emo": "playful", "pause_after": 0.4},
+    {"t": "It's *Gadi*!", "emo": "excited"}
+  ],
+  "cover": {"title": "Phone storage *full*? Try this", "face": "wow", "move": "point", "emote": "surprised", "badge": "3 FIXES"},
+  "scenes": [
+    {"kind": "hook", "headline": ["Storage", "full?", "3 fixes"], "stamp": "FULL",
+     "say": [{"t": "Phone storage *full*?", "emo": "surprised"},
+             {"t": "Here are *three* fixes that keep your stuff.", "emo": "playful"}],
+     "bubbles": [{"who": "you", "text": "Storage Almost Full", "verdict": "bad", "at": 0.25}]},
+    {"kind": "tip", "n": "01", "title": "Check the list",
+     "say": [{"t": "Number one. Open Settings, General, then iPhone *Storage*.", "emo": "excited"},
+             {"t": "Your phone lists the biggest apps, plus tips to clear space.", "emo": "warm"}],
+     "bubbles": [{"who": "you", "text": "Settings › General › iPhone Storage", "verdict": "good", "at": 0.4}]},
+    {"kind": "tip", "n": "02", "title": "Offload, don't delete",
+     "say": [{"t": "Number two. *Offload* apps you never open.", "emo": "firm"},
+             {"t": "The app goes, but your documents and data stay. Tap it later, and it comes back.", "emo": "playful"}],
+     "bubbles": [{"who": "you", "text": "Offload App: keeps documents & data", "verdict": "good", "at": 0.5}]},
+    {"kind": "tip", "n": "03", "title": "Backed-up photos",
+     "say": [{"t": "Number three. In Google Photos, tap Free up *space*.", "emo": "excited"},
+             {"t": "It clears photos from your phone only once they're safely *backed up*.", "emo": "warm"}],
+     "bubbles": [{"who": "you", "text": "Free up space on this device", "verdict": "good", "at": 0.35}]},
+    {"kind": "outro", "title": "One smart habit every day", "button": "Follow @gadimel.co",
+     "say": [{"t": "Save this for the next *full* storage warning. See you tomorrow!", "emo": "warm"}]}
+  ]
+}

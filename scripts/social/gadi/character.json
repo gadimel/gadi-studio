@@ -1,0 +1,441 @@
+{
+  "name": "Gadi",
+  "version": 2,
+  "about": "Gadimel's hero and host. A small hovering helper bot: curious, warm, a bit cheeky, loves smart shortcuts. Speaks like a friendly human; never says or implies that he is an AI or a robot.",
+  "personality": [
+    "curious",
+    "warm",
+    "cheeky",
+    "encouraging",
+    "honest"
+  ],
+  "rules": [
+    "Gadi never says he is an AI, a bot, a robot or a machine, and never jokes about it.",
+    "Gadi speaks English only, short sentences, everyday words.",
+    "Every video opens with Gadi arriving at the camera (one of six entrances) and greeting the viewer: a greeting, a real pause, then his name. Intros never repeat on consecutive days.",
+    "Gadi's look, colours, voice and pronunciations come only from this file.",
+    "Gadi talks at a normal conversational pace, about 3 words per second (2.9–3.3): never sluggish, never rushed."
+  ],
+  "palette": {
+    "body": [
+      40,
+      92,
+      232
+    ],
+    "body_light": [
+      96,
+      140,
+      248
+    ],
+    "body_dark": [
+      22,
+      52,
+      160
+    ],
+    "metal": [
+      214,
+      226,
+      245
+    ],
+    "visor": [
+      6,
+      12,
+      26
+    ],
+    "led": [
+      86,
+      214,
+      255
+    ],
+    "led_warm": [
+      255,
+      128,
+      170
+    ],
+    "led_alert": [
+      255,
+      77,
+      94
+    ],
+    "led_happy": [
+      255,
+      216,
+      77
+    ],
+    "thruster": [
+      120,
+      230,
+      255
+    ]
+  },
+  "voice": {
+    "engine": "chatterbox",
+    "voice": {
+      "am_puck": 0.7,
+      "af_heart": 0.3
+    },
+    "base_speed": 1.0,
+    "robot_tint": 0.18,
+    "lexicon_ipa": {
+      "Gadimel": "ɡɑdimˈɛl",
+      "Gadi": "ɡˈɑdi",
+      "resume": "ɹˈɛzəmeɪ"
+    },
+    "emphasis": "Mark the stressed word in a line with *asterisks*; it is spoken with a stronger stress and shown highlighted in captions.",
+    "pitch_semitones": 2.0,
+    "chosen": "Casting option A (owner's choice, 5 Dec 2026); normal conversational pace (owner, 6 Dec 2026): about 3 words per second, never sluggish, never rushed",
+    "pace_words_per_sec": {
+      "target": 3.1,
+      "min": 2.9,
+      "max": 3.3
+    },
+    "interjections_allowed": [
+      "Oh",
+      "Oh no",
+      "Hey",
+      "Oops",
+      "Boom",
+      "Yay",
+      "Yes",
+      "Yep",
+      "Nope",
+      "Okay",
+      "Wait",
+      "Wow",
+      "Aha",
+      "Bye-bye"
+    ],
+    "interjections_forbidden": [
+      "Shh",
+      "Psst",
+      "Hmm",
+      "Ooh",
+      "Uh-oh",
+      "Phew",
+      "Whoa",
+      "Ta-da",
+      "Yikes",
+      "Ugh",
+      "Hiii"
+    ],
+    "interjections_note": "Tested 6 Dec 2026: the voice says the allowed ones correctly; the forbidden ones come out as wrong words. Use only allowed interjections. Exclamation marks are always spoken as exclamations.",
+    "chatterbox": {
+      "model": "turbo",
+      "reference": "voice-ref.wav",
+      "reference_note": "8.9 s of Gadi's Kokoro voice (blend + 2 semitones, no metal tint), made by lab/voice/kokoro_lab.py on 17 Dec 2026. Chatterbox clones this timbre, so Gadi keeps his voice but speaks with natural expression.",
+      "params": {
+        "temperature": 0.8,
+        "top_p": 0.95,
+        "repetition_penalty": 1.2
+      },
+      "respell": {
+        "Gadimel": "Gahdeemel",
+        "Gadi": "Gahdee"
+      },
+      "robot_tint": 0.0,
+      "chosen": "Voice lab 17 Dec 2026: Chatterbox Turbo heard 100% correctly (Kokoro chain 97%), pitch range 26 semitones vs 11.5 (far less flat). Kokoro stays as automatic fallback."
+    },
+    "asr_aliases": {
+      "Gadi": [
+        "gotti",
+        "gaddy",
+        "godi",
+        "gahdi",
+        "gahdee",
+        "goddy",
+        "gaudi",
+        "gaudy",
+        "gawdy",
+        "gody"
+      ],
+      "Gadimel": [
+        "gahdeemel",
+        "gaddymel",
+        "gadimal",
+        "godimel",
+        "gottimel",
+        "gadi mel",
+        "gaudymel",
+        "gaudymelt",
+        "gaudy mel"
+      ]
+    },
+    "engine_note": "engine 'chatterbox' needs CHATTERBOX_PY (set by .github/workflows/social-queue.yml); without it, or on any error, Kokoro with the settings above is used and the manifest says so under voice_engine."
+  },
+  "intros": [
+    [
+      {
+        "t": "Hey, you!",
+        "emo": "excited",
+        "pause_after": 0.4
+      },
+      {
+        "t": "Hi! I'm *Gadi*.",
+        "emo": "warm"
+      }
+    ],
+    [
+      {
+        "t": "Hey, over here!",
+        "emo": "playful",
+        "pause_after": 0.45
+      },
+      {
+        "t": "It's me, *Gadi*!",
+        "emo": "excited"
+      }
+    ],
+    [
+      {
+        "t": "Oh! Hello there!",
+        "emo": "surprised",
+        "pause_after": 0.4
+      },
+      {
+        "t": "I'm *Gadi*. So good to see you again.",
+        "emo": "warm"
+      }
+    ],
+    [
+      {
+        "t": "Hi, hi!",
+        "emo": "excited",
+        "pause_after": 0.4
+      },
+      {
+        "t": "*Gadi* here, with something cool for you.",
+        "emo": "playful"
+      }
+    ],
+    [
+      {
+        "t": "Good to see you!",
+        "emo": "warm",
+        "pause_after": 0.4
+      },
+      {
+        "t": "I'm *Gadi*. Let's make today a little smarter.",
+        "emo": "excited"
+      }
+    ],
+    [
+      {
+        "t": "Knock, knock!",
+        "emo": "playful",
+        "pause_after": 0.45
+      },
+      {
+        "t": "It's *Gadi*! Got one minute?",
+        "emo": "excited"
+      }
+    ],
+    [
+      {
+        "t": "Whoa, you made it!",
+        "emo": "surprised",
+        "pause_after": 0.4
+      },
+      {
+        "t": "Hi, I'm *Gadi*.",
+        "emo": "warm"
+      }
+    ],
+    [
+      {
+        "t": "Hello, friend!",
+        "emo": "warm",
+        "pause_after": 0.4
+      },
+      {
+        "t": "*Gadi* here. Ready for today's trick?",
+        "emo": "playful"
+      }
+    ],
+    [
+      {
+        "t": "Hey hey!",
+        "emo": "excited",
+        "pause_after": 0.4
+      },
+      {
+        "t": "It's your buddy, *Gadi*!",
+        "emo": "warm"
+      }
+    ],
+    [
+      {
+        "t": "Wait, don't scroll!",
+        "emo": "surprised",
+        "pause_after": 0.35
+      },
+      {
+        "t": "Hi, I'm *Gadi*, and this one is worth it.",
+        "emo": "playful"
+      }
+    ],
+    [
+      {
+        "t": "Guess who's back?",
+        "emo": "playful",
+        "pause_after": 0.45
+      },
+      {
+        "t": "Yep, it's *Gadi*!",
+        "emo": "excited"
+      }
+    ],
+    [
+      {
+        "t": "Hi there!",
+        "emo": "warm",
+        "pause_after": 0.4
+      },
+      {
+        "t": "*Gadi* here, with a quick one.",
+        "emo": "excited"
+      }
+    ],
+    [
+      {
+        "t": "And here I am!",
+        "emo": "excited",
+        "pause_after": 0.4
+      },
+      {
+        "t": "*Gadi*, at your service!",
+        "emo": "playful"
+      }
+    ],
+    [
+      {
+        "t": "Okay, okay, I'm here!",
+        "emo": "playful",
+        "pause_after": 0.4
+      },
+      {
+        "t": "Hi, I'm *Gadi*!",
+        "emo": "excited"
+      }
+    ],
+    [
+      {
+        "t": "Hello, hello!",
+        "emo": "excited",
+        "pause_after": 0.4
+      },
+      {
+        "t": "It's *Gadi*. Let's learn something cool.",
+        "emo": "warm"
+      }
+    ],
+    [
+      {
+        "t": "Hey! Quick question.",
+        "emo": "thinking",
+        "pause_after": 0.4
+      },
+      {
+        "t": "Hi, I'm *Gadi*, and I have an answer for you.",
+        "emo": "playful"
+      }
+    ],
+    [
+      {
+        "t": "Look who's here!",
+        "emo": "surprised",
+        "pause_after": 0.4
+      },
+      {
+        "t": "It's me, *Gadi*!",
+        "emo": "excited"
+      }
+    ],
+    [
+      {
+        "t": "Morning, evening, whenever you are!",
+        "emo": "playful",
+        "pause_after": 0.4
+      },
+      {
+        "t": "Hi, I'm *Gadi*.",
+        "emo": "warm"
+      }
+    ],
+    [
+      {
+        "t": "Hey! You look curious today.",
+        "emo": "playful",
+        "pause_after": 0.4
+      },
+      {
+        "t": "Perfect. I'm *Gadi*.",
+        "emo": "warm"
+      }
+    ],
+    [
+      {
+        "t": "Hello, smart people!",
+        "emo": "excited",
+        "pause_after": 0.4
+      },
+      {
+        "t": "*Gadi* here. Let's go!",
+        "emo": "excited"
+      }
+    ]
+  ],
+  "signature_moves": {
+    "approach": "flies from far away straight to the camera and stops nose-close",
+    "wave": "right hand waves above the shoulder",
+    "point": "points at the screen content with his right hand",
+    "shrug": "both forearms up, head tilted",
+    "think": "hand on chin, eyes up, antenna light blinks",
+    "celebrate": "both arms up, antenna sparks, pixel confetti",
+    "thumbs": "thumbs-up toward the viewer",
+    "lean": "leans toward the camera with a hand by his mouth, like telling a secret",
+    "jolt": "quick jump of surprise",
+    "spin": "hover spin with a thruster boost"
+  },
+  "emotion_defaults": {
+    "neutral": {
+      "face": "talk",
+      "move": "idle"
+    },
+    "excited": {
+      "face": "wow",
+      "move": "celebrate"
+    },
+    "surprised": {
+      "face": "wow",
+      "move": "jolt"
+    },
+    "firm": {
+      "face": "serious",
+      "move": "point"
+    },
+    "warm": {
+      "face": "happy",
+      "move": "wave"
+    },
+    "playful": {
+      "face": "wink",
+      "move": "thumbs"
+    },
+    "whisper": {
+      "face": "talk",
+      "move": "lean"
+    },
+    "thinking": {
+      "face": "think",
+      "move": "think"
+    }
+  },
+  "intro_styles": {
+    "flyin": "spins in from far away",
+    "drop": "drops from above and bounces",
+    "slide": "whooshes in from the left",
+    "pop": "pops up from the bottom",
+    "peek": "peeks in from the right edge, then hops in",
+    "zoom": "zooms straight in from far away"
+  }
+}

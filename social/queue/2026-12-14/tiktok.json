@@ -1,0 +1,91 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-14-tt-email-leak-check",
+ "intro": false,
+ "theme": "night",
+ "music": {
+  "bpm": 122,
+  "progression": 2,
+  "semitones": -2
+ },
+ "cover": {
+  "title": "Is your email *leaked*?",
+  "face": "wow",
+  "move": "point",
+  "emote": "surprised",
+  "badge": "10 SEC CHECK"
+ },
+ "scenes": [
+  {
+   "kind": "text",
+   "headline": [
+    "Is your email",
+    "already",
+    "leaked?"
+   ],
+   "stamp": "LEAKED?",
+   "say": [
+    {
+     "t": "Wait. Is your *email* already leaked?",
+     "emo": "surprised"
+    },
+    {
+     "t": "Let's check in ten seconds.",
+     "emo": "playful"
+    }
+   ]
+  },
+  {
+   "kind": "media",
+   "title": "haveibeenpwned.com",
+   "media": {
+    "source": "stock",
+    "query": "close up hands typing on laptop keyboard at night",
+    "kind": "video"
+   },
+   "say": [
+    {
+     "t": "Open this *free* site and type your email.",
+     "emo": "excited"
+    },
+    {
+     "t": "It searches over eighteen *billion* leaked accounts.",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "left": {
+    "label": "Listed",
+    "text": "New password + 2-step login"
+   },
+   "right": {
+    "label": "All clear",
+    "text": "A different password per site"
+   },
+   "at": 0.55,
+   "say": [
+    {
+     "t": "Listed there? Get a *new* password today, and turn on two-step login.",
+     "emo": "firm"
+    },
+    {
+     "t": "All clear? Nice. Still use a *different* password for every site.",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "title": "Your turn",
+   "say": [
+    {
+     "t": "Go *check* yours now. Found or clean? Tell me in the comments!",
+     "emo": "playful"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-16-tt-ai-homework-hints",
+ "intro": false,
+ "theme": "emerald",
+ "music": {
+  "bpm": 126,
+  "progression": 0,
+  "semitones": -1
+ },
+ "cover": {
+  "title": "AI made them *17%* worse",
+  "face": "wow",
+  "move": "jolt",
+  "emote": "surprised",
+  "badge": "REAL STUDY"
+ },
+ "scenes": [
+  {
+   "kind": "stat",
+   "value": "17%",
+   "label": "lower exam grades after studying with AI",
+   "source": "Bastani et al., PNAS 2025",
+   "say": [
+    {
+     "t": "Wait. AI made these *students* worse at math?",
+     "emo": "surprised"
+    },
+    {
+     "t": "Yep. *Seventeen* percent worse on the exam.",
+     "emo": "firm"
+    }
+   ]
+  },
+  {
+   "kind": "media",
+   "title": "With AI: great. Without: oops.",
+   "media": {
+    "source": "stock",
+    "query": "student writing math homework in notebook close up",
+    "kind": "video"
+   },
+   "say": [
+    {
+     "t": "In practice, they looked *brilliant* with the chat open.",
+     "emo": "playful"
+    },
+    {
+     "t": "Then the exam came, and the *chat* was gone.",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "left": {
+    "label": "Got answers",
+    "text": "17% lower on the exam"
+   },
+   "right": {
+    "label": "Got hints",
+    "text": "Same as no AI at all"
+   },
+   "at": 0.5,
+   "say": [
+    {
+     "t": "That group got *answers* from it.",
+     "emo": "thinking"
+    },
+    {
+     "t": "Another group got *hints* instead, and their grades held up.",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "headline": [
+    "Ask for",
+    "a hint first"
+   ],
+   "stamp": "HINT",
+   "say": [
+    {
+     "t": "So tonight, ask for a *hint* first.",
+     "emo": "warm"
+    },
+    {
+     "t": "Be honest, what do *you* usually ask for?",
+     "emo": "playful"
+    }
+   ]
+  }
+ ]
+}

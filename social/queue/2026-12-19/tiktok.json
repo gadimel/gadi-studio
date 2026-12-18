@@ -1,0 +1,110 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-19-tt-night-mode-sleep",
+ "intro": false,
+ "theme": "night",
+ "music": {
+  "bpm": 104,
+  "progression": 1,
+  "semitones": 0
+ },
+ "cover": {
+  "title": "Night mode won't *save* you",
+  "face": "wink",
+  "move": "point",
+  "layout": "photo",
+  "palette": "navy",
+  "bg_scene": 0,
+  "badge": "SLEEP MYTH"
+ },
+ "scenes": [
+  {
+   "kind": "media",
+   "gadi": "right",
+   "media": {
+    "source": "stock",
+    "query": "person using smartphone in bed at night dark",
+    "kind": "video"
+   },
+   "say": [
+    {
+     "t": "Night mode won't *save* you!",
+     "emo": "playful"
+    }
+   ]
+  },
+  {
+   "kind": "myth",
+   "myth": "A warm screen means better sleep",
+   "fact": "167 people, one week: no clear difference",
+   "at": 0.5,
+   "say": [
+    {
+     "t": "Researchers tested it for a *week*.",
+     "emo": "thinking",
+     "pause_after": 0.3
+    },
+    {
+     "t": "The sleep trackers showed no clear *difference*.",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": "24",
+   "label": "fewer minutes of sleep per extra hour of screens in bed",
+   "source": "Hjetland et al., 2025 (survey link)",
+   "say": [
+    {
+     "t": "Now add an extra hour of screens, in *bed*.",
+     "emo": "thinking",
+     "pause_after": 0.3
+    },
+    {
+     "t": "That went with twenty-four *fewer* minutes of sleep.",
+     "emo": "firm"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "left": {
+    "label": "Tonight, skip",
+    "text": "Phone under the pillow"
+   },
+   "right": {
+    "label": "Try instead",
+    "text": "Phone across the room"
+   },
+   "at": 0.45,
+   "say": [
+    {
+     "t": "So tonight, skip the *filter*.",
+     "emo": "warm",
+     "pause_after": 0.3
+    },
+    {
+     "t": "Charge your phone across the *room*.",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "title": "Still in bed?",
+   "say": [
+    {
+     "t": "And if you're watching this in *bed*, bye-bye!",
+     "emo": "playful",
+     "pause_after": 0.3
+    },
+    {
+     "t": "Go to *sleep*!",
+     "emo": "warm"
+    }
+   ]
+  }
+ ]
+}

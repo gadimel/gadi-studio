@@ -1,0 +1,128 @@
+{
+  "type": "reel",
+  "slug": "2026-12-06-ai-chat-privacy",
+  "intro_style": "peek",
+  "intro": [
+    {
+      "t": "Hey, come closer!",
+      "emo": "whisper",
+      "pause_after": 0.4
+    },
+    {
+      "t": "It's *Gadi*, and this one stays between us.",
+      "emo": "warm"
+    }
+  ],
+  "cover": {
+    "title": "Stop pasting *private* stuff into AI",
+    "face": "serious",
+    "move": "point",
+    "emote": "surprised",
+    "badge": "3 HABITS"
+  },
+  "scenes": [
+    {
+      "kind": "hook",
+      "headline": [
+        "STOP",
+        "pasting private stuff",
+        "into AI chats"
+      ],
+      "stamp": "STOP",
+      "say": [
+        {
+          "t": "Stop pasting *private* stuff into AI chats.",
+          "emo": "firm"
+        },
+        {
+          "t": "Try these *three* habits instead.",
+          "emo": "playful"
+        }
+      ],
+      "bubbles": [
+        {
+          "who": "you",
+          "text": "Here's my client's full name, phone and address...",
+          "verdict": "bad",
+          "at": 0.35
+        }
+      ]
+    },
+    {
+      "kind": "tip",
+      "n": "01",
+      "title": "Swap names for labels",
+      "say": [
+        {
+          "t": "One. Swap real names for *labels*.",
+          "emo": "excited"
+        },
+        {
+          "t": "Say Client A, not the full name. The advice stays just as *good*.",
+          "emo": "warm"
+        }
+      ],
+      "bubbles": [
+        {
+          "who": "you",
+          "text": "Write a polite reply to Client A about a late order.",
+          "verdict": "good",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "kind": "tip",
+      "n": "02",
+      "title": "Never share passwords",
+      "say": [
+        {
+          "t": "Two. Passwords and card numbers? *Never*.",
+          "emo": "firm"
+        },
+        {
+          "t": "No question needs them. Keep them out of the chat.",
+          "emo": "neutral"
+        }
+      ],
+      "bubbles": [
+        {
+          "who": "you",
+          "text": "My password is...",
+          "verdict": "bad",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "kind": "tip",
+      "n": "03",
+      "title": "Check your settings",
+      "say": [
+        {
+          "t": "Three. Open the *settings*.",
+          "emo": "thinking"
+        },
+        {
+          "t": "Many chat apps let you stop your chats being used for *training*. Find that switch.",
+          "emo": "warm"
+        }
+      ]
+    },
+    {
+      "kind": "outro",
+      "title": "One smart habit every day",
+      "button": "Follow @gadimel.co",
+      "say": [
+        {
+          "t": "Save this, and share it with a friend who pastes *everything*.",
+          "emo": "playful"
+        },
+        {
+          "t": "See you tomorrow!",
+          "emo": "warm"
+        }
+      ]
+    }
+  ]
+}

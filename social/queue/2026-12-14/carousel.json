@@ -1,0 +1,11 @@
+{"type": "carousel", "slug": "2026-12-14-battery-myths-checked",
+ "slides": [
+  {"kind": "cover", "eyebrow": "Phone battery", "title": "6 battery rules, checked against the evidence", "body": "Most are myths. One is true. Swipe for the verdicts.", "image": "uploads/articles/phone-battery-myths-ai.jpg"},
+  {"kind": "tip", "n": "01", "title": "\"Charging overnight ruins it\"", "body": "Partly true. It's safe: charging stops at full. Long hours at 100% add some wear, so keep Optimized or Adaptive Charging on."},
+  {"kind": "tip", "n": "02", "title": "\"Drain it to 0% first\"", "body": "False. Lithium-ion batteries have no memory effect. Deep drains add stress. Top up whenever it suits you."},
+  {"kind": "tip", "n": "03", "title": "\"Fast charging destroys it\"", "body": "Mostly false. A reputable fast charger adds little wear in daily use. Just skip fast charging when the phone is hot."},
+  {"kind": "tip", "n": "04", "title": "\"Close apps to save battery\"", "body": "False. Apps in the switcher are mostly frozen. Reopening them from scratch can cost more. Restrict only apps that misbehave."},
+  {"kind": "tip", "n": "05", "title": "\"Stay between 20% and 80%\"", "body": "True, with a caveat. Medium charge slows wear. Use the built-in 80% limit if your day allows it. No need to chase exact numbers."},
+  {"kind": "story", "eyebrow": "The real enemy", "title": "06: \"Heat doesn't matter much\" is false", "body": "A year at 25 °C: about 96% capacity kept at 40% charge, 80% at full. At 40 °C: 85% and 65%. Source: Battery University.", "image": "uploads/articles/phone-battery-myths-chart-1.png"},
+  {"kind": "cta", "title": "All 8 myths, with sources, free", "body": "Cold weather and cheap chargers too. Read it on gadimel.com.", "button": "Link in bio"}
+ ]}

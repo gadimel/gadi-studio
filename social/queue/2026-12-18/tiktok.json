@@ -1,0 +1,102 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-18-tt-guess-the-power-hog",
+ "intro": false,
+ "theme": "violet",
+ "music": {
+  "bpm": 118,
+  "progression": 2,
+  "semitones": -3
+ },
+ "cover": {
+  "title": "Oven, dryer or *fridge?*",
+  "face": "think",
+  "move": "think",
+  "emote": "thinking",
+  "badge": "TAKE A GUESS"
+ },
+ "scenes": [
+  {
+   "kind": "text",
+   "headline": [
+    "Guess the",
+    "power hog"
+   ],
+   "say": [
+    {
+     "t": "Guess the *power* hog!",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "question": "Which uses the most power in a year?",
+   "options": [
+    "Oven",
+    "Clothes dryer",
+    "Fridge"
+   ],
+   "answer": 2,
+   "at": 0.72,
+   "hold": 0.3,
+   "say": [
+    {
+     "t": "Is it the oven, the dryer, or the *fridge*?",
+     "emo": "thinking",
+     "pause_after": 0.5
+    },
+    {
+     "t": "Boom! It's the *fridge*, by a mile.",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": "1,300",
+   "label": "kWh a year. Oven + dryer: 680",
+   "source": "118 Texas homes, Lesic et al. 2019",
+   "say": [
+    {
+     "t": "In metered Texas homes, it used almost *double* the other two combined.",
+     "emo": "firm"
+    }
+   ]
+  },
+  {
+   "kind": "media",
+   "title": "The fridge never clocks out",
+   "media": {
+    "source": "stock",
+    "query": "opening refrigerator door kitchen",
+    "kind": "video"
+   },
+   "say": [
+    {
+     "t": "Your oven works *hard*, then it rests.",
+     "emo": "playful"
+    },
+    {
+     "t": "Your fridge is on duty all *night* long.",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "title": "What was your first guess?",
+   "say": [
+    {
+     "t": "So what was your *first* guess?",
+     "emo": "playful"
+    },
+    {
+     "t": "Be honest, *no* cheating!",
+     "emo": "excited"
+    }
+   ]
+  }
+ ]
+}

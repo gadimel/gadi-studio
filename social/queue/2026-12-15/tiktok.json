@@ -1,0 +1,92 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-15-tt-if-then-plan",
+ "intro": false,
+ "theme": "sunset",
+ "music": {
+  "bpm": 114,
+  "progression": 1,
+  "semitones": 2
+ },
+ "cover": {
+  "title": "Can't *start*? Try this",
+  "face": "wink",
+  "move": "point",
+  "emote": "happy",
+  "badge": "TRY TODAY"
+ },
+ "scenes": [
+  {
+   "kind": "media",
+   "title": "Still not started?",
+   "media": {
+    "source": "stock",
+    "query": "person scrolling smartphone at desk avoiding work",
+    "kind": "video"
+   },
+   "say": [
+    {
+     "t": "Still haven't started that task?",
+     "emo": "surprised"
+    },
+    {
+     "t": "It's not *laziness*. It's a feeling.",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "question": "What gets you started?",
+   "options": [
+    "More willpower",
+    "An if-then plan"
+   ],
+   "answer": 1,
+   "at": 0.6,
+   "say": [
+    {
+     "t": "So which helps more? More *willpower*, or a plan?",
+     "emo": "thinking"
+    },
+    {
+     "t": "The *plan* wins.",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "left": {
+    "label": "Vague",
+    "text": "I'll do it later"
+   },
+   "right": {
+    "label": "If-then",
+    "text": "If it's 9:00, I write one line"
+   },
+   "at": 0.45,
+   "say": [
+    {
+     "t": "Not, I'll do it later.",
+     "emo": "firm"
+    },
+    {
+     "t": "Try this. If it's nine, I write *one* line.",
+     "emo": "playful"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "title": "Your turn",
+   "say": [
+    {
+     "t": "Type your *plan* in the comments. Then go do it!",
+     "emo": "excited"
+    }
+   ]
+  }
+ ]
+}

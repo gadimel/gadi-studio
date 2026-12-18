@@ -1,0 +1,129 @@
+{
+ "type": "reel",
+ "platform": "instagram",
+ "slug": "2026-12-17-lost-phone-plan",
+ "intro": false,
+ "theme": "violet",
+ "music": {
+  "bpm": 118,
+  "progression": 0,
+  "semitones": -2
+ },
+ "cover": {
+  "title": "Lost your phone? Do *this* first",
+  "face": "wow",
+  "move": "point",
+  "emote": "surprised",
+  "badge": "SAVE THIS"
+ },
+ "scenes": [
+  {
+   "kind": "media",
+   "title": "POV: your phone is in that taxi",
+   "media": {
+    "source": "stock",
+    "query": "yellow taxi driving city street at night",
+    "kind": "video"
+   },
+   "say": [
+    {
+     "t": "You check your pocket. *Nothing* there.",
+     "emo": "surprised"
+    },
+    {
+     "t": "Your phone just *left* in a taxi!",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "headline": [
+    "Breathe.",
+    "Borrow",
+    "a phone"
+   ],
+   "stamp": "STEP 1",
+   "say": [
+    {
+     "t": "Okay, *breathe*, and borrow a friend's phone.",
+     "emo": "warm"
+    },
+    {
+     "t": "You only need the *browser*, no new apps.",
+     "emo": "neutral"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "left": {
+    "label": "iPhone",
+    "text": "icloud.com/find"
+   },
+   "right": {
+    "label": "Android",
+    "text": "android.com/find"
+   },
+   "at": 0.4,
+   "say": [
+    {
+     "t": "Open the page for *your* kind of phone, and sign in.",
+     "emo": "neutral"
+    }
+   ]
+  },
+  {
+   "kind": "media",
+   "title": "Tap Mark as lost",
+   "media": {
+    "source": "screen",
+    "url": "https://support.google.com/android/answer/6160491?hl=en",
+    "device": "mobile",
+    "label": "support.google.com"
+   },
+   "say": [
+    {
+     "t": "Then choose Mark as *Lost*, right away.",
+     "emo": "firm"
+    },
+    {
+     "t": "It *locks* your phone, and it can show your message on the screen.",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "title": "The catch",
+   "say": [
+    {
+     "t": "But there's one *catch*, and it's a big one.",
+     "emo": "thinking"
+    },
+    {
+     "t": "You have to turn *tracking* on, before the phone goes missing.",
+     "emo": "firm"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "headline": [
+    "Check it",
+    "tonight"
+   ],
+   "stamp": "2 MIN",
+   "say": [
+    {
+     "t": "So check *yours* tonight.",
+     "emo": "warm"
+    },
+    {
+     "t": "And send this to the friend who *loses* everything!",
+     "emo": "playful"
+    }
+   ]
+  }
+ ]
+}

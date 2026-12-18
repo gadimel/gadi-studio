@@ -1,0 +1,125 @@
+{
+ "type": "reel",
+ "platform": "instagram",
+ "slug": "2026-12-19-old-phone-handover",
+ "intro": false,
+ "theme": "emerald",
+ "music": {
+  "bpm": 112,
+  "progression": 2,
+  "semitones": 2
+ },
+ "cover": {
+  "title": "Old phone? *Erase* it last",
+  "face": "wow",
+  "move": "point",
+  "emote": "surprised",
+  "layout": "split",
+  "palette": "coral",
+  "bg_scene": 0,
+  "badge": "3, 2, 1"
+ },
+ "scenes": [
+  {
+   "kind": "media",
+   "title": "Don't give it away yet",
+   "media": {
+    "source": "stock",
+    "query": "wrapping gift box",
+    "kind": "video"
+   },
+   "say": [
+    {
+     "t": "Don't give that old *phone* away yet!",
+     "emo": "firm"
+    },
+    {
+     "t": "And please, don't empty it by *hand*.",
+     "emo": "playful"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "left": {
+    "label": "Deleting by hand",
+    "text": "Can vanish from iCloud too"
+   },
+   "right": {
+    "label": "Erasing the phone",
+    "text": "iCloud copy stays"
+   },
+   "at": 0.6,
+   "say": [
+    {
+     "t": "On an iPhone, photos you delete can vanish from *iCloud* too.",
+     "emo": "surprised"
+    },
+    {
+     "t": "So do *this* instead.",
+     "emo": "playful"
+    }
+   ]
+  },
+  {
+   "kind": "count",
+   "n": "3",
+   "title": "Back it up",
+   "say": [
+    {
+     "t": "Three. Back it *up*, and check your photos on the new one.",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "kind": "count",
+   "n": "2",
+   "title": "Sign out",
+   "say": [
+    {
+     "t": "Two. Sign *out* of your Apple or Google account.",
+     "emo": "neutral"
+    },
+    {
+     "t": "If you forget, the new owner can get *locked* out.",
+     "emo": "thinking"
+    }
+   ]
+  },
+  {
+   "kind": "media",
+   "title": "General > Transfer or Reset",
+   "media": {
+    "source": "screen",
+    "url": "https://support.apple.com/en-us/HT201351",
+    "device": "mobile",
+    "label": "support.apple.com"
+   },
+   "say": [
+    {
+     "t": "One. Now *erase* the whole phone, in Settings.",
+     "emo": "excited"
+    },
+    {
+     "t": "On an iPhone, that's General, then Transfer or *Reset*.",
+     "emo": "neutral"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "title": "Old phones in your drawer?",
+   "say": [
+    {
+     "t": "Okay, be *honest* with me.",
+     "emo": "playful"
+    },
+    {
+     "t": "How many old phones are in your *drawer*?",
+     "emo": "playful"
+    }
+   ]
+  }
+ ]
+}
