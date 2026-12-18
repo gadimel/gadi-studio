@@ -1,0 +1,191 @@
+{
+ "date": "2026-12-19",
+ "items": {
+  "2026-12-19-old-phone-handover": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-19/2026-12-19-old-phone-handover.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-19/2026-12-19-old-phone-handover-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "instagram",
+   "seconds": 35.87,
+   "scene_kinds": [
+    "media",
+    "compare",
+    "count",
+    "count",
+    "media",
+    "talk"
+   ],
+   "theme": "emerald",
+   "cover": {
+    "layout": "split",
+    "palette": "coral"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.apple.com/en-us/HT201351",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.apple.com",
+     "scene": 4
+    }
+   ],
+   "warnings": [
+    "scene 0 (media): media skipped: no licensed media found (pexels: no API key; pixabay: no licensed match; commons: no licensed match)"
+   ],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t5350cbd2a7b5": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.96
+     },
+     "t1688b1b2fa51": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 5.16
+     },
+     "t8a01e87419be": {
+      "wer": 0.083,
+      "tries": 1,
+      "seconds": 3.04
+     },
+     "t54a93841e389": {
+      "wer": 0.053,
+      "tries": 1,
+      "seconds": 6.56
+     },
+     "ta36b5c0b841a": {
+      "wer": 0.059,
+      "tries": 1,
+      "seconds": 7.56
+     },
+     "tda64ba348f85": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.8
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-19/2026-12-19-old-phone-handover-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.033,
+    "voice_over_music_db": 17.8,
+    "clipping_samples": 0,
+    "transcript_heard": "don't give that old phone away yet and please don't empty it by hand on an iphone photos you delete can vanish from icloud too so do this instead 3 back it up and check your photos on the new one 2 sign out of your apple or google account if you forget the new owner can get locked out now erase the whole phone in settings on an iphone that's general then transfer or reset okay be honest with me how many old phones are in your drawer",
+    "median_words_per_sec": 3.16,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "3/11",
+     "yes_no_questions_rising": "0/0",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  },
+  "2026-12-19-story": {
+   "type": "story",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-19/2026-12-19-story.jpg"
+   ],
+   "ok": true
+  },
+  "2026-12-19-tt-night-mode-sleep": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-19/2026-12-19-tt-night-mode-sleep.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-19/2026-12-19-tt-night-mode-sleep-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "tiktok",
+   "seconds": 22.04,
+   "scene_kinds": [
+    "media",
+    "myth",
+    "stat",
+    "compare",
+    "talk"
+   ],
+   "theme": "night",
+   "cover": {
+    "layout": "bold",
+    "palette": "navy"
+   },
+   "credits": [],
+   "warnings": [
+    "scene 0 (media): media skipped: no licensed media found (pexels: no API key; pixabay: no licensed match; commons: no licensed match)"
+   ],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "ta5090a2f31d9": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 1.6
+     },
+     "t6a79464bccad": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.2
+     },
+     "t9434edea80d0": {
+      "wer": 0.143,
+      "tries": 1,
+      "seconds": 2.44
+     },
+     "t058cdaf30aeb": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.04
+     },
+     "tca1c6fdcf40a": {
+      "wer": 0.222,
+      "tries": 1,
+      "seconds": 2.72
+     },
+     "tdf45b3950be7": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.0
+     },
+     "t2cb8dc5825ef": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 1.92
+     },
+     "t4f4b7ad27a60": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.72
+     },
+     "t291b9a6f6c25": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 0.96
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-19/2026-12-19-tt-night-mode-sleep-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.051,
+    "voice_over_music_db": 17.9,
+    "clipping_samples": 0,
+    "transcript_heard": "night mode won't save you researchers tested it for a week the sleep tracker showed no clear difference now add an extra hour of screens in bed that went with 24 fewer minutes of sleep so tonight skip the filter charge your phone across the room and if you're watching this in bed bye bye go to sleep",
+    "median_words_per_sec": 3.43,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "4/9",
+     "yes_no_questions_rising": "0/0",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  }
+ }
+}
