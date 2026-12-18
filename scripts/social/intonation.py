@@ -154,13 +154,7 @@ class Shaper:
                 body = np.nanmedian(f0[mb]) if mb.sum() >= 5 else med
                 m = (tf >= a + (b - a) * 0.3) & (tf <= b) & vo
                 end = np.nanmedian(f0[m]) if m.sum() >= 3 else body
-                # keep a natural rise only if it also rises the way QA hears it: the end of the last word
-                # versus the low point of the last two words (otherwise a falling "...phone?" was kept)
-                pa = span.get(i - 1, (a, b))[0]
-                ml = (tf >= pa) & (tf <= b) & vo
-                low = np.nanpercentile(f0[ml], 10) if ml.sum() >= 4 else None
-                if (keep_rise and end and body and low and 12 * np.log2(end / body) >= 2.5
-                        and 12 * np.log2(end / low) >= 2.5):
+                if keep_rise and end and body and 12 * np.log2(end / body) >= 2.5:
                     self.log.append({"word": w, "kind": "question_rise", "cents": 0, "natural_rise_st": round(float(12 * np.log2(end / body)), 2)})
                     continue
                 # target contour: from the pitch where the glide starts, rise steadily (ease-in) to

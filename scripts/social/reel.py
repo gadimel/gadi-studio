@@ -209,13 +209,12 @@ class Voice:
         # speaking time only (pauses inside the line left out), the same way QA measures pace
         iv = librosa.effects.split(x.astype(np.float32), top_db=32, frame_length=1024, hop_length=256)
         dur = float(sum(b - a for a, b in iv)) / A.SR if len(iv) else len(x) / A.SR
-        if n < 3 or dur < 0.5:
+        if n < 4 or dur < 0.6:
             return x
         wps = n / dur
-        if pace["min"] - 0.1 <= wps <= pace["max"]:
+        if pace["min"] - 0.1 <= wps <= pace["max"] + 0.05:
             return x
-        # Turbo often says short punchy lines at 4+ words/s: allow a deeper (still pitch-kept) slow-down
-        f = float(np.clip(pace["target"] / wps, 0.78, 1.2))
+        f = float(np.clip(pace["target"] / wps, 0.85, 1.2))
         import subprocess, tempfile
         import soundfile as sf
         a, b = tempfile.mktemp(suffix=".wav"), tempfile.mktemp(suffix=".wav")
@@ -735,33 +734,6 @@ def render(spec, out_dir):
             out.append((cur, 0.0))
         return out
 
-    def utterances(text):
-        """The expressive voice drops the pitch of a yes/no question that runs straight on into the next
-        sentence ("...old phone? Don't delete..."): say such a question as its own utterance, so it ends
-        like a question (and the intonation shaper can find its end)."""
-        if voice.mode != "chatterbox":
-            return [text]
-        import prosody
-        out, cur = [], []
-        for sent in re.split(r"(?<=[.!?])\s+", text.strip()):
-            cur.append(sent)
-            if prosody.question_kind(sent) == "yn":
-                out.append(" ".join(cur))
-                cur = []
-        if cur:
-            out.append(" ".join(cur))
-        return out or [text]
-
-    def say_take(text, spd):
-        us = utterances(text)
-        if len(us) == 1:
-            return voice.say(text, speed=spd)
-        gap = np.zeros(int(0.14 * A.SR))
-        pieces = []
-        for u in us:
-            pieces += [voice.say(u, speed=spd), gap]
-        return np.concatenate(pieces[:-1])
-
     def synth_scene(i, mult=1.0):
         parts, words_rel, segs_rel, pos = [], [], [], 0.0
         for group, pause in takes(spec_segments[i]):
@@ -769,7 +741,7 @@ def render(spec, out_dir):
             tts = text   # keep "!" and "?": exclamations must sound like exclamations
             emos = [sg.get("emo", "neutral") for sg in group]
             spd = float(np.mean([A.EMOTIONS.get(e, A.EMOTIONS["neutral"])[0] for e in emos])) * spec.get("speed", 1.0) * voice.speed * mult
-            clip = A.fade(A.speech_level(say_take(tts, spd)))
+            clip = A.fade(A.speech_level(voice.say(tts, speed=spd)))
             dur = len(clip) / A.SR
             parts.append((pos, clip))
             ws = None
@@ -799,8 +771,7 @@ def render(spec, out_dir):
         return dict(text=" ".join(sg["t"] for sg in spec_segments[i]), clip=buf, words=words_rel, segs=segs_rel,
                     wps=len(words_rel) / max(0.3, speech), mult=mult)
 
-    voice.prepare([u for segs in spec_segments for group, _ in takes(segs)
-                   for u in utterances(" ".join(sg["t"] for sg in group))])
+    voice.prepare([" ".join(sg["t"] for sg in group) for segs in spec_segments for group, _ in takes(segs)])
     clips = [synth_scene(i) for i in range(len(scenes))]
     if voice.mode == "kokoro":  # normal conversational pace in every scene (re-synthesise, never time-stretch)
         pace = voice.cfg.get("pace_words_per_sec", {"target": 3.1, "min": 2.9, "max": 3.3})
@@ -829,7 +800,6 @@ def render(spec, out_dir):
             print("intonation shaping failed:", repr(e))
     if shaper is not None:
         voice.plans.append({"intonation": shaper.log})
-        print("intonation:", json.dumps(shaper.log)[:1500])
     for i, sc in enumerate(scenes):
         if tiktok:   # fast cuts: almost no air between lines
             lead = 0.12 if i == 0 else 0.16
