@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-20",
+ "items": {
+  "2026-12-20-copy-text-from-photo": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-20/2026-12-20-copy-text-from-photo.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-20/2026-12-20-copy-text-from-photo-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "instagram",
+   "seconds": 31.31,
+   "scene_kinds": [
+    "media",
+    "compare",
+    "media",
+    "media",
+    "talk"
+   ],
+   "theme": "sunset",
+   "cover": {
+    "layout": "minimal",
+    "palette": "cream"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.apple.com/en-us/120004",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.apple.com",
+     "scene": 2
+    },
+    {
+     "library": "screenshot",
+     "page_url": "https://support.google.com/photos/answer/7539151",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.google.com",
+     "scene": 3
+    }
+   ],
+   "warnings": [
+    "scene 0 (media): media skipped: no licensed media found (pexels: no API key; pixabay: no licensed match; commons: no licensed match)"
+   ],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t97ede277b77f": {
+      "wer": 0.333,
+      "tries": 1,
+      "seconds": 2.2
+     },
+     "t3701b01249a0": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.28
+     },
+     "t9e9482cef4c9": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 4.08
+     },
+     "tc2cad6844048": {
+      "wer": 0.062,
+      "tries": 1,
+      "seconds": 5.76
+     },
+     "t724d3df97a03": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 4.92
+     },
+     "t8f00c46b27b9": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.24
+     },
+     "t71c7f2e7ce43": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.44
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-20/2026-12-20-copy-text-from-photo-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.026,
+    "voice_over_music_db": 19.5,
+    "clipping_samples": 0,
+    "transcript_heard": "still re typing text from a photo stop your phone can copy it a recipe a receipt a note on the board you can paste it in seconds on an iphone open the photo in photos press and hold a word then tap copy on android open it in google photos tap lens then select the words you need now paste it anywhere a note a chat a search what would you copy first tell me below",
+    "median_words_per_sec": 3.31,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "5/9",
+     "yes_no_questions_rising": "2/4",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  },
+  "2026-12-20-story": {
+   "type": "story",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-20/2026-12-20-story.jpg"
+   ],
+   "ok": true
+  },
+  "2026-12-20-tt-maps-parking": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-20/2026-12-20-tt-maps-parking.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-20/2026-12-20-tt-maps-parking-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "tiktok",
+   "seconds": 14.23,
+   "scene_kinds": [
+    "media",
+    "count",
+    "count",
+    "media",
+    "talk"
+   ],
+   "theme": "teal",
+   "cover": {
+    "layout": "bold",
+    "palette": "mint"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.google.com/maps/answer/7257797?hl=en&co=GENIE.Platform%3DAndroid",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.google.com",
+     "scene": 0
+    }
+   ],
+   "warnings": [
+    "scene 3 (media): media skipped: no licensed media found (pexels: no API key; pixabay: no licensed match; commons: no licensed match)"
+   ],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "tdaaac755f56c": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.2
+     },
+     "t1e42ecaf78e9": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.16
+     },
+     "t7150fbae3456": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 1.8
+     },
+     "tcb6b1447947b": {
+      "wer": 0.1,
+      "tries": 1,
+      "seconds": 3.2
+     },
+     "t501bb16230f2": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 1.56
+     },
+     "t408b10934e7c": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 1.8
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-20/2026-12-20-tt-maps-parking-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.0,
+    "voice_over_music_db": 15.9,
+    "clipping_samples": 0,
+    "transcript_heard": "google maps can save your parking spot tap the blue dot that shows you then tap save your parking lost later tap the search bar then your parking spot okay be honest ever lost your car in a mall",
+    "median_words_per_sec": 3.76,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "3/5",
+     "yes_no_questions_rising": "2/2",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  }
+ }
+}
