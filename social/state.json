@@ -1,50 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-12-06",
-   "channel": "instagram",
-   "type": "story",
-   "pillar": "smart tech habits",
-   "hook": "question",
-   "topic": "ai-chat-privacy teaser",
-   "intro_greeting": null,
-   "buffer_id": "6b1460f3b4760ec00e08fa0b",
-   "dueAt": "2026-12-06T18:00:00+04:00"
-  },
-  {
-   "date": "2026-12-06",
-   "channel": "instagram",
-   "type": "reel",
-   "pillar": "smart tech habits",
-   "hook": "stop doing X",
-   "topic": "ai-chat-privacy",
-   "intro_greeting": "Shh, come closer! / It's Gadi, and this one stays between us.",
-   "buffer_id": "6b1460f31835e1e9e9d8fcf5",
-   "dueAt": "2026-12-06T20:00:00+04:00"
-  },
-  {
-   "date": "2026-12-06",
-   "channel": "x",
-   "type": "post",
-   "pillar": "career & online income",
-   "hook": "surprising number",
-   "topic": "wef-future-of-jobs-report-2027",
-   "intro_greeting": null,
-   "buffer_id": "6b1460f46f7991d6c5d3cac1",
-   "dueAt": "2026-12-06T12:00:00+04:00"
-  },
-  {
-   "date": "2026-12-07",
-   "channel": "tiktok",
-   "type": "video",
-   "pillar": "Gadimel e-books",
-   "hook": "question",
-   "topic": "notification-boxes",
-   "intro_greeting": "Hey! Phone in your hand? / Perfect. I'm Gadi!",
-   "buffer_id": "6b153f16917a597febb22817",
-   "dueAt": "2026-12-07T21:00:00+04:00"
-  },
-  {
    "date": "2026-12-07",
    "channel": "instagram",
    "type": "carousel",
@@ -867,6 +823,85 @@
     "Video: Vimeo-Free-Videos / Pixabay id-568 (Pixabay Content License, no attribution required; letterboxed and dark, use another next time)",
     "Screen: support.apple.com (HT201351)"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "channel": "tiktok",
+   "type": "video",
+   "format": "quick demo of a real tool",
+   "scene_kinds": [
+    "media",
+    "count",
+    "count",
+    "media",
+    "talk"
+   ],
+   "theme": "teal",
+   "cover": {
+    "layout": "bold",
+    "palette": "mint"
+   },
+   "search_phrase": "save parking Google Maps",
+   "music": {
+    "bpm": 118,
+    "progression": 2,
+    "semitones": -1
+   },
+   "topic": "google-maps-save-parking",
+   "opening_type": "real screen",
+   "ending_type": "question to the comments",
+   "buffer_post_id": "6b26ae648853afb10bd0536f",
+   "dueAt": "2026-12-20T13:00:00+04:00",
+   "made_by": "task thread (routine could not reach gadi-studio)"
+  },
+  {
+   "date": "2026-12-20",
+   "channel": "instagram",
+   "type": "story",
+   "format": "question teaser",
+   "topic": "copy-text-from-photo reel teaser (links gadimel.com/tips)",
+   "buffer_post_id": "6b26ae64c7a6e541bdd40966",
+   "dueAt": "2026-12-20T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-20",
+   "channel": "instagram",
+   "type": "reel",
+   "format": "stop doing X, do Y",
+   "scene_kinds": [
+    "media",
+    "compare",
+    "media",
+    "media",
+    "talk"
+   ],
+   "theme": "sunset",
+   "cover": {
+    "layout": "minimal",
+    "palette": "cream"
+   },
+   "search_phrase": "copy text from a photo",
+   "music": {
+    "bpm": 100,
+    "progression": 3,
+    "semitones": 1
+   },
+   "topic": "copy-text-from-photo (iPhone Live Text, Google Lens)",
+   "intro_greeting": null,
+   "opening_type": "question",
+   "ending_type": "question to the comments",
+   "buffer_post_id": "6b26ae64425e7504c4443588",
+   "dueAt": "2026-12-20T20:00:00+04:00"
+  },
+  {
+   "date": "2026-12-20",
+   "channel": "x",
+   "type": "post",
+   "format": "surprising number",
+   "topic": "ai-felt-faster-measured-slower (developer study)",
+   "buffer_post_id": "6b265ea0a35e6e409db9b617",
+   "dueAt": "2026-12-20T12:00:00+04:00",
+   "note": "Buffer draft, made by the routine on 19 Dec"
   }
  ],
  "greetings": [
