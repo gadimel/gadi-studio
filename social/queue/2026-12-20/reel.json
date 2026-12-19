@@ -1,0 +1,24 @@
+{
+ "type": "reel",
+ "platform": "instagram",
+ "slug": "2026-12-20-copy-text-from-photo",
+ "intro": false,
+ "theme": "sunset",
+ "music": {"bpm": 100, "progression": 3, "semitones": 1},
+ "cover": {"title": "Stop *retyping* photos", "face": "wink", "move": "point", "layout": "minimal", "palette": "cream", "badge": "IPHONE + ANDROID"},
+ "scenes": [
+  {"kind": "media", "title": "Still retyping?",
+   "media": {"source": "stock", "query": "person typing on laptop copying text from paper", "kind": "video"},
+   "say": [{"t": "Still *retyping* text from a photo?", "emo": "playful", "pause_after": 0.3}, {"t": "Stop. Your phone can *copy* it.", "emo": "firm"}]},
+  {"kind": "compare", "left": {"label": "Before", "text": "Typing it out, letter by letter"}, "right": {"label": "After", "text": "Press, hold, Copy"}, "at": 0.55,
+   "say": [{"t": "A recipe? A *receipt*? A note on the board?", "emo": "thinking"}, {"t": "You can paste it in *seconds*.", "emo": "excited"}]},
+  {"kind": "media", "title": "iPhone: press and hold",
+   "media": {"source": "screen", "url": "https://support.apple.com/en-us/120004", "device": "mobile", "label": "support.apple.com"},
+   "say": [{"t": "On an iPhone, open the photo in *Photos*.", "emo": "neutral"}, {"t": "Press and hold a word, then tap *Copy*.", "emo": "excited"}]},
+  {"kind": "media", "title": "Android: Google Lens",
+   "media": {"source": "screen", "url": "https://support.google.com/photos/answer/7539151", "device": "mobile", "label": "support.google.com"},
+   "say": [{"t": "On Android, open it in Google *Photos*.", "emo": "neutral"}, {"t": "Tap Lens, then select the words you *need*.", "emo": "warm"}]},
+  {"kind": "talk", "title": "What would you copy first?",
+   "say": [{"t": "Now paste it anywhere. A note, a chat, a *search*.", "emo": "warm", "pause_after": 0.3}, {"t": "What would you copy first? Tell me *below*.", "emo": "playful"}]}
+ ]
+}

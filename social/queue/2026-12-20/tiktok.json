@@ -1,0 +1,23 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-20-tt-maps-parking",
+ "intro": false,
+ "theme": "teal",
+ "music": {"bpm": 118, "progression": 2, "semitones": -1},
+ "cover": {"title": "Maps *remembers* your car", "face": "wow", "move": "point", "layout": "bold", "palette": "mint", "kicker": "Parked", "badge": "GOOGLE MAPS"},
+ "scenes": [
+  {"kind": "media", "gadi": "right",
+   "media": {"source": "screen", "url": "https://support.google.com/maps/answer/7257797?hl=en&co=GENIE.Platform%3DAndroid", "device": "mobile", "label": "support.google.com"},
+   "say": [{"t": "Google Maps can save your *parking* spot!", "emo": "excited"}]},
+  {"kind": "count", "n": "1", "title": "Tap the blue dot",
+   "say": [{"t": "Tap the blue dot that shows *you*.", "emo": "neutral"}]},
+  {"kind": "count", "n": "2", "title": "Save your parking",
+   "say": [{"t": "Then tap Save your *parking*.", "emo": "excited"}]},
+  {"kind": "media", "title": "Search bar, then parking",
+   "media": {"source": "stock", "query": "person walking in parking garage looking for car", "kind": "video"},
+   "say": [{"t": "Lost later? Tap the search bar, then your parking *spot*.", "emo": "warm"}]},
+  {"kind": "talk", "title": "Ever lost your car?",
+   "say": [{"t": "Okay, be honest.", "emo": "playful", "pause_after": 0.3}, {"t": "Ever lost your car in a *mall*?", "emo": "playful"}]}
+ ]
+}
