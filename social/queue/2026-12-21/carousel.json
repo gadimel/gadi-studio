@@ -1,0 +1,13 @@
+{
+ "type": "carousel",
+ "slug": "2026-12-21-notification-audit",
+ "slides": [
+  {"kind": "cover", "eyebrow": "Monday reset", "title": "Your phone buzzed again. Did it need to?", "body": "A 30-minute audit for a quieter week."},
+  {"kind": "tip", "n": "1", "title": "Open your notification list", "body": "iPhone: Settings, then Notifications. Android: Settings, then Notifications (names vary by phone). Every app that can ping you is there."},
+  {"kind": "tip", "n": "KEEP", "title": "Real people, real deadlines", "body": "Calls and messages from people, your calendar, sign-in codes. These stay on."},
+  {"kind": "tip", "n": "BATCH", "title": "Email, team chat, shopping", "body": "Turn off the sounds and banners. Check them at set times instead, like 10, 1 and 4."},
+  {"kind": "tip", "n": "OFF", "title": "Games, promos, news alerts", "body": "Switch them off completely. You'll still see everything when you open the app."},
+  {"kind": "tip", "n": "VIP", "title": "Let the right people through", "body": "Use Focus on iPhone or Do Not Disturb on Android, and allow the few people who must always reach you."},
+  {"kind": "cta", "title": "The full 7-day reset, free", "body": "Tame Your Notifications: focus modes for iPhone, Android and Windows, plus ready-to-copy status messages.", "button": "Link in bio"}
+ ]
+}

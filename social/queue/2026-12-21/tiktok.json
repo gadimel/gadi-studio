@@ -1,0 +1,23 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-21-tt-wifi-password",
+ "intro": false,
+ "theme": "blue",
+ "music": {"bpm": 124, "progression": 0, "semitones": 2},
+ "cover": {"title": "Your phone *knows* it", "face": "wink", "move": "point", "layout": "split", "palette": "yellow", "bg_scene": 0, "badge": "WI-FI PASSWORD"},
+ "scenes": [
+  {"kind": "media", "gadi": "right",
+   "media": {"source": "screen", "url": "https://support.apple.com/en-us/104961", "device": "mobile", "label": "support.apple.com"},
+   "say": [{"t": "Your phone knows your Wi-Fi *password*!", "emo": "excited"}]},
+  {"kind": "talk", "title": "POV: a friend asks",
+   "say": [{"t": "A friend asks for the Wi-Fi. You *panic*.", "emo": "playful"}]},
+  {"kind": "count", "n": "1", "title": "iPhone: tap the i",
+   "say": [{"t": "On an iPhone, open Settings, then *Wi-Fi*.", "emo": "neutral"}, {"t": "Tap the little i, then *Password*.", "emo": "excited"}]},
+  {"kind": "media", "title": "Android: tap Share",
+   "media": {"source": "screen", "url": "https://support.google.com/android/answer/9075847?hl=en", "device": "mobile", "label": "support.google.com"},
+   "say": [{"t": "On Android, tap your network, then *Share*.", "emo": "neutral"}, {"t": "Your friend just scans the *code*.", "emo": "warm"}]},
+  {"kind": "talk", "title": "Who asks the most?",
+   "say": [{"t": "So, who asks you for the Wi-Fi the *most*?", "emo": "playful"}]}
+ ]
+}
