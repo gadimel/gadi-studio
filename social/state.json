@@ -1,61 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-12-07",
-   "channel": "instagram",
-   "type": "carousel",
-   "pillar": "tech & science news",
-   "hook": "bold claim",
-   "topic": "week-in-tech",
-   "intro_greeting": null,
-   "buffer_id": "6b153f176f7991d6c538c968",
-   "dueAt": "2026-12-07T13:00:00+04:00"
-  },
-  {
-   "date": "2026-12-07",
-   "channel": "instagram",
-   "type": "story",
-   "pillar": "Gadimel e-books",
-   "hook": "question",
-   "topic": "tame-your-notifications e-book highlight",
-   "intro_greeting": null,
-   "buffer_id": "6b153f181835e1e9e93ee7a5",
-   "dueAt": "2026-12-07T18:00:00+04:00"
-  },
-  {
-   "date": "2026-12-07",
-   "channel": "x",
-   "type": "post",
-   "pillar": "tech & science news",
-   "hook": "surprising number",
-   "topic": "chrome-p256-certificate-distrust",
-   "intro_greeting": null,
-   "buffer_id": "6b153f188f3fff7d72e3eaa1",
-   "dueAt": "2026-12-07T09:30:00+04:00"
-  },
-  {
-   "date": "2026-12-07",
-   "channel": "x",
-   "type": "post",
-   "pillar": "career & online income",
-   "hook": "myth vs fact",
-   "topic": "how-to-get-your-first-freelance-client",
-   "intro_greeting": null,
-   "buffer_id": "6b153f18917a597febb228b5",
-   "dueAt": "2026-12-07T18:30:00+04:00"
-  },
-  {
-   "date": "2026-12-08",
-   "channel": "x",
-   "type": "post",
-   "pillar": "tech & science news",
-   "hook": "question",
-   "topic": "stepstone-survey-workers-ask-ai",
-   "intro_greeting": null,
-   "buffer_id": "6b1691800215682ff0b35433",
-   "dueAt": "2026-12-08T09:30:00+04:00"
-  },
-  {
    "date": "2026-12-08",
    "channel": "instagram",
    "type": "story",
@@ -902,6 +847,74 @@
    "buffer_post_id": "6b265ea0a35e6e409db9b617",
    "dueAt": "2026-12-20T12:00:00+04:00",
    "note": "Buffer draft, made by the routine on 19 Dec"
+  },
+  {
+   "date": "2026-12-21",
+   "channel": "instagram",
+   "type": "carousel",
+   "format": "sort into piles (keep, batch, off), 7 slides",
+   "topic": "notification-audit (free e-book Tame Your Notifications)",
+   "buffer_post_id": "6b27fe36544619e1601df729",
+   "dueAt": "2026-12-21T13:00:00+04:00",
+   "made_by": "task thread (routine could not reach gadi-studio)"
+  },
+  {
+   "date": "2026-12-21",
+   "channel": "instagram",
+   "type": "story",
+   "format": "question teaser",
+   "topic": "notification-audit teaser (links Tame Your Notifications)",
+   "buffer_post_id": "6b27fe36544619e1601df72c",
+   "dueAt": "2026-12-21T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-21",
+   "channel": "tiktok",
+   "type": "video",
+   "format": "POV mini story",
+   "scene_kinds": [
+    "media",
+    "talk",
+    "count",
+    "media",
+    "talk"
+   ],
+   "theme": "blue",
+   "cover": {
+    "layout": "split",
+    "palette": "yellow"
+   },
+   "search_phrase": "find Wi-Fi password on iPhone",
+   "music": {
+    "bpm": 124,
+    "progression": 0,
+    "semitones": 2
+   },
+   "topic": "wifi-password (iPhone Settings info Password, Android Share QR)",
+   "opening_type": "real screen",
+   "ending_type": "question to the comments",
+   "buffer_post_id": "6b27fe36cdca2b4c2a977e05",
+   "dueAt": "2026-12-21T21:00:00+04:00"
+  },
+  {
+   "date": "2026-12-21",
+   "channel": "x",
+   "type": "post",
+   "format": "news lesson",
+   "topic": "1password-breach-fake-job-interview",
+   "buffer_post_id": "6b27b025c7a6e541bd2a95ed",
+   "dueAt": "2026-12-21T09:30:00+04:00",
+   "note": "Buffer draft by routine 20 Dec"
+  },
+  {
+   "date": "2026-12-21",
+   "channel": "x",
+   "type": "post",
+   "format": "question + evidence",
+   "topic": "night-mode-sleep (Night Shift trial)",
+   "buffer_post_id": "6b27b026544619e160fe7aa5",
+   "dueAt": "2026-12-21T18:30:00+04:00",
+   "note": "Buffer draft by routine 20 Dec"
   }
  ],
  "greetings": [
