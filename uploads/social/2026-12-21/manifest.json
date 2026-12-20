@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-21",
+ "items": {
+  "2026-12-21-notification-audit": {
+   "type": "carousel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-21/2026-12-21-notification-audit-01.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-21/2026-12-21-notification-audit-02.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-21/2026-12-21-notification-audit-03.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-21/2026-12-21-notification-audit-04.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-21/2026-12-21-notification-audit-05.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-21/2026-12-21-notification-audit-06.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-21/2026-12-21-notification-audit-07.jpg"
+   ],
+   "ok": true
+  },
+  "2026-12-21-story": {
+   "type": "story",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-21/2026-12-21-story.jpg"
+   ],
+   "ok": true
+  },
+  "2026-12-21-tt-wifi-password": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-21/2026-12-21-tt-wifi-password.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-21/2026-12-21-tt-wifi-password-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "tiktok",
+   "seconds": 20.49,
+   "scene_kinds": [
+    "media",
+    "talk",
+    "count",
+    "media",
+    "talk"
+   ],
+   "theme": "blue",
+   "cover": {
+    "layout": "split",
+    "palette": "yellow"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.apple.com/en-us/104961",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.apple.com",
+     "scene": 0
+    },
+    {
+     "library": "screenshot",
+     "page_url": "https://support.google.com/android/answer/9075847?hl=en",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.google.com",
+     "scene": 3
+    }
+   ],
+   "warnings": [],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "tfe945ba8c512": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.08
+     },
+     "t5d0ed2bfabfd": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.84
+     },
+     "t2432f805de2c": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 5.24
+     },
+     "te43b85a0006c": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 4.56
+     },
+     "t78e79711cab1": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.08
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-21/2026-12-21-tt-wifi-password-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.0,
+    "voice_over_music_db": 16.1,
+    "clipping_samples": 0,
+    "transcript_heard": "your phone knows your wi fi password a friend asks for the wi fi you panic on an iphone open settings then wi fi tap the little i then password on android tap your network then share your friend just scans the code so who asks you for the wi fi the most",
+    "median_words_per_sec": 3.55,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "2/7",
+     "yes_no_questions_rising": "1/1",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  }
+ }
+}
