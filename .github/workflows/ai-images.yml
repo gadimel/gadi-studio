@@ -1,0 +1,58 @@
+# Makes AI cover images for gadimel.com news and articles (scripts/ai_images/generate.py).
+# Started by the site build with image prompts only (never article text); the images are served by
+# GitHub Pages and the site picks them up. Needs the secrets CF_ACCOUNT_ID and CF_API_TOKEN
+# (a Cloudflare token with the Workers AI permission only).
+name: AI images
+
+on:
+  repository_dispatch:
+    types: [ai-images]
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: 'JSON list of {"kind": "news"|"articles", "id": "...", "prompt": "..."}'
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-images
+  cancel-in-progress: false
+
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow
+        run: pip install --quiet pillow
+
+      - name: Generate images
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          JOBS: ${{ toJSON(github.event.client_payload.jobs || github.event.inputs.jobs) }}
+        run: |
+          # A workflow_dispatch input arrives as a JSON string inside JSON; unwrap it once.
+          JOBS=$(python3 -c 'import json,os;j=json.loads(os.environ["JOBS"]);print(j if isinstance(j,str) else json.dumps(j))')
+          export JOBS
+          python3 scripts/ai_images/generate.py
+
+      - name: Publish images
+        if: always()
+        run: |
+          [ -d ai-images ] || exit 0
+          git add ai-images
+          git diff --cached --quiet && exit 0
+          git config user.name "gadimel-bot"
+          git config user.email "info@gadimel.com"
+          git commit -q -m "AI images"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
