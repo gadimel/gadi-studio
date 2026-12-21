@@ -1,0 +1,22 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-22-tt-gmail-big-emails",
+ "intro": false,
+ "theme": "violet",
+ "music": {"bpm": 110, "progression": 1, "semitones": -2},
+ "cover": {"title": "Gmail full? *Search* this", "face": "wow", "move": "point", "layout": "photo", "palette": "violet", "bg_scene": 0, "badge": "TRY THIS TODAY"},
+ "scenes": [
+  {"kind": "media", "gadi": "right",
+   "media": {"source": "screen", "url": "https://support.google.com/mail/answer/7190?hl=en", "device": "mobile", "label": "support.google.com"},
+   "say": [{"t": "Your Gmail is *full*? Try this!", "emo": "excited"}]},
+  {"kind": "hook", "headline": ["Type this:", "larger:10M"],
+   "say": [{"t": "To free up Gmail storage, open the search *bar*.", "emo": "neutral"}, {"t": "Then type *this*.", "emo": "playful"}]},
+  {"kind": "count", "n": "1", "title": "Delete what you don't need",
+   "say": [{"t": "Every email over ten megabytes shows *up*.", "emo": "surprised"}, {"t": "Delete the ones you don't *need*.", "emo": "firm"}]},
+  {"kind": "count", "n": "2", "title": "Empty the Bin",
+   "say": [{"t": "Then empty the *Bin*. Until you do, they still count.", "emo": "warm"}]},
+  {"kind": "talk", "title": "How full is yours?",
+   "say": [{"t": "So, how *full* is your Gmail right now?", "emo": "playful"}]}
+ ]
+}
