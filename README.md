@@ -10,6 +10,8 @@ The renderer behind Gadimel's short videos on TikTok and Instagram, hosted by Ga
   `https://gadimel.github.io/gadi-studio/uploads/social/<date>/` for scheduling.
 - `.github/workflows/ai-images.yml` makes AI cover images for gadimel.com news and articles from image
   prompts only (never article text) into `ai-images/`, which the site build picks up from GitHub Pages.
+- `.github/workflows/ai-clips.yml` makes short AI video clips (B-roll, intros, before/after) with sound on
+  Kaggle's free GPU into `uploads/ai-clips/`. See `scripts/ai_clips/README.md`.
 - `.github/workflows/indexnow.yml` tells IndexNow search engines about new gadimel.com pages.
 - Gadimel's own site images are fetched from https://gadimel.com when a spec uses them.
 
