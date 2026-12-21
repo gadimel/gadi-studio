@@ -1,0 +1,29 @@
+{
+ "about": "First test batch: B-roll for Gadimel tech-tip videos. Vertical 480x832, 81 frames (about 3.4 s). No text in the picture: AI letters come out garbled, captions are added by the social renderer.",
+ "jobs": [
+  {
+   "name": "intro-phone-glow",
+   "prompt": "Cinematic close-up of a sleek black smartphone floating and slowly rotating in a dark studio, glowing cyan and violet neon circuit lines race across its glass back and light up, small light particles drift around it, smooth camera push-in, shallow depth of field, high contrast, crisp reflections, premium tech commercial look.",
+   "seed": 11,
+   "sound": {"music": {"bpm": 118, "gain": 0.5, "progression": 2},
+             "sfx": [{"type": "whoosh", "at": 0.0}, {"type": "riser", "at": 1.6, "gain": 0.8},
+                     {"type": "impact", "at": 2.6, "gain": 0.9}]}
+  },
+  {
+   "name": "broll-night-desk",
+   "prompt": "Cozy night workspace, hands typing quickly on a laptop keyboard, the screen's soft blue glow lights the hands and a mug of steaming tea, warm desk lamp on the side, city lights blurred into bokeh through the window behind, slow sideways dolly shot, realistic, calm and focused mood, soft film grain.",
+   "seed": 23,
+   "sound": {"music": {"bpm": 96, "gain": 0.6, "progression": 1, "semitones": -2},
+             "sfx": [{"type": "click", "at": 0.4, "gain": 0.5}, {"type": "click", "at": 0.7, "gain": 0.5},
+                     {"type": "click", "at": 1.1, "gain": 0.5}, {"type": "click", "at": 1.5, "gain": 0.5}]}
+  },
+  {
+   "name": "before-after-clean-desk",
+   "prompt": "A cluttered, messy computer desk covered in tangled cables, crumpled papers and scattered gadgets magically tidies itself: the cables untangle and slide away, the papers fold into a neat stack, and the scene turns into a clean minimal desk with one glowing monitor and a small plant, bright soft morning light, static camera, satisfying transformation, photorealistic.",
+   "seed": 37,
+   "sound": {"music": {"bpm": 110, "gain": 0.45},
+             "sfx": [{"type": "riser", "at": 0.3, "gain": 0.7}, {"type": "whoosh", "at": 1.2},
+                     {"type": "shimmer", "at": 2.4, "gain": 0.9}]}
+  }
+ ]
+}
