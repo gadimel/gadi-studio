@@ -1,61 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-12-08",
-   "channel": "instagram",
-   "type": "story",
-   "pillar": "smart tech habits",
-   "hook": "bold claim",
-   "topic": "ai-asks-first teaser",
-   "intro_greeting": null,
-   "buffer_id": "6b16917f3564661f451cd381",
-   "dueAt": "2026-12-08T18:00:00+04:00"
-  },
-  {
-   "date": "2026-12-08",
-   "channel": "x",
-   "type": "post",
-   "pillar": "smart tech habits",
-   "hook": "bold claim",
-   "topic": "how-to-stop-procrastinating",
-   "intro_greeting": null,
-   "buffer_id": "6b1691800215682ff0b35471",
-   "dueAt": "2026-12-08T18:30:00+04:00"
-  },
-  {
-   "date": "2026-12-08",
-   "channel": "instagram",
-   "type": "reel",
-   "pillar": "smart tech habits",
-   "hook": "before/after",
-   "topic": "ai-asks-first (end prompt with 'ask me 5 questions first')",
-   "intro_greeting": "Hey, hold on! / I'm Gadi!",
-   "buffer_id": "6b16917f7efd394917f3b37b",
-   "dueAt": "2026-12-08T20:00:00+04:00"
-  },
-  {
-   "date": "2026-12-08",
-   "channel": "tiktok",
-   "type": "video",
-   "pillar": "smart tech habits",
-   "hook": "before/after",
-   "topic": "ai-asks-first (end prompt with 'ask me 5 questions first')",
-   "intro_greeting": "Hey, hold on! / I'm Gadi!",
-   "buffer_id": "6b16917e7fdb9995a0815185",
-   "dueAt": "2026-12-08T21:00:00+04:00"
-  },
-  {
-   "date": "2026-12-09",
-   "channel": "tiktok",
-   "type": "video",
-   "pillar": "smart tech habits",
-   "hook": "myth vs fact",
-   "topic": "passkey-myths",
-   "intro_greeting": "Wait, quick one! / I'm Gadi!",
-   "buffer_id": "6b17e3248962363c2501aad3",
-   "dueAt": "2026-12-09T21:00:00+04:00"
-  },
-  {
    "date": "2026-12-09",
    "channel": "instagram",
    "type": "carousel",
@@ -915,6 +860,95 @@
    "buffer_post_id": "6b27b026544619e160fe7aa5",
    "dueAt": "2026-12-21T18:30:00+04:00",
    "note": "Buffer draft by routine 20 Dec"
+  },
+  {
+   "date": "2026-12-22",
+   "channel": "instagram",
+   "type": "story",
+   "format": "question teaser",
+   "topic": "stolen-phone-protection teaser (links Lock Down Your Accounts)",
+   "buffer_post_id": "6b2916490490cf8081627e12",
+   "dueAt": "2026-12-22T18:00:00+04:00",
+   "made_by": "task thread (routine could not reach gadi-studio)"
+  },
+  {
+   "date": "2026-12-22",
+   "channel": "instagram",
+   "type": "reel",
+   "format": "myth vs fact",
+   "scene_kinds": [
+    "myth",
+    "media",
+    "text",
+    "media",
+    "talk"
+   ],
+   "theme": "night",
+   "cover": {
+    "layout": "bold",
+    "palette": "navy"
+   },
+   "search_phrase": "stolen phone protection",
+   "music": {
+    "bpm": 98,
+    "progression": 2,
+    "semitones": -1
+   },
+   "topic": "stolen-phone-protection (iPhone Stolen Device Protection, Android Theft Detection Lock)",
+   "intro_greeting": null,
+   "opening_type": "bold claim",
+   "ending_type": "question to the comments",
+   "buffer_post_id": "6b291649757db72e6df871c6",
+   "dueAt": "2026-12-22T20:00:00+04:00"
+  },
+  {
+   "date": "2026-12-22",
+   "channel": "tiktok",
+   "type": "video",
+   "format": "challenge (try this today)",
+   "scene_kinds": [
+    "media",
+    "hook",
+    "count",
+    "count",
+    "talk"
+   ],
+   "theme": "violet",
+   "cover": {
+    "layout": "photo",
+    "palette": "violet"
+   },
+   "search_phrase": "free up Gmail storage",
+   "music": {
+    "bpm": 110,
+    "progression": 1,
+    "semitones": -2
+   },
+   "topic": "gmail-big-emails (larger:10M, empty Bin)",
+   "opening_type": "real screen",
+   "ending_type": "question to the comments",
+   "buffer_post_id": "6b29164a0490cf8081627e81",
+   "dueAt": "2026-12-22T21:00:00+04:00"
+  },
+  {
+   "date": "2026-12-22",
+   "channel": "x",
+   "type": "post",
+   "format": "news + catch",
+   "topic": "chatgpt-live-video",
+   "buffer_post_id": "6b2901c0e68c80fa912defb1",
+   "dueAt": "2026-12-22T09:30:00+04:00",
+   "note": "Buffer draft by routine 21 Dec"
+  },
+  {
+   "date": "2026-12-22",
+   "channel": "x",
+   "type": "post",
+   "format": "question + evidence",
+   "topic": "school-phone-bans-grades",
+   "buffer_post_id": "6b2901c068c446cb9ac884cf",
+   "dueAt": "2026-12-22T18:30:00+04:00",
+   "note": "Buffer draft by routine 21 Dec"
   }
  ],
  "greetings": [
