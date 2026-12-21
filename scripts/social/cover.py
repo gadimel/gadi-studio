@@ -186,7 +186,9 @@ def _title(d, words, x, y, max_w, max_lines, size, pal, fg=None, stroke=0, cente
 
 def _brand(d, fg, chip):
     d.rounded_rectangle((70, 90, 128, 148), radius=14, fill=chip + (255,))
-    d.text((99, 120), "G", font=_font("Inter-Black.otf", 40), fill=WHITE + (255,), anchor="mm")
+    # a light chip (white on "mint", yellow on "violet") needs a dark "G", or the logo vanishes
+    light = 0.299 * chip[0] + 0.587 * chip[1] + 0.114 * chip[2] > 170
+    d.text((99, 120), "G", font=_font("Inter-Black.otf", 40), fill=((12, 16, 30) if light else WHITE) + (255,), anchor="mm")
     d.text((146, 120), "GADIMEL", font=_font("Inter-Black.otf", 38), fill=fg + (255,), anchor="lm")
 
 
