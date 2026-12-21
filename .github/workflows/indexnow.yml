@@ -1,0 +1,36 @@
+# Tells Bing, Yandex and other IndexNow search engines about new or changed gadimel.com pages, so they are
+# crawled within minutes instead of days. Reads the live public sitemaps only (scripts/indexnow/ping.py);
+# no secrets. Moved here from the private site repo, where it used paid Actions minutes.
+name: IndexNow
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */2 * * *' # every 2 hours
+
+permissions:
+  contents: write
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Submit new or changed pages
+        run: python3 scripts/indexnow/ping.py
+
+      - name: Save state
+        run: |
+          git add scripts/indexnow/state.json
+          git diff --cached --quiet && exit 0
+          git config user.name "gadimel-bot"
+          git config user.email "info@gadimel.com"
+          git commit -q -m "IndexNow: state"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
