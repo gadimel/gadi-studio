@@ -1,0 +1,188 @@
+{
+ "date": "2026-12-22",
+ "items": {
+  "2026-12-22-stolen-phone-protection": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-22/2026-12-22-stolen-phone-protection.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-22/2026-12-22-stolen-phone-protection-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "instagram",
+   "seconds": 34.57,
+   "scene_kinds": [
+    "myth",
+    "media",
+    "text",
+    "media",
+    "talk"
+   ],
+   "theme": "night",
+   "cover": {
+    "layout": "bold",
+    "palette": "navy"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.apple.com/en-us/120340",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.apple.com",
+     "scene": 1
+    },
+    {
+     "library": "screenshot",
+     "page_url": "https://support.google.com/android/answer/15146908?hl=en",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.google.com",
+     "scene": 3
+    }
+   ],
+   "warnings": [],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t99f13874f1bf": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.8
+     },
+     "t3a9d6d75575f": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.72
+     },
+     "tb202f926cb0d": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 8.04
+     },
+     "ta73348282ec1": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 6.44
+     },
+     "t1eee7995d912": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 6.44
+     },
+     "t4d0a1d5e95c0": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.64
+     },
+     "t1e5e26f1933d": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.28
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-22/2026-12-22-stolen-phone-protection-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.025,
+    "voice_over_music_db": 19.6,
+    "clipping_samples": 0,
+    "transcript_heard": "someone sees your passcode then steals your phone is everything gone not if you turn this on on an iphone it's called stolen device protection away from home saved passwords need your face not your passcode open settings then face id and passcode tap stolen device protection and turn it on on android open settings then google all services theft protection then theft detection lock it might already be on check it's night was yours on tell me below",
+    "median_words_per_sec": 3.28,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "5/10",
+     "yes_no_questions_rising": "2/2",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  },
+  "2026-12-22-story": {
+   "type": "story",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-22/2026-12-22-story.jpg"
+   ],
+   "ok": true
+  },
+  "2026-12-22-tt-gmail-big-emails": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-22/2026-12-22-tt-gmail-big-emails.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-22/2026-12-22-tt-gmail-big-emails-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "tiktok",
+   "seconds": 19.47,
+   "scene_kinds": [
+    "media",
+    "hook",
+    "count",
+    "count",
+    "talk"
+   ],
+   "theme": "violet",
+   "cover": {
+    "layout": "photo",
+    "palette": "violet"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.google.com/mail/answer/7190?hl=en",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.google.com",
+     "scene": 0
+    }
+   ],
+   "warnings": [],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t1ef354e60aa6": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.44
+     },
+     "te51f0b9fd722": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.92
+     },
+     "t44e9c04a3ab7": {
+      "wer": 0.077,
+      "tries": 1,
+      "seconds": 4.68
+     },
+     "t9ff6ffea1542": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.4
+     },
+     "tbb47b735c907": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.44
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-22/2026-12-22-tt-gmail-big-emails-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.02,
+    "voice_over_music_db": 20.0,
+    "clipping_samples": 0,
+    "transcript_heard": "your gmail is full try this to free up gmail storage open the search bar then type this every email over 10 megabytes shows up delete the ones you don't need then empty the bin until you do they still count so how full is your gmail right now",
+    "median_words_per_sec": 3.24,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "2/7",
+     "yes_no_questions_rising": "2/2",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  }
+ }
+}
