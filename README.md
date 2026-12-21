@@ -8,6 +8,9 @@ The renderer behind Gadimel's short videos on TikTok and Instagram, hosted by Ga
 - `.github/workflows/social-queue.yml` renders a day when its queue folder is pushed and commits the
   results to `uploads/social/<date>/`, which GitHub Pages serves at
   `https://gadimel.github.io/gadi-studio/uploads/social/<date>/` for scheduling.
+- `.github/workflows/ai-images.yml` makes AI cover images for gadimel.com news and articles from image
+  prompts only (never article text) into `ai-images/`, which the site build picks up from GitHub Pages.
+- `.github/workflows/indexnow.yml` tells IndexNow search engines about new gadimel.com pages.
 - Gadimel's own site images are fetched from https://gadimel.com when a spec uses them.
 
 ## Rights
