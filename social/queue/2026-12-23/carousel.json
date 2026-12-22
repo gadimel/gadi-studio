@@ -1,0 +1,14 @@
+{
+ "type": "carousel",
+ "slug": "2026-12-23-counter-offer-email",
+ "slides": [
+  {"kind": "cover", "eyebrow": "Got a job offer?", "title": "Your counter offer email, line by line", "body": "One real example in 128 words. Copy the structure, not the numbers.", "image": "uploads/articles/counter-offer-email.jpg"},
+  {"kind": "story", "eyebrow": "Pew Research Center, 2023", "title": "Most people who asked got more", "body": "Of US workers who asked for higher pay on their offer, 28% got the amount they asked for and 38% got more than the first offer. 35% kept the original.", "image": "uploads/articles/counter-offer-email-chart-1.png"},
+  {"kind": "tip", "n": "01", "title": "Thank them, then say yes to the job", "body": "Name one real thing you liked about the role. It shows you are negotiating to join, not shopping around."},
+  {"kind": "tip", "n": "02", "title": "Ask for one precise number", "body": "\"I'm asking for $86,500\" reads as researched. In Columbia Business School studies, people moved less from precise first offers than from round ones."},
+  {"kind": "tip", "n": "03", "title": "Put the reason in the same sentence", "body": "Pay data for the role and level, plus the skills the job needs. One line the recruiter can repeat to whoever approves the budget."},
+  {"kind": "tip", "n": "04", "title": "Using a range? Start at your target", "body": "$86,500 to $90,000 can help you. $83,000 to $86,500 tells them the lower number is fine."},
+  {"kind": "tip", "n": "05", "title": "Offer a 15-minute call", "body": "Put the number in writing, keep the tone warm, and offer a short talk. About 150 words is enough."},
+  {"kind": "cta", "title": "The full annotated email, free", "body": "Every line explained, plus email vs phone and what to change if the salary band is fixed.", "button": "Link in bio"}
+ ]
+}

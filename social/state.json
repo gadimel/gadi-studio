@@ -1264,6 +1264,30 @@
    "topic": "old-phone-handover (back up, sign out, erase; free e-book in caption)",
    "pillar": "smart tech habits",
    "hook": "stop doing X"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "whatsapp-edit-message (15 minutes, long press > Edit)",
+   "pillar": "smart tech habits",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "counter-offer-email carousel (Pew 2023, precise number, range at target)",
+   "pillar": "career & online income",
+   "hook": "bold claim"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "claude-opus-5-6 (X)",
+   "pillar": "tech & science news",
+   "hook": "news + catch"
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "counter-offer-pew (X)",
+   "pillar": "career & online income",
+   "hook": "surprising number"
   }
  ],
  "videos": [
@@ -1489,6 +1513,34 @@
    "media_credits": [
     "Video: Vimeo-Free-Videos / Pixabay id-568 (Pixabay Content License, no attribution required; letterboxed and dark, use another next time)",
     "Screen: support.apple.com (HT201351)"
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "2026-12-23-tt-whatsapp-edit",
+   "platform": "tiktok",
+   "format": "before/after",
+   "scene_kinds": [
+    "media",
+    "compare",
+    "quiz",
+    "talk"
+   ],
+   "theme": "emerald",
+   "music": {
+    "bpm": 120,
+    "progression": 3,
+    "semitones": 1
+   },
+   "cover": {
+    "layout": "bold",
+    "palette": "coral"
+   },
+   "search_phrase": "edit WhatsApp message",
+   "opening": "question over real screen (cold open, one 5-word line)",
+   "ending": "question to the comments",
+   "media_credits": [
+    "Screen: blog.whatsapp.com"
    ]
   }
  ]

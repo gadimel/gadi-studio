@@ -1,0 +1,22 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-23-tt-whatsapp-edit",
+ "intro": false,
+ "theme": "emerald",
+ "music": {"bpm": 120, "progression": 3, "semitones": 1},
+ "cover": {"title": "Typo sent? You get *15* minutes", "face": "wink", "move": "point", "layout": "bold", "palette": "coral", "kicker": "15", "badge": "WHATSAPP TIP"},
+ "scenes": [
+  {"kind": "media", "gadi": "right",
+   "media": {"source": "screen", "url": "https://blog.whatsapp.com/now-you-can-edit-your-whatsapp-messages?lang=en", "device": "mobile", "label": "blog.whatsapp.com"},
+   "say": [{"t": "Sent a *typo* on WhatsApp?", "emo": "surprised"}]},
+  {"kind": "compare", "at": 0.5,
+   "left": {"label": "Before", "text": "See you at 8 tonihgt"},
+   "right": {"label": "After", "text": "See you at 8 tonight (edited)"},
+   "say": [{"t": "Don't delete it. You can *edit* a WhatsApp message.", "emo": "firm"}, {"t": "Long press it, then tap Edit.", "emo": "playful"}]},
+  {"kind": "quiz", "question": "How long do you get?", "options": ["5 minutes", "15 minutes", "1 hour"], "answer": 1, "at": 0.6,
+   "say": [{"t": "How long do you get? Five *minutes*? An hour?", "emo": "thinking"}, {"t": "*Fifteen* minutes after you send it!", "emo": "excited"}]},
+  {"kind": "talk", "title": "Your worst typo?",
+   "say": [{"t": "In the chat, they only see the *new* text, marked edited.", "emo": "warm"}, {"t": "So, what's the *worst* typo you ever sent?", "emo": "playful"}]}
+ ]
+}

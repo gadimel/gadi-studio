@@ -1,6 +1,18 @@
 {
  "insights": [
   {
+   "date": "2026-12-22",
+   "text": "TEST closed (first-scene length, opened 17 Dec): 17 Dec TikTok (one 4-word line) matured to 154 views, 2.04 s avg watch, under the 2.6 s rule. Per its rule, next test is the visual opening. 18 Dec TikTok (text-slide opening, quiz) settled at 150 views, 1.46 s; 16 Dec 359 views, 2.03 s; 15 Dec 331 views, 1.73 s."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "TEST opened (one variable: TikTok visual opening, thing itself vs slide), counted from 20 Dec: scene 1 is a real product screen or footage with one text layer. Baseline: slide/stat/Gadi openings 13-18 Dec averaged about 1.8 s avg watch. Decision rule: if the 20-23 Dec TikToks average >= 2.3 s avg watch after 48 h (about +25%), keep thing-itself openings as the default; otherwise test hook wording next. Buffer reports no 2-second retention, so the owner should read it in TikTok Studio for these 4 videos."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "IG reel 17 Dec (lost phone, POV over footage) matured to 6.22 s avg watch, 60 views, 35 reach, 1 save: still the best IG hold. Carousels keep 1 save at 16-27 reach. X 14-21 Dec: 1-5 impressions per post, still a distribution issue. Metrics for 19-21 Dec posts not in Buffer yet. Applied 23 Dec: career pillar (underused since 18 Dec) as a save-worthy carousel; TikTok stays on a practical messaging tip with a real-screen opening (test set-up unchanged)."
+  },
+  {
    "date": "2026-12-18",
    "text": "IG reel 17 Dec (lost phone, POV over real footage, no greeting): 5.33 s avg watch after ~18 h, the longest of any reel so far, on 51 views and 31 reach. Applied 19 Dec: phone topic again (handing over an old phone), cold open over footage, new countdown format."
   },
@@ -107,18 +119,6 @@
   {
    "date": "2026-12-09",
    "text": "IG Reel 8 Dec (AI drafts, before/after): 160 views, 123 reach, 1 share, 0 saves. Privacy/security (6 Dec) is still the only reel with saves (3). TikTok 7 Dec e-book video settled at 181 views / 1.75 s, confirming e-books work better outside the video slot."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "X 6-9 Dec: 0-2 impressions per post, 0 clicks, across news, myth-vs-fact and question hooks. Still a distribution problem, not a copy one; the owner should check the X account (new-account limits, profile, following)."
-  },
-  {
-   "date": "2026-12-08",
-   "text": "TikTok 7 Dec (e-book pillar, question hook 'Does your phone buzz all day?'): 86 views, 1.44 s avg watch vs 184 views / 2.35 s on 6 Dec (privacy, 'stop doing X'). E-book-led video is the weakest so far; keep e-book promos in captions/carousels/stories, not as the video topic, until retention improves."
-  },
-  {
-   "date": "2026-12-08",
-   "text": "IG carousel 7 Dec (week in tech, bolder cover): reach 12, 2 saves, 6 likes, 1 comment. Bolder cover did not lift reach, but save rate stays high (~17%). Carousels earn saves; reach must come from reels."
   }
  ]
 }
