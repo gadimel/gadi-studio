@@ -1,0 +1,99 @@
+{
+ "date": "2026-12-23",
+ "items": {
+  "2026-12-23-counter-offer-email": {
+   "type": "carousel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-23/2026-12-23-counter-offer-email-01.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-23/2026-12-23-counter-offer-email-02.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-23/2026-12-23-counter-offer-email-03.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-23/2026-12-23-counter-offer-email-04.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-23/2026-12-23-counter-offer-email-05.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-23/2026-12-23-counter-offer-email-06.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-23/2026-12-23-counter-offer-email-07.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-23/2026-12-23-counter-offer-email-08.jpg"
+   ],
+   "ok": true
+  },
+  "2026-12-23-story": {
+   "type": "story",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-23/2026-12-23-story.jpg"
+   ],
+   "ok": true
+  },
+  "2026-12-23-tt-whatsapp-edit": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-23/2026-12-23-tt-whatsapp-edit.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-23/2026-12-23-tt-whatsapp-edit-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "tiktok",
+   "seconds": 19.11,
+   "scene_kinds": [
+    "media",
+    "compare",
+    "quiz",
+    "talk"
+   ],
+   "theme": "emerald",
+   "cover": {
+    "layout": "bold",
+    "palette": "coral"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://blog.whatsapp.com/now-you-can-edit-your-whatsapp-messages?lang=en",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "blog.whatsapp.com",
+     "scene": 0
+    }
+   ],
+   "warnings": [],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "te4858c96c21b": {
+      "wer": 0.2,
+      "tries": 1,
+      "seconds": 1.76
+     },
+     "t83822d8ee871": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 4.28
+     },
+     "t565e4ded47be": {
+      "wer": 0.133,
+      "tries": 1,
+      "seconds": 4.56
+     },
+     "t05667b952685": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 5.72
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-23/2026-12-23-tt-whatsapp-edit-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.056,
+    "voice_over_music_db": 17.3,
+    "clipping_samples": 0,
+    "transcript_heard": "send a typo on whatsapp don't delete it you can edit a whatsapp message long press it then tap edit how long do you get 5 minutes an hour 15 minutes after you send it in the chat they only see the new text marked edited so what's the worst typo you ever sent",
+    "median_words_per_sec": 3.53,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "2/4",
+     "yes_no_questions_rising": "3/3",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  }
+ }
+}
