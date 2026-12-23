@@ -2,24 +2,129 @@
  "type": "reel",
  "platform": "instagram",
  "slug": "2026-12-24-out-of-office-message",
- "intro": [{"t": "Hey, almost on holiday?", "emo": "playful", "pause_after": 0.4}, {"t": "It's me, *Gadi*!", "emo": "excited"}],
+ "intro": [
+  {
+   "t": "Hey, almost on holiday?",
+   "emo": "playful",
+   "pause_after": 0.4
+  },
+  {
+   "t": "It's me, *Gadi*!",
+   "emo": "excited"
+  }
+ ],
  "theme": "teal",
- "music": {"bpm": 106, "progression": 1, "semitones": 2},
- "cover": {"title": "Your auto reply needs a *date*", "face": "wink", "move": "point", "layout": "photo", "palette": "yellow", "badge": "BEFORE YOU LOG OFF"},
+ "music": {
+  "bpm": 106,
+  "progression": 1,
+  "semitones": 2
+ },
+ "cover": {
+  "title": "Your auto reply needs a *date*",
+  "face": "wink",
+  "move": "point",
+  "layout": "photo",
+  "palette": "yellow",
+  "badge": "BEFORE YOU LOG OFF"
+ },
  "scenes": [
-  {"kind": "media", "gadi": "right",
-   "media": {"source": "stock", "query": "person closing laptop at home desk evening", "kind": "video"},
-   "say": [{"t": "Most out of office replies say *nothing* useful.", "emo": "firm"}]},
-  {"kind": "compare", "at": 0.5,
-   "left": {"label": "Before", "text": "I'm away. Sorry for any inconvenience!"},
-   "right": {"label": "After", "text": "Back on January 5. Urgent? Email Sam."},
-   "say": [{"t": "This one says sorry, and that's it.", "emo": "thinking"}, {"t": "This one gives a *date* and a person to ask.", "emo": "excited"}]},
-  {"kind": "quiz", "question": "What does it need most?", "options": ["An apology", "A return date", "Emojis"], "answer": 1, "at": 0.6,
-   "say": [{"t": "So what does every reply *need* most?", "emo": "playful"}, {"t": "The *day* you're back. A real date, not soon.", "emo": "firm"}]},
-  {"kind": "media", "title": "Settings > See all settings > Vacation responder",
-   "media": {"source": "screen", "url": "https://support.google.com/mail/answer/25922?hl=en", "device": "mobile", "label": "support.google.com"},
-   "say": [{"t": "In Gmail, open Settings, then See all settings.", "emo": "neutral"}, {"t": "Turn on Vacation *responder*, set the dates, and save.", "emo": "warm"}]},
-  {"kind": "text", "headline": ["Date.", "Backup person.", "Done."], "stamp": "SAVE",
-   "say": [{"t": "Three *short* lines, and you can really switch off.", "emo": "warm", "pause_after": 0.3}, {"t": "Save this for your last day before the break!", "emo": "excited"}]}
+  {
+   "kind": "hook",
+   "headline": [
+    "Most out of office",
+    "replies say",
+    "nothing useful"
+   ],
+   "stamp": "NOTHING",
+   "say": [
+    {
+     "t": "Most out of office replies say *nothing* useful.",
+     "emo": "firm"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "at": 0.5,
+   "left": {
+    "label": "Before",
+    "text": "I'm away. Sorry for any inconvenience!"
+   },
+   "right": {
+    "label": "After",
+    "text": "Back on January 5. Urgent? Email Sam."
+   },
+   "say": [
+    {
+     "t": "This one says sorry, and that's it.",
+     "emo": "thinking"
+    },
+    {
+     "t": "This one gives a *date* and a person to ask.",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "question": "What does it need most?",
+   "options": [
+    "An apology",
+    "A return date",
+    "Emojis"
+   ],
+   "answer": 1,
+   "at": 0.6,
+   "say": [
+    {
+     "t": "So what's the *one* thing every reply needs?",
+     "emo": "playful"
+    },
+    {
+     "t": "The *day* you return. A real date, not soon.",
+     "emo": "firm"
+    }
+   ]
+  },
+  {
+   "kind": "media",
+   "title": "Vacation responder",
+   "media": {
+    "source": "screen",
+    "url": "https://support.google.com/mail/answer/25922?hl=en",
+    "device": "mobile",
+    "label": "support.google.com"
+   },
+   "say": [
+    {
+     "t": "In Gmail, open Settings, then See all settings.",
+     "emo": "neutral"
+    },
+    {
+     "t": "Turn on Vacation *responder*, set the dates, and save.",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "headline": [
+    "Date.",
+    "Backup person.",
+    "Done."
+   ],
+   "stamp": "SAVE",
+   "say": [
+    {
+     "t": "Three *short* lines, and you can really switch off.",
+     "emo": "warm",
+     "pause_after": 0.3
+    },
+    {
+     "t": "Save this for your last day before the break!",
+     "emo": "excited"
+    }
+   ]
+  }
  ]
 }
