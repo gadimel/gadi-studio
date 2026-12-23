@@ -1,61 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-12-10",
-   "channel": "instagram",
-   "type": "story",
-   "pillar": "smart tech habits",
-   "hook": "bold claim",
-   "topic": "battery-real-enemy teaser",
-   "intro_greeting": null,
-   "buffer_id": "6b193533d814485e6b441d5c",
-   "dueAt": "2026-12-10T18:00:00+04:00"
-  },
-  {
-   "date": "2026-12-10",
-   "channel": "x",
-   "type": "post",
-   "pillar": "smart tech habits",
-   "hook": "question",
-   "topic": "is-multitasking-bad",
-   "intro_greeting": null,
-   "buffer_id": "6b1935349ed241940f4d1e97",
-   "dueAt": "2026-12-10T18:30:00+04:00"
-  },
-  {
-   "date": "2026-12-10",
-   "channel": "instagram",
-   "type": "reel",
-   "pillar": "smart tech habits",
-   "hook": "bold claim (open loop)",
-   "topic": "battery-real-enemy (phone battery myths)",
-   "intro_greeting": "Hey, low battery friend! / I'm Gadi!",
-   "buffer_id": "6b1935320c15b93086655a05",
-   "dueAt": "2026-12-10T20:00:00+04:00"
-  },
-  {
-   "date": "2026-12-10",
-   "channel": "tiktok",
-   "type": "video",
-   "pillar": "smart tech habits",
-   "hook": "bold claim (open loop)",
-   "topic": "battery-real-enemy (phone battery myths)",
-   "intro_greeting": "Hey, low battery friend! / I'm Gadi!",
-   "buffer_id": "6b193528f3695070411a9aab",
-   "dueAt": "2026-12-10T21:00:00+04:00"
-  },
-  {
-   "date": "2026-12-12",
-   "pillar": "tech & science news",
-   "hook": "week-in-tech recap",
-   "topic": "week-in-tech recap (Patch Tuesday, DoorDash breach, Vevo shutdown, EVE 100C battery)",
-   "channel": "x",
-   "type": "post",
-   "intro_greeting": null,
-   "buffer_id": "6b1bd5ee829a22c579a9d5c2",
-   "dueAt": "2026-12-12T12:00:00+04:00"
-  },
-  {
    "date": "2026-12-12",
    "pillar": "smart tech habits",
    "hook": "numbered promise",
@@ -980,6 +925,137 @@
    "voice_engine": "chatterbox-turbo",
    "buffer_post_id": "6b2a5609450091ed15ff42fa",
    "dueAt": "2026-12-23T21:00:00+04:00"
+  },
+  {
+   "date": "2026-12-24",
+   "theme": "blue",
+   "cover": {
+    "layout": "split",
+    "palette": "mint"
+   },
+   "music": {
+    "bpm": 114,
+    "progression": 0,
+    "semitones": -2
+   },
+   "scene_kinds": [
+    "media",
+    "text",
+    "compare",
+    "stat",
+    "text"
+   ],
+   "search_phrase": "Gmail out of office",
+   "intro": null,
+   "media_credits": [
+    "Screen: support.google.com"
+   ],
+   "channel": "tiktok",
+   "type": "video",
+   "pillar": "smart tech habits",
+   "format": "one-tip deep dive",
+   "hook_type": "question",
+   "opening": "question over real screen (cold open)",
+   "ending": "question to the comments",
+   "topic": "gmail-out-of-office (Vacation responder)",
+   "buffer_id": "6b2ba994d2c51bc3825d2a75",
+   "dueAt": "2026-12-24T21:00:00+04:00"
+  },
+  {
+   "date": "2026-12-24",
+   "theme": "teal",
+   "cover": {
+    "layout": "photo",
+    "palette": "yellow"
+   },
+   "music": {
+    "bpm": 106,
+    "progression": 1,
+    "semitones": 2
+   },
+   "scene_kinds": [
+    "intro",
+    "hook",
+    "compare",
+    "quiz",
+    "media",
+    "text"
+   ],
+   "search_phrase": "out of office message",
+   "intro": "Hey, almost on holiday? / It's me, Gadi!",
+   "media_credits": [
+    "Screen: support.google.com"
+   ],
+   "channel": "instagram",
+   "type": "reel",
+   "pillar": "Gadimel e-books",
+   "format": "before/after",
+   "hook_type": "bold claim",
+   "opening": "greeting, then bold claim",
+   "ending": "call to save",
+   "topic": "out-of-office-message (date + backup person; Write So They Reply)",
+   "buffer_id": "6b2bad0bd2c51bc3825f46a3",
+   "dueAt": "2026-12-24T20:00:00+04:00"
+  },
+  {
+   "date": "2026-12-24",
+   "theme": null,
+   "cover": null,
+   "music": null,
+   "scene_kinds": null,
+   "search_phrase": null,
+   "intro": null,
+   "media_credits": null,
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "Gadimel e-books",
+   "format": "bold-claim teaser",
+   "topic": "out-of-office reel teaser (links Write So They Reply)",
+   "hook_type": "question",
+   "opening": null,
+   "ending": null,
+   "buffer_id": "6b2ba995d2c51bc3825d2a7d",
+   "dueAt": "2026-12-24T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-24",
+   "theme": null,
+   "cover": null,
+   "music": null,
+   "scene_kinds": null,
+   "search_phrase": null,
+   "intro": null,
+   "media_credits": null,
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "news + catch",
+   "topic": "exynos-2700",
+   "hook_type": "bold claim",
+   "opening": null,
+   "ending": null,
+   "buffer_id": "6b2ba995d2c51bc3825d2a7e",
+   "dueAt": "2026-12-24T09:30:00+04:00"
+  },
+  {
+   "date": "2026-12-24",
+   "theme": null,
+   "cover": null,
+   "music": null,
+   "scene_kinds": null,
+   "search_phrase": null,
+   "intro": null,
+   "media_credits": null,
+   "channel": "x",
+   "type": "post",
+   "pillar": "smart tech habits",
+   "format": "question + evidence",
+   "topic": "magic-links-secure",
+   "hook_type": "question",
+   "opening": null,
+   "ending": null,
+   "buffer_id": "6b2ba996f246ed45ed1328b6",
+   "dueAt": "2026-12-24T18:30:00+04:00"
   }
  ],
  "greetings": [
@@ -1627,7 +1703,10 @@
    },
    "search_phrase": "Gmail out of office",
    "opening": "question over real screen (cold open, 6-word line)",
-   "ending": "question to the comments"
+   "ending": "question to the comments",
+   "media_credits": [
+    "Screen: support.google.com (Gmail Help)"
+   ]
   },
   {
    "date": "2026-12-24",
@@ -1635,7 +1714,8 @@
    "platform": "instagram",
    "format": "before/after",
    "scene_kinds": [
-    "media",
+    "intro",
+    "hook",
     "compare",
     "quiz",
     "media",
@@ -1652,8 +1732,11 @@
     "palette": "yellow"
    },
    "search_phrase": "out of office message",
-   "opening": "greeting, then bold claim over footage",
-   "ending": "call to save"
+   "opening": "greeting, then bold claim headline (stock footage not found)",
+   "ending": "call to save",
+   "media_credits": [
+    "Screen: support.google.com (Gmail Help)"
+   ]
   }
  ]
 }
