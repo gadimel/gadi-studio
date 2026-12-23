@@ -9,10 +9,10 @@
    ],
    "ok": true,
    "platform": "instagram",
-   "seconds": 33.3,
+   "seconds": 32.76,
    "scene_kinds": [
     "intro",
-    "media",
+    "hook",
     "compare",
     "quiz",
     "media",
@@ -33,9 +33,7 @@
      "scene": 4
     }
    ],
-   "warnings": [
-    "scene 1 (media): media skipped: no licensed media found (pexels: no API key; pixabay: no licensed match; commons: no licensed match)"
-   ],
+   "warnings": [],
    "voice_engine": {
     "engine": "chatterbox-turbo",
     "takes": {
@@ -59,10 +57,10 @@
       "tries": 1,
       "seconds": 4.12
      },
-     "t5825ab2af0e7": {
-      "wer": 0.125,
+     "tb6ae881f2ea2": {
+      "wer": 0.0,
       "tries": 1,
-      "seconds": 5.6
+      "seconds": 5.52
      },
      "t056c0c4bd747": {
       "wer": 0.0,
@@ -83,15 +81,15 @@
    },
    "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-24/2026-12-24-out-of-office-message-frames.jpg",
    "qa": {
-    "word_error_rate": 0.036,
-    "voice_over_music_db": 18.0,
+    "word_error_rate": 0.0,
+    "voice_over_music_db": 18.6,
     "clipping_samples": 0,
-    "transcript_heard": "hey almost on holiday it's me gadi most out of office replies say nothing useful this one says sorry and that's it this one gives a day and a person to ask so what does every reply mean most the day or back a real date not soon in gmail open settings then see all settings turn on vacation responder set the dates and save three short lines and you can really switch off save this for your last day before the break",
-    "median_words_per_sec": 3.46,
+    "transcript_heard": "hey almost on holiday it's me gadi most out of office replies say nothing useful this one says sorry and that's it this one gives a date and a person to ask so what's the one thing every reply needs the day you return a real date not soon in gmail open settings then see all settings turn on vacation responder set the dates and save three short lines and you can really switch off save this for your last day before the break",
+    "median_words_per_sec": 3.52,
     "speech_rules": {
      "pauses": "0/0",
      "unexpected_pauses": 0,
-     "emphasis": "2/5",
+     "emphasis": "4/7",
      "yes_no_questions_rising": "2/2",
      "engine": "natural (emphasis and planned pauses are reported, not gated)",
      "ok": true
@@ -151,7 +149,7 @@
       "seconds": 4.84
      },
      "taedffe89c038": {
-      "wer": 0.067,
+      "wer": 0.0,
       "tries": 1,
       "seconds": 4.92
      },
@@ -169,16 +167,16 @@
    },
    "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-24/2026-12-24-tt-gmail-out-of-office-frames.jpg",
    "qa": {
-    "word_error_rate": 0.073,
-    "voice_over_music_db": 19.3,
+    "word_error_rate": 0.036,
+    "voice_over_music_db": 19.4,
     "clipping_samples": 0,
-    "transcript_heard": "going offline you're in box doesn't know here's the gmail out of office trick open settings then see all settings turn on vacation responder and pick your date now everyone gets an answer right away the same person gets it again only after four days so nobody gets flooded so what return date goes in yours",
+    "transcript_heard": "swing offline your inbox doesn't know here's the gmail out of office trick open settings then see all settings turn on vacation responder and pick your date now everyone gets an answer right away the same person gets it again only after four days so nobody gets flooded so what return date goes in yours",
     "median_words_per_sec": 3.52,
     "speech_rules": {
      "pauses": "0/0",
      "unexpected_pauses": 0,
-     "emphasis": "3/4",
-     "yes_no_questions_rising": "2/2",
+     "emphasis": "4/5",
+     "yes_no_questions_rising": "1/1",
      "engine": "natural (emphasis and planned pauses are reported, not gated)",
      "ok": true
     }
