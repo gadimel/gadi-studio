@@ -1017,6 +1017,11 @@
    "date": "2026-12-13",
    "intro": "Hey, screen friend! / I'm Gadi!",
    "intro_style": "flyin"
+  },
+  {
+   "date": "2026-12-24",
+   "intro": "Hey, almost on holiday? / It's me, Gadi!",
+   "intro_style": "auto"
   }
  ],
  "topics": [
@@ -1319,6 +1324,30 @@
    "topic": "counter-offer-pew (X)",
    "pillar": "career & online income",
    "hook": "surprising number"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "gmail-out-of-office (Vacation responder steps, 4-day repeat rule)",
+   "pillar": "smart tech habits",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "out-of-office-message writing (date + backup person; Write So They Reply)",
+   "pillar": "Gadimel e-books",
+   "hook": "bold claim"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "exynos-2700 (X)",
+   "pillar": "tech & science news",
+   "hook": "news + catch"
+  },
+  {
+   "date": "2026-12-24",
+   "topic": "magic-links-secure (X)",
+   "pillar": "smart tech habits",
+   "hook": "question"
   }
  ],
  "videos": [
@@ -1573,6 +1602,58 @@
    "media_credits": [
     "Screen: blog.whatsapp.com"
    ]
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "2026-12-24-tt-gmail-out-of-office",
+   "platform": "tiktok",
+   "format": "one-tip deep dive",
+   "scene_kinds": [
+    "media",
+    "text",
+    "compare",
+    "stat",
+    "text"
+   ],
+   "theme": "blue",
+   "music": {
+    "bpm": 114,
+    "progression": 0,
+    "semitones": -2
+   },
+   "cover": {
+    "layout": "split",
+    "palette": "mint"
+   },
+   "search_phrase": "Gmail out of office",
+   "opening": "question over real screen (cold open, 6-word line)",
+   "ending": "question to the comments"
+  },
+  {
+   "date": "2026-12-24",
+   "slug": "2026-12-24-out-of-office-message",
+   "platform": "instagram",
+   "format": "before/after",
+   "scene_kinds": [
+    "media",
+    "compare",
+    "quiz",
+    "media",
+    "text"
+   ],
+   "theme": "teal",
+   "music": {
+    "bpm": 106,
+    "progression": 1,
+    "semitones": 2
+   },
+   "cover": {
+    "layout": "photo",
+    "palette": "yellow"
+   },
+   "search_phrase": "out of office message",
+   "opening": "greeting, then bold claim over footage",
+   "ending": "call to save"
   }
  ]
 }

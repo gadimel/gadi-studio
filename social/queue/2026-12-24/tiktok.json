@@ -1,0 +1,24 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-24-tt-gmail-out-of-office",
+ "intro": false,
+ "theme": "blue",
+ "music": {"bpm": 114, "progression": 0, "semitones": -2},
+ "cover": {"title": "Away? Let Gmail *answer* for you", "face": "happy", "move": "point", "layout": "split", "palette": "mint", "badge": "GMAIL TIP"},
+ "scenes": [
+  {"kind": "media", "gadi": "right",
+   "media": {"source": "screen", "url": "https://support.google.com/mail/answer/25922?hl=en", "device": "mobile", "label": "support.google.com"},
+   "say": [{"t": "Going offline? Your *inbox* doesn't know.", "emo": "surprised"}]},
+  {"kind": "text", "headline": ["Settings", "See all settings"],
+   "say": [{"t": "Here's the Gmail out of office trick.", "emo": "playful"}, {"t": "Open *Settings*, then See all settings.", "emo": "neutral"}]},
+  {"kind": "compare", "at": 0.45,
+   "left": {"label": "Without", "text": "Did you get my email??"},
+   "right": {"label": "With", "text": "Auto reply: back January 5"},
+   "say": [{"t": "Turn on Vacation *responder* and pick your dates.", "emo": "firm"}, {"t": "Now everyone gets an answer right away!", "emo": "excited"}]},
+  {"kind": "stat", "value": "4", "label": "days before the same person gets it again", "source": "Gmail Help",
+   "say": [{"t": "The same person gets it again only after *four* days.", "emo": "neutral"}, {"t": "So nobody gets flooded.", "emo": "warm"}]},
+  {"kind": "text", "headline": ["Back on", "which day?"], "stamp": "SAVE",
+   "say": [{"t": "So, what *return* date goes in yours?", "emo": "playful"}]}
+ ]
+}
