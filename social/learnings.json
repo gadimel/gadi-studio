@@ -1,6 +1,10 @@
 {
  "insights": [
   {
+   "date": "2026-12-24",
+   "text": "IG reel 22 Dec (stolen phone, published natively) settled at 292 views, 224 reach, 3 saves, 2 shares, 3.52 s avg watch: still the widest IG reach. Natively published carousel 23 Dec (counter offer): 42 views, 14 reach, 1 save, so carousels still hold at about 1 save per post. TikToks from 19 Dec are published by the owner, so Buffer shows none of their numbers. The visual-opening test (thing itself vs slide, from 20 Dec) stays open and unchanged until the owner reads TikTok Studio. Last TikTok numbers in Buffer: 18 Dec 159 views at 1.45 s, 17 Dec 167 views at 2.22 s. X: 1-5 impressions per post. Applied 25 Dec: a practical iPhone how-to with a real screen first on TikTok (the test set-up is unchanged), and a security carousel (gift card scams, timed for gift season) in a new stories-to-spot format, because security topics were saved most often."
+  },
+  {
    "date": "2026-12-23",
    "text": "IG reel 22 Dec (stolen phone, myth opening, published natively by the owner) reached 172 accounts, 218 views, 3 saves, 2 shares, 4.02 s avg watch: the widest-reaching reel so far, early support for native publishing. Owner-published TikToks (19-23 Dec) do not show up in Buffer, so the visual-opening test (thing itself vs slide, 20-23 Dec) can only be judged from TikTok Studio; it stays open, set-up unchanged. X 17-21 Dec: 1-5 impressions per post. Applied 24 Dec: practical how-to with a real screen first on TikTok, before/after writing reel on IG with a greeting (first in 11 days)."
   },
@@ -115,10 +119,6 @@
   {
    "date": "2026-12-09",
    "text": "TEST (one variable: hook mechanism) from 10 Dec: open-loop bold-claim hook ('Your battery's worst enemy isn't your charger. Here's what is.', payoff in the last tip) vs the numbered-promise hooks of 7-9 Dec ('3 myths busted'). Intro stays short (~7 words). Decision rule: if 10 Dec TikTok avg watch >= 3.8 s (about +15% on 8 Dec's 3.31 s) and IG Reel avg watch does not fall below 2.5 s, use open-loop hooks on the next 3 videos to confirm; otherwise go back to numbered-promise hooks."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "Intro-length test closed: 8 Dec TikTok (short 2-line intro) reached 3.31 s avg watch, best so far but under the 3.5 s rule; IG Reel 8 Dec fell to 2.46 s (vs 4.35 s on 6 Dec). Not adopted as a rule: back to topic-themed greetings, kept short."
   }
  ]
 }

@@ -1424,6 +1424,30 @@
    "topic": "magic-links-secure (X)",
    "pillar": "smart tech habits",
    "hook": "question"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "full-page-screenshot-iphone (Safari, preview, Full Page)",
+   "pillar": "smart tech habits",
+   "hook": "stop doing X"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "gift-card-scams carousel (FTC rule, 3 stories, what to do)",
+   "pillar": "smart tech habits",
+   "hook": "bold claim"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "ana-data-breach (X)",
+   "pillar": "tech & science news",
+   "hook": "news + catch"
+  },
+  {
+   "date": "2026-12-25",
+   "topic": "gift-card-scam-rule (X)",
+   "pillar": "smart tech habits",
+   "hook": "question"
   }
  ],
  "videos": [
@@ -1737,6 +1761,31 @@
    "media_credits": [
     "Screen: support.google.com (Gmail Help)"
    ]
+  },
+  {
+   "date": "2026-12-25",
+   "slug": "2026-12-25-tt-full-page-screenshot",
+   "platform": "tiktok",
+   "format": "stop doing X, do Y",
+   "scene_kinds": [
+    "media",
+    "compare",
+    "media",
+    "text"
+   ],
+   "theme": "sunset",
+   "music": {
+    "bpm": 102,
+    "progression": 2,
+    "semitones": 3
+   },
+   "cover": {
+    "layout": "minimal",
+    "palette": "cream"
+   },
+   "search_phrase": "full page screenshot iPhone",
+   "opening": "stop-doing line over real screen (cold open, 4 words)",
+   "ending": "question to the comments (loops to the opening)"
   }
  ]
 }

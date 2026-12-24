@@ -1,0 +1,23 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-25-tt-full-page-screenshot",
+ "intro": false,
+ "theme": "sunset",
+ "music": {"bpm": 102, "progression": 2, "semitones": 3},
+ "cover": {"title": "One screenshot, the *whole* page", "face": "wow", "move": "point", "layout": "minimal", "palette": "cream", "badge": "IPHONE TIP"},
+ "scenes": [
+  {"kind": "media", "gadi": "right",
+   "media": {"source": "screen", "url": "https://support.apple.com/guide/iphone/take-a-screenshot-iphc872c0115/ios", "device": "mobile", "label": "support.apple.com"},
+   "say": [{"t": "Stop taking five *screenshots*!", "emo": "firm"}]},
+  {"kind": "compare", "at": 0.5,
+   "left": {"label": "Before", "text": "5 screenshots, cut in half"},
+   "right": {"label": "After", "text": "1 full page"},
+   "say": [{"t": "Here's the full page screenshot on iPhone.", "emo": "playful"}, {"t": "One picture. The *whole* page!", "emo": "excited"}]},
+  {"kind": "media", "title": "Screenshot > preview > Full Page", "gadi": "left",
+   "media": {"source": "screen", "url": "https://support.apple.com/guide/iphone/take-a-screenshot-iphc872c0115/ios", "device": "mobile", "label": "support.apple.com"},
+   "say": [{"t": "Open the page in Safari and take a screenshot.", "emo": "neutral"}, {"t": "Tap the little *preview*, then Full Page.", "emo": "warm"}]},
+  {"kind": "text", "headline": ["How many", "today?"], "stamp": "ONE",
+   "say": [{"t": "Tap Done to save it.", "emo": "neutral"}, {"t": "So how many screenshots did you take *today*?", "emo": "playful"}]}
+ ]
+}
