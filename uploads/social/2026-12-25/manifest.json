@@ -1,0 +1,107 @@
+{
+ "date": "2026-12-25",
+ "items": {
+  "2026-12-25-gift-card-scams": {
+   "type": "carousel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-25/2026-12-25-gift-card-scams-01.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-25/2026-12-25-gift-card-scams-02.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-25/2026-12-25-gift-card-scams-03.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-25/2026-12-25-gift-card-scams-04.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-25/2026-12-25-gift-card-scams-05.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-25/2026-12-25-gift-card-scams-06.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-25/2026-12-25-gift-card-scams-07.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-25/2026-12-25-gift-card-scams-08.jpg"
+   ],
+   "ok": true
+  },
+  "2026-12-25-story": {
+   "type": "story",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-25/2026-12-25-story.jpg"
+   ],
+   "ok": true
+  },
+  "2026-12-25-tt-full-page-screenshot": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-25/2026-12-25-tt-full-page-screenshot.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-25/2026-12-25-tt-full-page-screenshot-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "tiktok",
+   "seconds": 17.42,
+   "scene_kinds": [
+    "media",
+    "compare",
+    "media",
+    "text"
+   ],
+   "theme": "sunset",
+   "cover": {
+    "layout": "minimal",
+    "palette": "cream"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.apple.com/guide/iphone/take-a-screenshot-iphc872c0115/ios",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.apple.com",
+     "scene": 0
+    },
+    {
+     "library": "screenshot",
+     "page_url": "https://support.apple.com/guide/iphone/take-a-screenshot-iphc872c0115/ios",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.apple.com",
+     "scene": 2
+    }
+   ],
+   "warnings": [],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t3c31bbcb72f1": {
+      "wer": 0.0,
+      "tries": 2,
+      "seconds": 1.96
+     },
+     "t052a91e77915": {
+      "wer": 0.0,
+      "tries": 2,
+      "seconds": 4.64
+     },
+     "td80d6124713c": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 5.48
+     },
+     "t4f72480f8b17": {
+      "wer": 0.154,
+      "tries": 1,
+      "seconds": 3.2
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-25/2026-12-25-tt-full-page-screenshot-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.044,
+    "voice_over_music_db": 18.0,
+    "clipping_samples": 0,
+    "transcript_heard": "stop taking 5 screenshots here's the full page screenshot on iphone one picture the whole page open the page in safari and take a screenshot tap the little preview then full page tap then to save it so how many screenshots did you take today",
+    "median_words_per_sec": 3.61,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "2/4",
+     "yes_no_questions_rising": "1/1",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  }
+ }
+}
