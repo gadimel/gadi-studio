@@ -30,7 +30,7 @@
    ],
    "ok": true,
    "platform": "tiktok",
-   "seconds": 17.42,
+   "seconds": 17.58,
    "scene_kinds": [
     "media",
     "compare",
@@ -66,8 +66,8 @@
     "takes": {
      "t3c31bbcb72f1": {
       "wer": 0.0,
-      "tries": 2,
-      "seconds": 1.96
+      "tries": 1,
+      "seconds": 2.2
      },
      "t052a91e77915": {
       "wer": 0.0,
@@ -88,10 +88,10 @@
    },
    "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-25/2026-12-25-tt-full-page-screenshot-frames.jpg",
    "qa": {
-    "word_error_rate": 0.044,
-    "voice_over_music_db": 18.0,
+    "word_error_rate": 0.022,
+    "voice_over_music_db": 18.7,
     "clipping_samples": 0,
-    "transcript_heard": "stop taking 5 screenshots here's the full page screenshot on iphone one picture the whole page open the page in safari and take a screenshot tap the little preview then full page tap then to save it so how many screenshots did you take today",
+    "transcript_heard": "stop taking five screenshots here's the full page screenshot on iphone one picture the whole page open the page in safari and take a screenshot tap the little preview then full page tap then to save it so how many screenshots did you take today",
     "median_words_per_sec": 3.61,
     "speech_rules": {
      "pauses": "0/0",
