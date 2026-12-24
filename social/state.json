@@ -1,61 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-12-12",
-   "pillar": "smart tech habits",
-   "hook": "numbered promise",
-   "topic": "phone-storage-full (3 fixes: iPhone Storage list, offload apps, Google Photos free up space)",
-   "channel": "tiktok",
-   "type": "video",
-   "intro_greeting": "Hey, space saver! / It's Gadi!",
-   "buffer_id": "6b1bd5e41a689bed6611b6f5",
-   "dueAt": "2026-12-12T13:00:00+04:00"
-  },
-  {
-   "date": "2026-12-12",
-   "pillar": "smart tech habits",
-   "hook": "numbered promise",
-   "topic": "phone-storage-full teaser",
-   "channel": "instagram",
-   "type": "story",
-   "intro_greeting": null,
-   "buffer_id": "6b1bd5eebaead1aa1bfd2bdb",
-   "dueAt": "2026-12-12T18:00:00+04:00"
-  },
-  {
-   "date": "2026-12-12",
-   "pillar": "smart tech habits",
-   "hook": "numbered promise",
-   "topic": "phone-storage-full (3 fixes: iPhone Storage list, offload apps, Google Photos free up space)",
-   "channel": "instagram",
-   "type": "reel",
-   "intro_greeting": "Hey, space saver! / It's Gadi!",
-   "buffer_id": "6b1bd5ede028284d399580d7",
-   "dueAt": "2026-12-12T20:00:00+04:00"
-  },
-  {
-   "date": "2026-12-13",
-   "channel": "tiktok",
-   "type": "video",
-   "pillar": "smart tech habits",
-   "hook": "numbered promise",
-   "topic": "tired-screen-eyes (20-20-20, arm's length, full blinks)",
-   "intro_greeting": "Hey, screen friend! / I'm Gadi!",
-   "buffer_id": "6b1d28e5eb81417f3703304d",
-   "dueAt": "2026-12-13T13:00:00+04:00"
-  },
-  {
-   "date": "2026-12-13",
-   "channel": "x",
-   "type": "post",
-   "pillar": "career & online income",
-   "hook": "surprising number",
-   "topic": "remote-work-statistics",
-   "intro_greeting": null,
-   "buffer_id": "6b1d28e66424bceeb210349f",
-   "dueAt": "2026-12-13T12:00:00+04:00"
-  },
-  {
    "date": "2026-12-13",
    "channel": "instagram",
    "type": "story",
@@ -1056,6 +1001,87 @@
    "ending": null,
    "buffer_id": "6b2ba996f246ed45ed1328b6",
    "dueAt": "2026-12-24T18:30:00+04:00"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "instagram",
+   "type": "carousel",
+   "pillar": "smart tech habits",
+   "format": "stories to spot + what to do (8 slides)",
+   "hook_type": "bold claim",
+   "topic": "gift-card-scams (FTC: gift card demand = scam; boss, prize, government stories; report steps; Lock Down Your Accounts in caption)",
+   "buffer_id": "6b2cfd4bfbf01ead730a38cc",
+   "dueAt": "2026-12-25T13:00:00+04:00"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "smart tech habits",
+   "format": "tonight teaser",
+   "topic": "full-page-screenshot TikTok teaser (links gadimel.com/tips)",
+   "buffer_id": "6b2cfd4ba67e7d5caa89e9cc",
+   "dueAt": "2026-12-25T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "tiktok",
+   "type": "video",
+   "platform": "tiktok",
+   "pillar": "smart tech habits",
+   "format": "stop doing X, do Y",
+   "scene_kinds": [
+    "media",
+    "compare",
+    "media",
+    "text"
+   ],
+   "theme": "sunset",
+   "cover": {
+    "layout": "minimal",
+    "palette": "cream"
+   },
+   "search_phrase": "full page screenshot iPhone",
+   "music": {
+    "bpm": 102,
+    "progression": 2,
+    "semitones": 3
+   },
+   "hook_type": "stop doing X",
+   "opening": "stop-doing line over real screen (cold open, 4 words)",
+   "ending": "question to the comments (loops to opening)",
+   "topic": "full-page-screenshot-iphone (Safari, preview, Full Page, Done)",
+   "intro": null,
+   "media_credits": [
+    "Screen: support.apple.com"
+   ],
+   "voice_engine": "chatterbox-turbo",
+   "buffer_id": "6b2cfd4acf4001168b7175e2",
+   "dueAt": "2026-12-25T21:00:00+04:00"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "news + catch",
+   "hook_type": "news + catch",
+   "topic": "ana-data-breach",
+   "buffer_id": "6b2cfd4b2880381f1950654d",
+   "dueAt": "2026-12-25T09:30:00+04:00",
+   "note": "Buffer draft"
+  },
+  {
+   "date": "2026-12-25",
+   "channel": "x",
+   "type": "post",
+   "pillar": "smart tech habits",
+   "format": "rule + question",
+   "hook_type": "question",
+   "topic": "gift-card-scam-rule (FTC)",
+   "buffer_id": "6b2cfd4cf4651c6202f222f9",
+   "dueAt": "2026-12-25T18:30:00+04:00",
+   "note": "Buffer draft"
   }
  ],
  "greetings": [
