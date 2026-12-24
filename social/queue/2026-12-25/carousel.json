@@ -1,11 +1,54 @@
-{"type": "carousel", "slug": "2026-12-25-gift-card-scams",
+{
+ "type": "carousel",
+ "slug": "2026-12-25-gift-card-scams",
  "slides": [
-  {"kind": "cover", "eyebrow": "Got gift cards this week?", "title": "Asked to pay with a gift card? It's a scam", "body": "The FTC's simplest rule, the three stories scammers tell, and what to do if you already paid."},
-  {"kind": "story", "eyebrow": "FTC data, 2021", "title": "About 1 in 4 fraud losses", "body": "About one in four people who reported losing money to fraud said a scammer got the numbers on the back of a gift card. Jan to Sep 2021: nearly 40,000 reports and $148 million."},
-  {"kind": "tip", "n": "01", "title": "The \"boss\" who needs a favor", "body": "An unexpected text or email from your boss asks for an urgent favor: buy gift cards, send the numbers. Check with them first, on a number you already know is real."},
-  {"kind": "tip", "n": "02", "title": "The prize you pay to collect", "body": "You \"won\" a lottery or sweepstakes, but you need gift cards to claim it. A real prize never asks you to pay first."},
-  {"kind": "tip", "n": "03", "title": "The \"government\" problem", "body": "A caller says there is a problem with your Social Security number and gift cards will fix it. No real agency solves anything with gift cards."},
-  {"kind": "tip", "n": "04", "title": "The numbers and PIN stay with you", "body": "In the FTC's words, only scammers will ask for gift card numbers and the PIN. Reading them out is the same as handing over cash."},
-  {"kind": "tip", "n": "05", "title": "Already paid? Act fast", "body": "Tell the company that issued the card right away and say it was used in a scam. Keep the card and the receipt. Then report it at ReportFraud.ftc.gov."},
-  {"kind": "cta", "title": "Send this to someone who'd pay", "body": "Scammers count on people who haven't heard the rule. Share it, then lock down your own logins.", "button": "Link in bio"}
- ]}
+  {
+   "kind": "cover",
+   "eyebrow": "Got gift cards this week?",
+   "title": "Asked to pay with a gift card? It's a scam",
+   "body": "The FTC's simplest rule, the three stories scammers tell, and what to do if you already paid."
+  },
+  {
+   "kind": "tip",
+   "n": "1 in 4",
+   "title": "fraud victims paid with a gift card",
+   "body": "FTC, 2021: about one in four people who reported losing money to fraud said a scammer got the numbers on the back of a gift card. Jan to Sep 2021: nearly 40,000 reports and $148 million."
+  },
+  {
+   "kind": "tip",
+   "n": "01",
+   "title": "The \"boss\" who needs a favor",
+   "body": "An unexpected text or email from your boss asks for an urgent favor: buy gift cards, send the numbers. Check with them first, on a number you already know is real."
+  },
+  {
+   "kind": "tip",
+   "n": "02",
+   "title": "The prize you pay to collect",
+   "body": "You \"won\" a lottery or sweepstakes, but you need gift cards to claim it. A real prize never asks you to pay first."
+  },
+  {
+   "kind": "tip",
+   "n": "03",
+   "title": "The \"government\" problem",
+   "body": "A caller says there is a problem with your Social Security number and gift cards will fix it. No real agency solves anything with gift cards."
+  },
+  {
+   "kind": "tip",
+   "n": "04",
+   "title": "The numbers and PIN stay with you",
+   "body": "In the FTC's words, only scammers will ask for gift card numbers and the PIN. Reading them out is the same as handing over cash."
+  },
+  {
+   "kind": "tip",
+   "n": "05",
+   "title": "Already paid? Act fast",
+   "body": "Tell the company that issued the card right away and say it was used in a scam. Keep the card and the receipt. Then report it at ReportFraud.ftc.gov."
+  },
+  {
+   "kind": "cta",
+   "title": "Send this to someone who'd pay",
+   "body": "Scammers count on people who haven't heard the rule. Share it, then lock down your own logins.",
+   "button": "Link in bio"
+  }
+ ]
+}
