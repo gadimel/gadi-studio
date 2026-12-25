@@ -4,21 +4,114 @@
  "slug": "2026-12-26-fact-check-ai-answers",
  "intro": false,
  "theme": "violet",
- "music": {"bpm": 98, "progression": 3, "semitones": -2},
- "cover": {"title": "Almost *half* got it wrong", "face": "wow", "move": "point", "layout": "split", "palette": "mint", "badge": "AI CHECK"},
+ "music": {
+  "bpm": 98,
+  "progression": 3,
+  "semitones": -2
+ },
+ "cover": {
+  "title": "Almost *half* got it wrong",
+  "face": "wow",
+  "move": "point",
+  "layout": "minimal",
+  "palette": "mint",
+  "badge": "AI CHECK"
+ },
  "scenes": [
-  {"kind": "media", "gadi": "right",
-   "media": {"source": "stock", "query": "close up hands typing on smartphone at night", "kind": "video"},
-   "say": [{"t": "Your chatbot sounds *sure* every time.", "emo": "thinking"}, {"t": "So how do you fact check AI answers?", "emo": "playful"}]},
-  {"kind": "quiz", "question": "AI news answers with a big issue?", "options": ["1 in 10", "Almost half", "9 in 10"], "answer": 1, "at": 0.5,
-   "say": [{"t": "Guess. How *many* AI news answers had a big problem?", "emo": "playful"}, {"t": "Almost half! Twenty two broadcasters checked over three thousand answers.", "emo": "surprised"}]},
-  {"kind": "talk", "title": "My 2-minute check",
-   "say": [{"t": "Here's my *quick* check.", "emo": "warm"}, {"t": "First, find the claim that matters most.", "emo": "neutral"}]},
-  {"kind": "compare", "at": 0.45,
-   "left": {"label": "Don't", "text": "Trust the summary"},
-   "right": {"label": "Do", "text": "Open the source"},
-   "say": [{"t": "Don't trust the summary. Open the *source* it gives you.", "emo": "firm"}, {"t": "Does that page really say the same thing?", "emo": "thinking"}]},
-  {"kind": "text", "headline": ["Claim.", "Source.", "Match."], "stamp": "SAVE",
-   "say": [{"t": "No source, or no *match*? Ask again, or check it yourself.", "emo": "firm", "pause_after": 0.3}, {"t": "*Save* this for your next big question!", "emo": "excited"}]}
+  {
+   "kind": "hook",
+   "headline": [
+    "Your chatbot",
+    "sounds sure"
+   ],
+   "stamp": "SURE?",
+   "say": [
+    {
+     "t": "Your chatbot sounds *sure* every time.",
+     "emo": "thinking"
+    },
+    {
+     "t": "So how do you fact check AI answers?",
+     "emo": "playful"
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "question": "AI news answers with a big issue?",
+   "options": [
+    "1 in 10",
+    "Almost half",
+    "9 in 10"
+   ],
+   "answer": 1,
+   "at": 0.5,
+   "say": [
+    {
+     "t": "Guess. How *many* AI news answers had a big problem?",
+     "emo": "playful"
+    },
+    {
+     "t": "Almost half! Twenty two broadcasters checked over three thousand answers.",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "title": "My 2-minute check",
+   "say": [
+    {
+     "t": "Here's my *quick* check.",
+     "emo": "warm"
+    },
+    {
+     "t": "First, find the claim that matters most.",
+     "emo": "neutral"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "at": 0.45,
+   "left": {
+    "label": "Don't",
+    "text": "Trust the summary"
+   },
+   "right": {
+    "label": "Do",
+    "text": "Open the source"
+   },
+   "say": [
+    {
+     "t": "Don't trust the summary. Open the *source* it gives you.",
+     "emo": "firm"
+    },
+    {
+     "t": "Does that page really say the same thing?",
+     "emo": "thinking"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "headline": [
+    "Claim.",
+    "Source.",
+    "Match."
+   ],
+   "stamp": "SAVE",
+   "say": [
+    {
+     "t": "No source, or no *match*? Ask again, or check it yourself.",
+     "emo": "firm",
+     "pause_after": 0.3
+    },
+    {
+     "t": "*Save* this for your next big question!",
+     "emo": "excited"
+    }
+   ]
+  }
  ]
 }
