@@ -1,52 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-12-13",
-   "channel": "instagram",
-   "type": "story",
-   "pillar": "smart tech habits",
-   "hook": "question",
-   "topic": "tired-screen-eyes teaser",
-   "intro_greeting": null,
-   "buffer_id": "6b1d28e6bc9ba00e325edf23",
-   "dueAt": "2026-12-13T18:00:00+04:00"
-  },
-  {
-   "date": "2026-12-13",
-   "channel": "instagram",
-   "type": "reel",
-   "pillar": "smart tech habits",
-   "hook": "numbered promise",
-   "topic": "tired-screen-eyes (20-20-20, arm's length, full blinks)",
-   "intro_greeting": "Hey, screen friend! / I'm Gadi!",
-   "buffer_id": "6b1d28e66424bceeb210349e",
-   "dueAt": "2026-12-13T20:00:00+04:00"
-  },
-  {
-   "date": "2026-12-14",
-   "channel": "x",
-   "type": "post",
-   "pillar": "tech & science news",
-   "format": "news one-liner",
-   "hook": "bold claim",
-   "topic": "india-sim-binding-whatsapp",
-   "intro_greeting": null,
-   "buffer_id": "6b1e7962cc218f1d979c00ac",
-   "dueAt": "2026-12-14T09:30:00+04:00"
-  },
-  {
-   "date": "2026-12-14",
-   "channel": "instagram",
-   "type": "carousel",
-   "pillar": "smart tech habits",
-   "format": "myth vs fact verdicts (8 slides)",
-   "hook": "bold claim",
-   "topic": "phone-battery-myths carousel (best-saved/shared topic, 6 verdicts)",
-   "intro_greeting": null,
-   "buffer_id": "6b1e797374fb13340947f68d",
-   "dueAt": "2026-12-14T13:00:00+04:00"
-  },
-  {
    "date": "2026-12-14",
    "channel": "instagram",
    "type": "story",
@@ -1082,6 +1036,97 @@
    "buffer_id": "6b2cfd4cf4651c6202f222f9",
    "dueAt": "2026-12-25T18:30:00+04:00",
    "note": "Buffer draft"
+  },
+  {
+   "date": "2026-12-26",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "week-in-tech recap",
+   "hook_type": "question",
+   "topic": "week-in-tech (Starship V3 catch, Claude Opus 5.6, Cybercab, Meta glasses ban)",
+   "buffer_id": "6b2e4c836a8dfd2bf7bc459b",
+   "dueAt": "2026-12-26T12:00:00+04:00",
+   "note": "Buffer draft"
+  },
+  {
+   "date": "2026-12-26",
+   "channel": "tiktok",
+   "type": "video",
+   "platform": "tiktok",
+   "pillar": "smart tech habits",
+   "format": "mistake-and-fix",
+   "scene_kinds": [
+    "media",
+    "text",
+    "quiz",
+    "compare"
+   ],
+   "theme": "night",
+   "cover": {
+    "layout": "photo",
+    "palette": "violet"
+   },
+   "search_phrase": "reopen closed tab",
+   "music": {
+    "bpm": 124,
+    "progression": 1,
+    "semitones": -1
+   },
+   "hook_type": "mistake line (Oops)",
+   "opening": "mistake line over real screen (cold open, 5 words)",
+   "ending": "challenge + question (try it now)",
+   "topic": "reopen-closed-tab-chrome (Ctrl/Cmd + Shift + T)",
+   "intro": null,
+   "media_credits": [
+    "Screen: support.google.com"
+   ],
+   "buffer_id": "6b2e4c821190b2fe848cd666",
+   "dueAt": "2026-12-26T13:00:00+04:00"
+  },
+  {
+   "date": "2026-12-26",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "Gadimel e-books",
+   "format": "tonight quiz teaser",
+   "topic": "fact-check reel teaser (links Check What AI Tells You)",
+   "buffer_id": "6b2e4c831190b2fe848cd68b",
+   "dueAt": "2026-12-26T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-26",
+   "channel": "instagram",
+   "type": "reel",
+   "platform": "instagram",
+   "pillar": "Gadimel e-books",
+   "format": "quiz/guess",
+   "scene_kinds": [
+    "hook",
+    "quiz",
+    "talk",
+    "compare",
+    "text"
+   ],
+   "theme": "violet",
+   "cover": {
+    "layout": "minimal",
+    "palette": "mint"
+   },
+   "search_phrase": "fact check AI answers",
+   "music": {
+    "bpm": 98,
+    "progression": 3,
+    "semitones": -2
+   },
+   "hook_type": "question",
+   "opening": "bold claim headline + question (cold open, no greeting)",
+   "ending": "call to save",
+   "topic": "fact-check-ai-answers (EBU/BBC 45%; Check What AI Tells You)",
+   "intro": null,
+   "media_credits": [],
+   "buffer_id": "6b2e4ff62b0a871074c7d15f",
+   "dueAt": "2026-12-26T20:00:00+04:00"
   }
  ],
  "greetings": [
@@ -1474,6 +1519,30 @@
    "topic": "gift-card-scam-rule (X)",
    "pillar": "smart tech habits",
    "hook": "question"
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "reopen-closed-tab-chrome (Ctrl/Cmd + Shift + T)",
+   "pillar": "smart tech habits",
+   "hook": "mistake line (Oops)"
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "fact-check-ai-answers (EBU/BBC 45%; Check What AI Tells You)",
+   "pillar": "Gadimel e-books",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "fact-check reel teaser (links Check What AI Tells You)",
+   "pillar": "Gadimel e-books",
+   "hook": ""
+  },
+  {
+   "date": "2026-12-26",
+   "topic": "week-in-tech (Starship V3 catch, Claude Opus 5.6, Cybercab, Meta glasses ban)",
+   "pillar": "tech & science news",
+   "hook": "question"
   }
  ],
  "videos": [
@@ -1812,6 +1881,59 @@
    "search_phrase": "full page screenshot iPhone",
    "opening": "stop-doing line over real screen (cold open, 4 words)",
    "ending": "question to the comments (loops to the opening)"
+  },
+  {
+   "date": "2026-12-26",
+   "platform": "tiktok",
+   "slug": "2026-12-26-tt-reopen-closed-tab",
+   "format": "mistake-and-fix",
+   "scene_kinds": [
+    "media",
+    "text",
+    "quiz",
+    "compare"
+   ],
+   "theme": "night",
+   "music": {
+    "bpm": 124,
+    "progression": 1,
+    "semitones": -1
+   },
+   "cover": {
+    "layout": "photo",
+    "palette": "violet"
+   },
+   "opening": "mistake line over real screen (cold open, 5 words)",
+   "ending": "challenge + question (try it now)",
+   "media_credits": [
+    "Screen: support.google.com"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "platform": "instagram",
+   "slug": "2026-12-26-fact-check-ai-answers",
+   "format": "quiz/guess",
+   "scene_kinds": [
+    "hook",
+    "quiz",
+    "talk",
+    "compare",
+    "text"
+   ],
+   "theme": "violet",
+   "music": {
+    "bpm": 98,
+    "progression": 3,
+    "semitones": -2
+   },
+   "cover": {
+    "layout": "minimal",
+    "palette": "mint"
+   },
+   "opening": "bold claim headline + question (cold open, no greeting)",
+   "ending": "call to save",
+   "media_credits": []
   }
  ]
 }
