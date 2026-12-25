@@ -9,9 +9,9 @@
    ],
    "ok": true,
    "platform": "instagram",
-   "seconds": 32.78,
+   "seconds": 32.37,
    "scene_kinds": [
-    "media",
+    "hook",
     "quiz",
     "talk",
     "compare",
@@ -19,13 +19,11 @@
    ],
    "theme": "violet",
    "cover": {
-    "layout": "bold",
+    "layout": "minimal",
     "palette": "mint"
    },
    "credits": [],
-   "warnings": [
-    "scene 0 (media): media skipped: no licensed media found (pexels: no API key; pixabay: no licensed match; commons: no licensed match)"
-   ],
+   "warnings": [],
    "voice_engine": {
     "engine": "chatterbox-turbo",
     "takes": {
@@ -63,11 +61,11 @@
    },
    "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-26/2026-12-26-fact-check-ai-answers-frames.jpg",
    "qa": {
-    "word_error_rate": 0.074,
-    "voice_over_music_db": 19.4,
+    "word_error_rate": 0.025,
+    "voice_over_music_db": 20.2,
     "clipping_samples": 0,
-    "transcript_heard": "your chat bot sounds sure every time so how do you fact check ai answers guess how many ai news answers had a big problem almost half 22 broadcasters checked over 3 000 answers here's my quick check first find the claim that matters most don't trust the summary open the source it gives you does that page really say the same thing no source or no match ask again or check it yourself save this for your next big question",
-    "median_words_per_sec": 3.54,
+    "transcript_heard": "your chat bot sounds sure every time so how do you fact check ai answers guess how many ai news answers had a big problem almost half twenty two broadcasters checked over three thousand answers here's my quick check first find the claim that matters most don't trust the summary open the source it gives you does that page really say the same thing no source or no match ask again or check it yourself save this for your next big question",
+    "median_words_per_sec": 3.5,
     "speech_rules": {
      "pauses": "0/1",
      "unexpected_pauses": 0,
@@ -125,7 +123,7 @@
       "seconds": 1.92
      },
      "tef600e14aa0c": {
-      "wer": 0.143,
+      "wer": 0.0,
       "tries": 1,
       "seconds": 4.44
      },
@@ -143,15 +141,15 @@
    },
    "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-26/2026-12-26-tt-reopen-closed-tab-frames.jpg",
    "qa": {
-    "word_error_rate": 0.038,
+    "word_error_rate": 0.058,
     "voice_over_music_db": 16.5,
     "clipping_samples": 0,
-    "transcript_heard": "oops close the wrong tab here's how to reopen a closed tab in chrome press control shift and t what if you close three tabs press it three times they come back one by one on a mac it's command shift t go on close one on purpose did it come back",
-    "median_words_per_sec": 3.21,
+    "transcript_heard": "oops close the wrong tab here's how to reopen a closed tab in chrome press ctrl shift and t what if you close three tabs press it three times they come back one by one on a mac it's command shift t go on close one on purpose did it come back",
+    "median_words_per_sec": 3.29,
     "speech_rules": {
      "pauses": "0/0",
      "unexpected_pauses": 0,
-     "emphasis": "2/3",
+     "emphasis": "1/2",
      "yes_no_questions_rising": "2/2",
      "engine": "natural (emphasis and planned pauses are reported, not gated)",
      "ok": true
