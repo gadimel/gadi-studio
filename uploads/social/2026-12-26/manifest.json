@@ -1,0 +1,162 @@
+{
+ "date": "2026-12-26",
+ "items": {
+  "2026-12-26-fact-check-ai-answers": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-26/2026-12-26-fact-check-ai-answers.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-26/2026-12-26-fact-check-ai-answers-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "instagram",
+   "seconds": 32.78,
+   "scene_kinds": [
+    "media",
+    "quiz",
+    "talk",
+    "compare",
+    "text"
+   ],
+   "theme": "violet",
+   "cover": {
+    "layout": "bold",
+    "palette": "mint"
+   },
+   "credits": [],
+   "warnings": [
+    "scene 0 (media): media skipped: no licensed media found (pexels: no API key; pixabay: no licensed match; commons: no licensed match)"
+   ],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t7eb9ca729379": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 4.6
+     },
+     "t83336a0e55e4": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 7.88
+     },
+     "t673f14e61684": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.72
+     },
+     "td1ba51cd73fe": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 5.24
+     },
+     "t164da4a76f1e": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.88
+     },
+     "t98566a79f8e3": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.6
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-26/2026-12-26-fact-check-ai-answers-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.074,
+    "voice_over_music_db": 19.4,
+    "clipping_samples": 0,
+    "transcript_heard": "your chat bot sounds sure every time so how do you fact check ai answers guess how many ai news answers had a big problem almost half 22 broadcasters checked over 3 000 answers here's my quick check first find the claim that matters most don't trust the summary open the source it gives you does that page really say the same thing no source or no match ask again or check it yourself save this for your next big question",
+    "median_words_per_sec": 3.54,
+    "speech_rules": {
+     "pauses": "0/1",
+     "unexpected_pauses": 0,
+     "emphasis": "4/6",
+     "yes_no_questions_rising": "3/3",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  },
+  "2026-12-26-story": {
+   "type": "story",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-26/2026-12-26-story.jpg"
+   ],
+   "ok": true
+  },
+  "2026-12-26-tt-reopen-closed-tab": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-26/2026-12-26-tt-reopen-closed-tab.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-26/2026-12-26-tt-reopen-closed-tab-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "tiktok",
+   "seconds": 20.06,
+   "scene_kinds": [
+    "media",
+    "text",
+    "quiz",
+    "compare"
+   ],
+   "theme": "night",
+   "cover": {
+    "layout": "photo",
+    "palette": "violet"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.google.com/chrome/answer/157179?hl=en",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.google.com",
+     "scene": 0
+    }
+   ],
+   "warnings": [],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t12c0a7eebdce": {
+      "wer": 0.2,
+      "tries": 1,
+      "seconds": 1.92
+     },
+     "tef600e14aa0c": {
+      "wer": 0.143,
+      "tries": 1,
+      "seconds": 4.44
+     },
+     "t9196c0355abd": {
+      "wer": 0.062,
+      "tries": 1,
+      "seconds": 4.8
+     },
+     "tc3d4ff35e94c": {
+      "wer": 0.059,
+      "tries": 1,
+      "seconds": 5.92
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-26/2026-12-26-tt-reopen-closed-tab-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.038,
+    "voice_over_music_db": 16.5,
+    "clipping_samples": 0,
+    "transcript_heard": "oops close the wrong tab here's how to reopen a closed tab in chrome press control shift and t what if you close three tabs press it three times they come back one by one on a mac it's command shift t go on close one on purpose did it come back",
+    "median_words_per_sec": 3.21,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "2/3",
+     "yes_no_questions_rising": "2/2",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  }
+ }
+}
