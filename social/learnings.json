@@ -1,6 +1,14 @@
 {
  "insights": [
   {
+   "date": "2026-12-25",
+   "text": "TEST closed (TikTok visual opening, thing itself vs slide, from 20 Dec): owner-published TikToks now show in Buffer. 22 Dec 233 views, 1.64 s avg watch; 23 Dec 127 views, 1.55 s; 24 Dec 81 views, 1.25 s (20-21 Dec not in Buffer). Average about 1.5 s, under the 2.3 s rule, so the rule says test hook wording next. Thing-itself openings stay anyway because the routine requires them. IG reel 22 Dec settled at 294 views, 225 reach, 3 saves, 2 shares, 3.51 s: still the best reach. Carousel 23 Dec 45 views, 17 reach, 1 save. X: 1-5 impressions per post."
+  },
+  {
+   "date": "2026-12-25",
+   "text": "TEST opened (one variable: TikTok hook wording, with the real-screen opening unchanged): the first line names a mistake the viewer just made ('Oops. Closed the wrong tab?') instead of a plain how-to question. Baseline 22-24 Dec: 1.48 s avg watch. Decision rule: if the 26 Dec TikTok and the next two mistake-line openings average >= 1.85 s avg watch after 48 h (+25%), keep mistake-line hooks as the default; otherwise test result-first lines next. 2-second retention to be read in TikTok Studio by the owner."
+  },
+  {
    "date": "2026-12-24",
    "text": "IG reel 22 Dec (stolen phone, published natively) settled at 292 views, 224 reach, 3 saves, 2 shares, 3.52 s avg watch: still the widest IG reach. Natively published carousel 23 Dec (counter offer): 42 views, 14 reach, 1 save, so carousels still hold at about 1 save per post. TikToks from 19 Dec are published by the owner, so Buffer shows none of their numbers. The visual-opening test (thing itself vs slide, from 20 Dec) stays open and unchanged until the owner reads TikTok Studio. Last TikTok numbers in Buffer: 18 Dec 159 views at 1.45 s, 17 Dec 167 views at 2.22 s. X: 1-5 impressions per post. Applied 25 Dec: a practical iPhone how-to with a real screen first on TikTok (the test set-up is unchanged), and a security carousel (gift card scams, timed for gift season) in a new stories-to-spot format, because security topics were saved most often."
   },
@@ -111,14 +119,6 @@
   {
    "date": "2026-12-11",
    "text": "IG carousel 9 Dec (side hustle real numbers): 25 views, 11 reach, 1 save. Carousels keep earning saves at small reach."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "No posts were scheduled for 11 Dec (no social/queue/2026-12-11 folder); the 10 Dec run appears not to have produced that day."
-  },
-  {
-   "date": "2026-12-09",
-   "text": "TEST (one variable: hook mechanism) from 10 Dec: open-loop bold-claim hook ('Your battery's worst enemy isn't your charger. Here's what is.', payoff in the last tip) vs the numbered-promise hooks of 7-9 Dec ('3 myths busted'). Intro stays short (~7 words). Decision rule: if 10 Dec TikTok avg watch >= 3.8 s (about +15% on 8 Dec's 3.31 s) and IG Reel avg watch does not fall below 2.5 s, use open-loop hooks on the next 3 videos to confirm; otherwise go back to numbered-promise hooks."
   }
  ]
 }

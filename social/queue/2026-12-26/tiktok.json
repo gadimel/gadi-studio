@@ -1,0 +1,22 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-26-tt-reopen-closed-tab",
+ "intro": false,
+ "theme": "night",
+ "music": {"bpm": 124, "progression": 1, "semitones": -1},
+ "cover": {"title": "Closed tab? Bring it *back*", "face": "wink", "move": "point", "layout": "photo", "palette": "violet", "badge": "CHROME TIP"},
+ "scenes": [
+  {"kind": "media", "gadi": "right",
+   "media": {"source": "screen", "url": "https://support.google.com/chrome/answer/157179?hl=en", "device": "mobile", "label": "support.google.com"},
+   "say": [{"t": "Oops. Closed the wrong tab?", "emo": "surprised"}]},
+  {"kind": "text", "headline": ["Ctrl", "Shift", "T"], "stamp": "BACK",
+   "say": [{"t": "Here's how to reopen a closed tab in Chrome.", "emo": "playful"}, {"t": "Press *Control*, Shift and T.", "emo": "excited"}]},
+  {"kind": "quiz", "question": "Closed three tabs?", "options": ["Only one returns", "Press it 3 times"], "answer": 1, "at": 0.55,
+   "say": [{"t": "What if you closed *three* tabs?", "emo": "thinking"}, {"t": "Press it three times. They come back one by one!", "emo": "excited"}]},
+  {"kind": "compare", "at": 0.35,
+   "left": {"label": "Windows", "text": "Ctrl + Shift + T"},
+   "right": {"label": "Mac", "text": "Cmd + Shift + T"},
+   "say": [{"t": "On a Mac, it's *Command*, Shift, T.", "emo": "neutral"}, {"t": "Go on. Close one on purpose. Did it come back?", "emo": "playful"}]}
+ ]
+}
