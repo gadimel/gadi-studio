@@ -1,72 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-12-14",
-   "channel": "instagram",
-   "type": "story",
-   "pillar": "smart tech habits",
-   "format": "question teaser",
-   "hook": "question",
-   "topic": "battery-myths carousel teaser",
-   "intro_greeting": null,
-   "buffer_id": "6b1e797274fb13340947f68c",
-   "dueAt": "2026-12-14T18:00:00+04:00"
-  },
-  {
-   "date": "2026-12-14",
-   "channel": "x",
-   "type": "post",
-   "pillar": "tech & science news",
-   "format": "surprising fact",
-   "hook": "surprising number",
-   "topic": "how-does-gps-work",
-   "intro_greeting": null,
-   "buffer_id": "6b1e796274fb13340947f1ef",
-   "dueAt": "2026-12-14T18:30:00+04:00"
-  },
-  {
-   "date": "2026-12-14",
-   "channel": "tiktok",
-   "type": "video",
-   "platform": "tiktok",
-   "pillar": "smart tech habits",
-   "hook": "question",
-   "topic": "email-leak-check (haveibeenpwned.com, then new password + 2-step login)",
-   "intro_greeting": null,
-   "buffer_id": "6b1e79722efac0defc0f16fc",
-   "dueAt": "2026-12-14T21:00:00+04:00",
-   "format": "quick demo of a real tool (breach check)",
-   "scene_kinds": [
-    "text",
-    "media",
-    "compare",
-    "talk"
-   ],
-   "theme": "night",
-   "music": {
-    "bpm": 122,
-    "progression": 2,
-    "semitones": -2
-   },
-   "opening": "question (cold open)",
-   "ending": "question to the comments",
-   "media_credits": [
-    "Video: Coverr-Free-Footage / Pixabay (Pixabay Content License, no attribution required)"
-   ]
-  },
-  {
-   "date": "2026-12-15",
-   "channel": "x",
-   "type": "post",
-   "pillar": "tech & science news",
-   "format": "news one-liner",
-   "hook": "bold claim",
-   "topic": "azure-storage-outage",
-   "intro_greeting": null,
-   "buffer_id": "6b1fcd2fe345135a9e2faa0d",
-   "dueAt": "2026-12-15T09:30:00+04:00"
-  },
-  {
    "date": "2026-12-15",
    "channel": "instagram",
    "type": "story",
@@ -1127,6 +1061,99 @@
    "media_credits": [],
    "buffer_id": "6b2e4ff62b0a871074c7d15f",
    "dueAt": "2026-12-26T20:00:00+04:00"
+  },
+  {
+   "date": "2026-12-27",
+   "channel": "x",
+   "type": "post",
+   "pillar": "smart tech habits",
+   "format": "myth origin + number",
+   "hook_type": "myth vs fact",
+   "topic": "21-day-habit-myth (X)",
+   "buffer_id": "6b2fa1e02b0a8710743982b1",
+   "dueAt": "2026-12-27T12:00:00+04:00",
+   "note": "Buffer draft"
+  },
+  {
+   "date": "2026-12-27",
+   "channel": "tiktok",
+   "type": "video",
+   "platform": "tiktok",
+   "pillar": "smart tech habits",
+   "format": "myth vs fact",
+   "scene_kinds": [
+    "media",
+    "myth",
+    "quiz",
+    "text"
+   ],
+   "theme": "teal",
+   "cover": {
+    "layout": "split",
+    "palette": "yellow"
+   },
+   "search_phrase": "recover deleted photos iPhone",
+   "music": {
+    "bpm": 116,
+    "progression": 2,
+    "semitones": 1
+   },
+   "hook_type": "mistake line (Oops)",
+   "opening": "mistake line over real screen (cold open, 5 words)",
+   "ending": "send this to a friend",
+   "topic": "recover-deleted-photos-iphone (Recently Deleted 30 days; Google Photos Trash 30 days)",
+   "intro": null,
+   "media_credits": [
+    "Screen: support.apple.com"
+   ],
+   "buffer_id": "6b2fa1df3b7750b7eaf4cb9c",
+   "dueAt": "2026-12-27T13:00:00+04:00"
+  },
+  {
+   "date": "2026-12-27",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "smart tech habits",
+   "format": "tonight teaser",
+   "topic": "habit reel teaser (links article how-long-to-form-a-habit)",
+   "buffer_id": "6b2fa1e02b0a8710743982b0",
+   "dueAt": "2026-12-27T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-27",
+   "channel": "instagram",
+   "type": "reel",
+   "platform": "instagram",
+   "pillar": "smart tech habits",
+   "format": "one surprising number explained",
+   "scene_kinds": [
+    "intro",
+    "hook",
+    "stat",
+    "compare",
+    "myth",
+    "text",
+    "text"
+   ],
+   "theme": "sunset",
+   "cover": {
+    "layout": "bold",
+    "palette": "coral"
+   },
+   "search_phrase": "how long to form a habit",
+   "music": {
+    "bpm": 108,
+    "progression": 0,
+    "semitones": 2
+   },
+   "hook_type": "myth vs fact (bold claim)",
+   "opening": "greeting, then '21 days? Nope' myth claim",
+   "ending": "question to the comments",
+   "topic": "habit-66-days (Lally 2010 median 66, 18-254; one missed day ok; plan 2-5 months)",
+   "intro": "Hey, resolution maker! / Gadi here, with a quick reality check.",
+   "media_credits": [],
+   "buffer_id": "6b2fa1df2b0a8710743982ae",
+   "dueAt": "2026-12-27T20:00:00+04:00"
   }
  ],
  "greetings": [
@@ -1168,6 +1195,11 @@
   {
    "date": "2026-12-24",
    "intro": "Hey, almost on holiday? / It's me, Gadi!",
+   "intro_style": "auto"
+  },
+  {
+   "date": "2026-12-27",
+   "intro": "Hey, resolution maker! / Gadi here, with a quick reality check.",
    "intro_style": "auto"
   }
  ],
@@ -1543,6 +1575,24 @@
    "topic": "week-in-tech (Starship V3 catch, Claude Opus 5.6, Cybercab, Meta glasses ban)",
    "pillar": "tech & science news",
    "hook": "question"
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "recover-deleted-photos-iphone (Recently Deleted 30 days; Google Photos Trash 30 days)",
+   "pillar": "smart tech habits",
+   "hook": "mistake line (Oops)"
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "habit-66-days (Lally 2010 median 66, 18-254; one missed day ok; plan 2-5 months)",
+   "pillar": "smart tech habits",
+   "hook": "myth vs fact (bold claim)"
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "21-day-habit-myth (X)",
+   "pillar": "smart tech habits",
+   "hook": "myth vs fact"
   }
  ],
  "videos": [
@@ -1933,6 +1983,63 @@
    },
    "opening": "bold claim headline + question (cold open, no greeting)",
    "ending": "call to save",
+   "media_credits": []
+  },
+  {
+   "date": "2026-12-27",
+   "platform": "tiktok",
+   "slug": "2026-12-27-tt-recover-deleted-photos",
+   "format": "myth vs fact",
+   "scene_kinds": [
+    "media",
+    "myth",
+    "quiz",
+    "text"
+   ],
+   "theme": "teal",
+   "music": {
+    "bpm": 116,
+    "progression": 2,
+    "semitones": 1
+   },
+   "cover": {
+    "layout": "split",
+    "palette": "yellow"
+   },
+   "search_phrase": "recover deleted photos iPhone",
+   "opening": "mistake line over real screen (cold open, 5 words)",
+   "ending": "send this to a friend",
+   "media_credits": [
+    "Screen: support.apple.com"
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "platform": "instagram",
+   "slug": "2026-12-27-habit-66-days",
+   "format": "one surprising number explained",
+   "scene_kinds": [
+    "intro",
+    "hook",
+    "stat",
+    "compare",
+    "myth",
+    "text",
+    "text"
+   ],
+   "theme": "sunset",
+   "music": {
+    "bpm": 108,
+    "progression": 0,
+    "semitones": 2
+   },
+   "cover": {
+    "layout": "bold",
+    "palette": "coral"
+   },
+   "search_phrase": "how long to form a habit",
+   "opening": "greeting, then '21 days? Nope' myth claim",
+   "ending": "question to the comments",
    "media_credits": []
   }
  ]
