@@ -9,14 +9,14 @@
    ],
    "ok": true,
    "platform": "instagram",
-   "seconds": 31.93,
+   "seconds": 31.53,
    "scene_kinds": [
     "intro",
     "hook",
     "stat",
     "compare",
     "myth",
-    "media",
+    "text",
     "text"
    ],
    "theme": "sunset",
@@ -25,9 +25,7 @@
     "palette": "coral"
    },
    "credits": [],
-   "warnings": [
-    "scene 5 (media): media skipped: no licensed media found (pexels: no API key; pixabay: no licensed match; commons: no licensed match)"
-   ],
+   "warnings": [],
    "voice_engine": {
     "engine": "chatterbox-turbo",
     "takes": {
@@ -76,14 +74,14 @@
    "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-27/2026-12-27-habit-66-days-frames.jpg",
    "qa": {
     "word_error_rate": 0.136,
-    "voice_over_music_db": 19.8,
+    "voice_over_music_db": 19.9,
     "clipping_samples": 0,
     "transcript_heard": "hey resolution maker gadi here with a quick reality check 21 days to build a habit nope that number is a myth in the best known study the middle was 66 days but the fastest person took 18 days the slowest about 8 months missed one day it didn't reset the habit so never missed 2 days in a row plan for 2 to 5 months not 3 weeks which habit are you starting in january tell me below",
-    "median_words_per_sec": 3.5,
+    "median_words_per_sec": 3.52,
     "speech_rules": {
      "pauses": "0/0",
      "unexpected_pauses": 0,
-     "emphasis": "3/5",
+     "emphasis": "2/5",
      "yes_no_questions_rising": "2/2",
      "engine": "natural (emphasis and planned pauses are reported, not gated)",
      "ok": true
@@ -105,7 +103,7 @@
    ],
    "ok": true,
    "platform": "tiktok",
-   "seconds": 20.94,
+   "seconds": 21.3,
    "scene_kinds": [
     "media",
     "myth",
@@ -146,19 +144,19 @@
       "tries": 1,
       "seconds": 4.32
      },
-     "tc562817d38b7": {
-      "wer": 0.105,
+     "tce2c41fc6c7b": {
+      "wer": 0.0,
       "tries": 1,
-      "seconds": 6.6
+      "seconds": 7.12
      }
     }
    },
    "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-27/2026-12-27-tt-recover-deleted-photos-frames.jpg",
    "qa": {
-    "word_error_rate": 0.122,
-    "voice_over_music_db": 17.7,
+    "word_error_rate": 0.04,
+    "voice_over_music_db": 17.8,
     "clipping_samples": 0,
-    "transcript_heard": "oops deleted the wrong photo here's how to recover deleted photos on iphone it's not gone it waits 30 days using google photos instead check the trash same 30 days open photos why book tap tap recently deleted then tap recover send us to the friend who deletes too fast",
+    "transcript_heard": "oops deleted the wrong photo here's how to recover deleted photos on iphone it's not gone it waits 30 days using google photos instead check the trash same 30 days open photos and scroll down tap recently deleted then tap recover send this to a friend who deletes too fast",
     "median_words_per_sec": 2.99,
     "speech_rules": {
      "pauses": "0/0",
