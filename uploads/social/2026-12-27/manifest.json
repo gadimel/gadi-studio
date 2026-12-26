@@ -1,0 +1,174 @@
+{
+ "date": "2026-12-27",
+ "items": {
+  "2026-12-27-habit-66-days": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-27/2026-12-27-habit-66-days.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-27/2026-12-27-habit-66-days-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "instagram",
+   "seconds": 31.93,
+   "scene_kinds": [
+    "intro",
+    "hook",
+    "stat",
+    "compare",
+    "myth",
+    "media",
+    "text"
+   ],
+   "theme": "sunset",
+   "cover": {
+    "layout": "bold",
+    "palette": "coral"
+   },
+   "credits": [],
+   "warnings": [
+    "scene 5 (media): media skipped: no licensed media found (pexels: no API key; pixabay: no licensed match; commons: no licensed match)"
+   ],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t18c1a253bb2b": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 1.6
+     },
+     "t1b287851b3f1": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.64
+     },
+     "t2c17e0fcaa1f": {
+      "wer": 0.154,
+      "tries": 1,
+      "seconds": 4.0
+     },
+     "ta89ea803b690": {
+      "wer": 0.182,
+      "tries": 1,
+      "seconds": 3.32
+     },
+     "tbb2596dab7d2": {
+      "wer": 0.083,
+      "tries": 1,
+      "seconds": 4.96
+     },
+     "tfade6eab9ad6": {
+      "wer": 0.062,
+      "tries": 1,
+      "seconds": 5.0
+     },
+     "t575548f3b83b": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.56
+     },
+     "tb0fe7b9991ab": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.08
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-27/2026-12-27-habit-66-days-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.136,
+    "voice_over_music_db": 19.8,
+    "clipping_samples": 0,
+    "transcript_heard": "hey resolution maker gadi here with a quick reality check 21 days to build a habit nope that number is a myth in the best known study the middle was 66 days but the fastest person took 18 days the slowest about 8 months missed one day it didn't reset the habit so never missed 2 days in a row plan for 2 to 5 months not 3 weeks which habit are you starting in january tell me below",
+    "median_words_per_sec": 3.5,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "3/5",
+     "yes_no_questions_rising": "2/2",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  },
+  "2026-12-27-story": {
+   "type": "story",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-27/2026-12-27-story.jpg"
+   ],
+   "ok": true
+  },
+  "2026-12-27-tt-recover-deleted-photos": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-27/2026-12-27-tt-recover-deleted-photos.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-27/2026-12-27-tt-recover-deleted-photos-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "tiktok",
+   "seconds": 20.94,
+   "scene_kinds": [
+    "media",
+    "myth",
+    "quiz",
+    "text"
+   ],
+   "theme": "teal",
+   "cover": {
+    "layout": "split",
+    "palette": "yellow"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.apple.com/124460",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.apple.com",
+     "scene": 0
+    }
+   ],
+   "warnings": [],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "tf8b910479f89": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.44
+     },
+     "t779badbf41f2": {
+      "wer": 0.067,
+      "tries": 1,
+      "seconds": 5.76
+     },
+     "td217766a904b": {
+      "wer": 0.1,
+      "tries": 1,
+      "seconds": 4.32
+     },
+     "tc562817d38b7": {
+      "wer": 0.105,
+      "tries": 1,
+      "seconds": 6.6
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-27/2026-12-27-tt-recover-deleted-photos-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.122,
+    "voice_over_music_db": 17.7,
+    "clipping_samples": 0,
+    "transcript_heard": "oops deleted the wrong photo here's how to recover deleted photos on iphone it's not gone it waits 30 days using google photos instead check the trash same 30 days open photos why book tap tap recently deleted then tap recover send us to the friend who deletes too fast",
+    "median_words_per_sec": 2.99,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "1/1",
+     "yes_no_questions_rising": "2/2",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  }
+ }
+}
