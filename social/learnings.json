@@ -1,6 +1,10 @@
 {
  "insights": [
   {
+   "date": "2026-12-26",
+   "text": "Owner-published TikToks in Buffer: 22 Dec 233 views, 1.65 s; 23 Dec 129 views, 1.54 s; 24 Dec 108 views, 1.21 s avg watch (falling). 25-26 Dec TikToks not in Buffer yet, so the mistake-line hook test (from 26 Dec) has no data; it stays open and 27 Dec uses a second mistake-line opening ('Oops. Deleted the wrong photo?') over a real screen, set-up unchanged. IG carousel 25 Dec (gift card scams, native) 44 views, 11 reach, 7 reactions. Applied 27 Dec: a myth-busting habit reel timed for New Year resolutions (new sourced article), with a greeting (2nd in 7 days)."
+  },
+  {
    "date": "2026-12-25",
    "text": "TEST closed (TikTok visual opening, thing itself vs slide, from 20 Dec): owner-published TikToks now show in Buffer. 22 Dec 233 views, 1.64 s avg watch; 23 Dec 127 views, 1.55 s; 24 Dec 81 views, 1.25 s (20-21 Dec not in Buffer). Average about 1.5 s, under the 2.3 s rule, so the rule says test hook wording next. Thing-itself openings stay anyway because the routine requires them. IG reel 22 Dec settled at 294 views, 225 reach, 3 saves, 2 shares, 3.51 s: still the best reach. Carousel 23 Dec 45 views, 17 reach, 1 save. X: 1-5 impressions per post."
   },
@@ -115,10 +119,6 @@
   {
    "date": "2026-12-11",
    "text": "TikTok 9 Dec passkeys (myth vs fact): 133 views, 2.07 s avg; 8 Dec AI drafts: 210 views, 2.46 s. TikTok avg watch stays 1.5-2.5 s across hook types; IG Reels hold 3.0-4.3 s. X 6-10 Dec still 0-2 impressions per post."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "IG carousel 9 Dec (side hustle real numbers): 25 views, 11 reach, 1 save. Carousels keep earning saves at small reach."
   }
  ]
 }

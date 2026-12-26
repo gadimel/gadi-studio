@@ -1,0 +1,26 @@
+{
+ "type": "reel",
+ "platform": "instagram",
+ "slug": "2026-12-27-habit-66-days",
+ "intro": [{"t": "Hey, resolution maker!", "emo": "playful", "pause_after": 0.45}, {"t": "*Gadi* here, with a quick reality check.", "emo": "warm"}],
+ "theme": "sunset",
+ "music": {"bpm": 108, "progression": 0, "semitones": 2},
+ "cover": {"title": "Habits take *66* days, not 21", "face": "wow", "move": "point", "layout": "bold", "palette": "coral", "kicker": "66", "badge": "HABIT MYTH"},
+ "scenes": [
+  {"kind": "hook", "headline": ["21 days?", "It's a myth"], "stamp": "MYTH",
+   "say": [{"t": "Twenty-one days to build a *habit*? Nope.", "emo": "firm"}, {"t": "That number is a myth.", "emo": "playful"}]},
+  {"kind": "stat", "value": "66", "label": "days, the median", "source": "Lally et al., UCL, 2010",
+   "say": [{"t": "In the best-known study, the middle was *sixty-six* days.", "emo": "surprised"}]},
+  {"kind": "compare", "at": 0.4,
+   "left": {"label": "Fastest", "text": "18 days"},
+   "right": {"label": "Slowest", "text": "About 8 months"},
+   "say": [{"t": "But the fastest person took eighteen days.", "emo": "neutral"}, {"t": "The slowest, about *eight* months.", "emo": "surprised"}]},
+  {"kind": "myth", "myth": "Miss a day, start over", "fact": "One missed day barely matters", "at": 0.45,
+   "say": [{"t": "Missed one day? It didn't *reset* the habit.", "emo": "warm"}, {"t": "So never miss two days in a row.", "emo": "firm"}]},
+  {"kind": "media", "title": "Plan for 2 to 5 months",
+   "media": {"source": "stock", "query": "person writing in notebook at desk morning coffee", "kind": "video"},
+   "say": [{"t": "Plan for two to five *months*, not three weeks.", "emo": "warm"}]},
+  {"kind": "text", "headline": ["Your January", "habit?"], "stamp": "YOU?",
+   "say": [{"t": "Which habit are you starting in *January*? Tell me below!", "emo": "excited"}]}
+ ]
+}

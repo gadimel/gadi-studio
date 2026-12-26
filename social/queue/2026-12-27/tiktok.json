@@ -1,0 +1,20 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-27-tt-recover-deleted-photos",
+ "intro": false,
+ "theme": "teal",
+ "music": {"bpm": 116, "progression": 2, "semitones": 1},
+ "cover": {"title": "Your deleted photo isn't *gone*", "face": "wow", "move": "point", "layout": "split", "palette": "yellow", "badge": "IPHONE TIP"},
+ "scenes": [
+  {"kind": "media", "gadi": "right",
+   "media": {"source": "screen", "url": "https://support.apple.com/124460", "device": "mobile", "label": "support.apple.com"},
+   "say": [{"t": "Oops. Deleted the wrong photo?", "emo": "surprised"}]},
+  {"kind": "myth", "myth": "Deleted means gone", "fact": "It waits 30 days", "at": 0.5,
+   "say": [{"t": "Here's how to recover deleted photos on iPhone.", "emo": "playful"}, {"t": "It's not gone. It waits *thirty* days.", "emo": "excited"}]},
+  {"kind": "quiz", "question": "Using Google Photos?", "options": ["Gone at once", "In Trash, 30 days"], "answer": 1, "at": 0.5,
+   "say": [{"t": "Using Google Photos instead?", "emo": "thinking"}, {"t": "Check the *Trash*. Same thirty days!", "emo": "excited"}]},
+  {"kind": "text", "headline": ["Recently Deleted", "View Album", "Recover"], "stamp": "SAVED",
+   "say": [{"t": "Open Photos, swipe up, tap *Recently* Deleted.", "emo": "firm"}, {"t": "Then tap Recover. Send this to the friend who deletes too fast!", "emo": "playful"}]}
+ ]
+}
