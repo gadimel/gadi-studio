@@ -1,0 +1,10 @@
+{"type": "carousel", "slug": "2026-12-28-new-year-tech-reset",
+ "slides": [
+  {"kind": "cover", "eyebrow": "Before January 1", "title": "Your new year tech reset in 5 steps", "body": "No new gadgets needed. Save this and do one step a night this week.", "image": "uploads/articles/how-to-plan-your-week.jpg"},
+  {"kind": "tip", "n": "01", "title": "Install the updates you keep skipping", "body": "Phone, laptop and apps. Updates fix security holes that attackers already know about."},
+  {"kind": "tip", "n": "02", "title": "Check that your backup really ran", "body": "Open your backup settings and look at the date of the last backup. Old date? Run one tonight.", "image": "uploads/Back-Up-Everything-cover.jpg"},
+  {"kind": "tip", "n": "03", "title": "Lock your email first", "body": "Your email can reset every other password. Turn on two-step login, and pick an authenticator app over SMS when you can.", "image": "uploads/articles/authenticator-app-vs-sms.jpg"},
+  {"kind": "tip", "n": "04", "title": "Delete the apps you never opened", "body": "For the ones you keep, check which can see your location, camera and contacts. Switch off what they don't need."},
+  {"kind": "tip", "n": "05", "title": "Mute alerts that aren't from people", "body": "Keep messages and calls. Turn off the rest: sales, streaks, \"you might like\".", "image": "uploads/articles/turn-off-notifications.jpg"},
+  {"kind": "cta", "title": "Three free guides for the reset", "body": "Back Up Everything, Lock Down Your Accounts and Tame Your Notifications, free at gadimel.com.", "button": "Link in bio"}
+ ]}

@@ -1,0 +1,53 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-28-tt-google-docs-version-history",
+ "intro": false,
+ "theme": "violet",
+ "music": {"bpm": 104, "progression": 0, "semitones": -2},
+ "cover": {
+  "title": "Your deleted essay is *saved*",
+  "face": "wow",
+  "move": "point",
+  "layout": "bold",
+  "palette": "mint",
+  "kicker": "SAVED",
+  "badge": "DOCS TIP"
+ },
+ "scenes": [
+  {
+   "kind": "media",
+   "gadi": "right",
+   "media": {"source": "screen", "url": "https://support.google.com/docs/answer/190843?hl=en", "device": "mobile", "label": "support.google.com"},
+   "say": [{"t": "Oops. Deleted half your essay?", "emo": "surprised"}]
+  },
+  {
+   "kind": "quiz",
+   "question": "Gone for good?",
+   "options": ["Yes, rewrite it", "No, it's saved"],
+   "answer": 1,
+   "at": 0.55,
+   "say": [
+    {"t": "Gone for good? Nope.", "emo": "playful"},
+    {"t": "Google Docs *version* history kept it!", "emo": "excited"}
+   ]
+  },
+  {
+   "kind": "media",
+   "title": "Last edit > older version > Restore",
+   "gadi": "left",
+   "media": {"source": "screen", "url": "https://support.google.com/docs/answer/190843?hl=en", "device": "desktop", "label": "support.google.com"},
+   "say": [
+    {"t": "Click Last edit at the top right.", "emo": "firm"},
+    {"t": "Pick an *older* version, then Restore.", "emo": "warm"}
+   ]
+  },
+  {
+   "kind": "talk",
+   "say": [
+    {"t": "Boom. Your essay is back!", "emo": "excited"},
+    {"t": "What's the *biggest* thing you almost lost?", "emo": "playful"}
+   ]
+  }
+ ]
+}
