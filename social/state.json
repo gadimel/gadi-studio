@@ -1,103 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-12-15",
-   "channel": "instagram",
-   "type": "story",
-   "pillar": "smart tech habits",
-   "format": "question teaser",
-   "hook": "question",
-   "topic": "forgetting-curve reel teaser",
-   "intro_greeting": null,
-   "buffer_id": "6b1fcd2e81ab73bf46d383a8",
-   "dueAt": "2026-12-15T18:00:00+04:00"
-  },
-  {
-   "date": "2026-12-15",
-   "channel": "x",
-   "type": "post",
-   "pillar": "smart tech habits",
-   "format": "myth correction",
-   "hook": "myth vs fact",
-   "topic": "forgetting-curve (70% myth)",
-   "intro_greeting": null,
-   "buffer_id": "6b1fcd2f276a44646a614ad7",
-   "dueAt": "2026-12-15T18:30:00+04:00"
-  },
-  {
-   "date": "2026-12-15",
-   "channel": "instagram",
-   "type": "reel",
-   "platform": "instagram",
-   "hook": "myth vs fact",
-   "topic": "forgetting-curve (70% myth, steep first hours, quiz yourself + spaced review)",
-   "intro_greeting": null,
-   "media_credits": [
-    "Video: Dx21 / Pixabay (Pixabay Content License, no attribution required)"
-   ],
-   "buffer_id": "6b1fcd2e87cff5d00271b60b",
-   "dueAt": "2026-12-15T20:00:00+04:00",
-   "pillar": "smart tech habits",
-   "format": "myth vs fact + one surprising number explained",
-   "scene_kinds": [
-    "myth",
-    "media",
-    "compare",
-    "talk",
-    "text"
-   ],
-   "theme": "teal",
-   "music": {
-    "bpm": 100,
-    "progression": 3,
-    "semitones": 1
-   },
-   "opening": "myth question (cold open, no greeting)",
-   "ending": "call to save"
-  },
-  {
-   "date": "2026-12-15",
-   "channel": "tiktok",
-   "type": "video",
-   "platform": "tiktok",
-   "pillar": "smart tech habits",
-   "format": "challenge (try this today) with quiz",
-   "scene_kinds": [
-    "media",
-    "quiz",
-    "compare",
-    "talk"
-   ],
-   "theme": "sunset",
-   "music": {
-    "bpm": 114,
-    "progression": 1,
-    "semitones": 2
-   },
-   "hook": "question",
-   "opening": "question over real footage (cold open)",
-   "ending": "comment your plan, then do it",
-   "topic": "if-then-plan for procrastination",
-   "intro_greeting": null,
-   "media_credits": [
-    "Video: Coverr-Free-Footage / Pixabay (Pixabay Content License, no attribution required)"
-   ],
-   "buffer_id": "6b1fcd2281ab73bf46d37e1e",
-   "dueAt": "2026-12-15T21:00:00+04:00"
-  },
-  {
-   "date": "2026-12-16",
-   "intro_greeting": null,
-   "channel": "x",
-   "type": "post",
-   "pillar": "tech & science news",
-   "format": "news one-liner",
-   "hook": "surprising number",
-   "topic": "ios-27-3",
-   "buffer_id": "6b211bb9e773efa2260d5de2",
-   "dueAt": "2026-12-16T09:30:00+04:00"
-  },
-  {
    "date": "2026-12-16",
    "intro_greeting": null,
    "channel": "instagram",
@@ -1154,6 +1057,88 @@
    "media_credits": [],
    "buffer_id": "6b2fa1df2b0a8710743982ae",
    "dueAt": "2026-12-27T20:00:00+04:00"
+  },
+  {
+   "date": "2026-12-28",
+   "channel": "tiktok",
+   "type": "video",
+   "platform": "tiktok",
+   "slug": "2026-12-28-tt-google-docs-version-history",
+   "pillar": "smart tech habits",
+   "format": "quiz/guess",
+   "scene_kinds": [
+    "media",
+    "quiz",
+    "media",
+    "talk"
+   ],
+   "theme": "violet",
+   "cover": {
+    "layout": "bold",
+    "palette": "mint"
+   },
+   "search_phrase": "Google Docs version history",
+   "music": {
+    "bpm": 104,
+    "progression": 0,
+    "semitones": -2
+   },
+   "hook_type": "mistake line (Oops)",
+   "opening": "mistake line over real screen (cold open, 5 words)",
+   "ending": "question to the comments",
+   "topic": "google-docs-version-history (Last edit > older version > Restore this version; edit access needed)",
+   "intro": null,
+   "media_credits": [
+    "Screen: support.google.com"
+   ],
+   "voice_engine": "chatterbox-turbo",
+   "buffer_id": "6b30efede1a66c0620b657d2",
+   "dueAt": "2026-12-28T21:00:00+04:00"
+  },
+  {
+   "date": "2026-12-28",
+   "channel": "instagram",
+   "type": "carousel",
+   "pillar": "Gadimel e-books",
+   "format": "checklist, 5 steps (7 slides)",
+   "hook_type": "bold claim",
+   "topic": "new-year-tech-reset (updates, backup date, email 2FA, app cleanup, mute non-people alerts; 3 free guides)",
+   "buffer_id": "6b30efefbdeb193644a8f5c4",
+   "dueAt": "2026-12-28T13:00:00+04:00"
+  },
+  {
+   "date": "2026-12-28",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "smart tech habits",
+   "format": "tonight teaser",
+   "topic": "Google Docs version history TikTok teaser (links gadimel.com/tips)",
+   "buffer_id": "6b30eff1099bea9d03f8ff85",
+   "dueAt": "2026-12-28T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-28",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "news + catch",
+   "hook_type": "news + catch",
+   "topic": "singapore-ai-data-breaches (X)",
+   "buffer_id": "6b30eff27ef1858d850d6ea9",
+   "dueAt": "2026-12-28T09:30:00+04:00",
+   "note": "Buffer draft"
+  },
+  {
+   "date": "2026-12-28",
+   "channel": "x",
+   "type": "post",
+   "pillar": "career & online income",
+   "format": "number + catch",
+   "hook_type": "surprising number",
+   "topic": "four-day-week-trials (X)",
+   "buffer_id": "6b30eff3d03096894377474d",
+   "dueAt": "2026-12-28T18:30:00+04:00",
+   "note": "Buffer draft"
   }
  ],
  "greetings": [
@@ -1593,6 +1578,36 @@
    "topic": "21-day-habit-myth (X)",
    "pillar": "smart tech habits",
    "hook": "myth vs fact"
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "google-docs-version-history (Last edit > older version > Restore this version; edit access needed)",
+   "pillar": "smart tech habits",
+   "hook": "mistake line (Oops)"
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "new-year-tech-reset (updates, backup date, email 2FA, app cleanup, mute non-people alerts; 3 free guides)",
+   "pillar": "Gadimel e-books",
+   "hook": "bold claim"
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "Google Docs version history TikTok teaser (links gadimel.com/tips)",
+   "pillar": "smart tech habits",
+   "hook": ""
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "singapore-ai-data-breaches (X)",
+   "pillar": "tech & science news",
+   "hook": "news + catch"
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "four-day-week-trials (X)",
+   "pillar": "career & online income",
+   "hook": "surprising number"
   }
  ],
  "videos": [
@@ -2041,6 +2056,34 @@
    "opening": "greeting, then '21 days? Nope' myth claim",
    "ending": "question to the comments",
    "media_credits": []
+  },
+  {
+   "date": "2026-12-28",
+   "platform": "tiktok",
+   "slug": "2026-12-28-tt-google-docs-version-history",
+   "format": "quiz/guess",
+   "scene_kinds": [
+    "media",
+    "quiz",
+    "media",
+    "talk"
+   ],
+   "theme": "violet",
+   "music": {
+    "bpm": 104,
+    "progression": 0,
+    "semitones": -2
+   },
+   "cover": {
+    "layout": "bold",
+    "palette": "mint"
+   },
+   "search_phrase": "Google Docs version history",
+   "opening": "mistake line over real screen (cold open, 5 words)",
+   "ending": "question to the comments",
+   "media_credits": [
+    "Screen: support.google.com"
+   ]
   }
  ]
 }
