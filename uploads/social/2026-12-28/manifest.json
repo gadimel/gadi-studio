@@ -1,0 +1,106 @@
+{
+ "date": "2026-12-28",
+ "items": {
+  "2026-12-28-new-year-tech-reset": {
+   "type": "carousel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-28/2026-12-28-new-year-tech-reset-01.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-28/2026-12-28-new-year-tech-reset-02.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-28/2026-12-28-new-year-tech-reset-03.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-28/2026-12-28-new-year-tech-reset-04.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-28/2026-12-28-new-year-tech-reset-05.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-28/2026-12-28-new-year-tech-reset-06.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-28/2026-12-28-new-year-tech-reset-07.jpg"
+   ],
+   "ok": true
+  },
+  "2026-12-28-story": {
+   "type": "story",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-28/2026-12-28-story.jpg"
+   ],
+   "ok": true
+  },
+  "2026-12-28-tt-google-docs-version-history": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-28/2026-12-28-tt-google-docs-version-history.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-28/2026-12-28-tt-google-docs-version-history-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "tiktok",
+   "seconds": 16.93,
+   "scene_kinds": [
+    "media",
+    "quiz",
+    "media",
+    "talk"
+   ],
+   "theme": "violet",
+   "cover": {
+    "layout": "bold",
+    "palette": "mint"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.google.com/docs/answer/190843?hl=en",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.google.com",
+     "scene": 0
+    },
+    {
+     "library": "screenshot",
+     "page_url": "https://support.google.com/docs/answer/190843?hl=en",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.google.com",
+     "scene": 2
+    }
+   ],
+   "warnings": [],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t0091c6510557": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.4
+     },
+     "t3779fec56c3a": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 4.2
+     },
+     "t960848a639a5": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 4.44
+     },
+     "tf3418d9d5857": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.84
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-28/2026-12-28-tt-google-docs-version-history-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.025,
+    "voice_over_music_db": 15.2,
+    "clipping_samples": 0,
+    "transcript_heard": "oops deleted half your essay gone for good nope google doc's version history kept it click last edit at the top right pick an older version then restore boom your essay is back what's the biggest thing you almost lost",
+    "median_words_per_sec": 3.12,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "2/3",
+     "yes_no_questions_rising": "2/2",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  }
+ }
+}
