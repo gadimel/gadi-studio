@@ -1,0 +1,56 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-29-tt-imessage-send-later",
+ "intro": false,
+ "theme": "night",
+ "music": {"bpm": 120, "progression": 2, "semitones": 1},
+ "cover": {
+  "title": "Send texts while you *sleep*",
+  "face": "wink",
+  "move": "point",
+  "layout": "photo",
+  "palette": "coral",
+  "badge": "IPHONE TIP"
+ },
+ "scenes": [
+  {
+   "kind": "media",
+   "gadi": "right",
+   "media": {"source": "screen", "url": "https://support.apple.com/en-om/guide/iphone/iph5ae9a7be6/18/ios", "device": "mobile", "label": "support.apple.com"},
+   "say": [
+    {"t": "Your New Year text, sent at *midnight*.", "emo": "excited"},
+    {"t": "While you sleep!", "emo": "playful"}
+   ]
+  },
+  {
+   "kind": "media",
+   "title": "+ > Send Later > pick a time",
+   "gadi": "left",
+   "media": {"source": "screen", "url": "https://support.apple.com/en-om/guide/iphone/iph5ae9a7be6/18/ios", "device": "mobile", "label": "support.apple.com"},
+   "say": [
+    {"t": "Here's how to schedule a text on iPhone.", "emo": "warm"},
+    {"t": "Tap the *plus*, then Send Later.", "emo": "firm"}
+   ]
+  },
+  {
+   "kind": "compare",
+   "at": 0.45,
+   "left": {"label": "Before", "text": "Awake at midnight"},
+   "right": {"label": "After", "text": "Scheduled, asleep"},
+   "say": [
+    {"t": "Pick midnight, type it, tap send.", "emo": "neutral"},
+    {"t": "It can even wait two *weeks*.", "emo": "surprised"}
+   ]
+  },
+  {
+   "kind": "text",
+   "headline": ["Blue bubbles", "only"],
+   "stamp": "CATCH",
+   "say": [
+    {"t": "One catch. It only works with *blue* bubbles.", "emo": "firm"},
+    {"t": "So who's getting your midnight text?", "emo": "playful"}
+   ]
+  }
+ ]
+}

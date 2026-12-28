@@ -1,6 +1,10 @@
 {
  "insights": [
   {
+   "date": "2026-12-28",
+   "text": "Buffer still shows no numbers for 25-28 Dec posts (owner-published, not synced yet). Settled: TikTok 22 Dec 245 views, 1.64 s; 23 Dec 133 views, 1.59 s; 24 Dec 148 views, 1.26 s avg watch. IG reel 22 Dec (stolen phone, security) 294 views, 225 reach, 3 saves, 2 shares: still the best-shared post. The mistake-line hook test (26-28 Dec TikToks) is complete in set-up and waits for 48 h data; 29 Dec TikTok uses a result-first line and is NOT counted in it. Applied 29 Dec: the best-shared pillar (phone/account security) as a new IG reel in a new format (news in 3 beats, bank scam calls after the Vodafone UK breach), and a timely New Year iPhone how-to (Send Later) on TikTok."
+  },
+  {
    "date": "2026-12-27",
    "text": "Buffer metrics unchanged since 26 Dec: owner-published TikToks 22 Dec 236 views, 1.68 s; 23 Dec 133 views, 1.59 s; 24 Dec 143 views, 1.27 s avg watch. 25-27 Dec TikToks and IG posts not in Buffer yet, so the mistake-line hook test still has no data. Applied 28 Dec: the third mistake-line opening ('Oops. Deleted half your essay?') over a real Google Docs help screen, set-up unchanged, so the test's three videos (26, 27, 28 Dec) can be judged together after 48 h. Carousel repeats the best-saved pillar (security/backup) as a New Year reset checklist."
   },
@@ -115,10 +119,6 @@
   {
    "date": "2026-12-11",
    "text": "TEST result (open-loop bold-claim hook, 10 Dec): IG Reel 208 views, 177 reach, 3.34 s avg watch, 7 shares (best ever), 1 save; TikTok only 52 views, 1.53 s avg (early data). TikTok rule (>= 3.8 s) not met, so back to numbered-promise hooks for 12 Dec; re-check 10 Dec TikTok once it matures before closing the test."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "Device care (phone battery) is the most-shared reel topic so far (7 IG shares). Applied 12 Dec: a new reel on the same pillar with a new topic (phone storage full, 3 fixes, numbered-promise hook)."
   }
  ]
 }

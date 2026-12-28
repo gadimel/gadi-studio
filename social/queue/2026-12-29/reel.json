@@ -1,0 +1,64 @@
+{
+ "type": "reel",
+ "platform": "instagram",
+ "slug": "2026-12-29-bank-scam-call",
+ "intro": false,
+ "theme": "blue",
+ "music": {"bpm": 100, "progression": 3, "semitones": -1},
+ "cover": {
+  "title": "Bank calling? *Hang* up first",
+  "face": "serious",
+  "move": "point",
+  "layout": "split",
+  "palette": "violet",
+  "badge": "SCAM ALERT"
+ },
+ "scenes": [
+  {
+   "kind": "media",
+   "gadi": "right",
+   "media": {"source": "screen", "url": "https://fca.org.uk/consumers/banking-online-account-scams", "device": "mobile", "label": "fca.org.uk"},
+   "say": [
+    {"t": "Your bank is calling. Or is it?", "emo": "surprised"},
+    {"t": "Bank scam calls now know your *name*.", "emo": "firm"}
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": "25,000",
+   "label": "customers, at most",
+   "source": "Vodafone UK via BleepingComputer, Dec 2026",
+   "say": [
+    {"t": "Beat one. Vodafone in Britain had a data breach.", "emo": "neutral"},
+    {"t": "Bank details of up to twenty-five *thousand* people.", "emo": "surprised"}
+   ]
+  },
+  {
+   "kind": "talk",
+   "title": "Beat 2: the follow-up call",
+   "say": [
+    {"t": "Beat two. Leaks like this make scam calls sound *real*.", "emo": "firm"},
+    {"t": "They say they're your bank's fraud team.", "emo": "thinking"}
+   ]
+  },
+  {
+   "kind": "compare",
+   "at": 0.35,
+   "left": {"label": "Scam call", "text": "Stay on the line"},
+   "right": {"label": "Smart move", "text": "Hang up, call back"},
+   "say": [
+    {"t": "Beat three. Just hang up.", "emo": "firm"},
+    {"t": "Call back on the *number* on your card.", "emo": "warm"},
+    {"t": "Never the number they give you.", "emo": "firm"}
+   ]
+  },
+  {
+   "kind": "text",
+   "headline": ["Send this", "to a friend"],
+   "stamp": "SHARE",
+   "say": [
+    {"t": "Send this to someone who always picks *up*!", "emo": "playful"}
+   ]
+  }
+ ]
+}
