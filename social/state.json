@@ -1,84 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-12-16",
-   "intro_greeting": null,
-   "channel": "instagram",
-   "type": "carousel",
-   "pillar": "smart tech habits",
-   "format": "ranking (3 login checks, 8 slides)",
-   "hook": "question",
-   "topic": "authenticator-app-vs-sms carousel (free e-book Lock Down Your Accounts in CTA)",
-   "buffer_id": "6b211bc672da545c1b4223fe",
-   "dueAt": "2026-12-16T13:00:00+04:00"
-  },
-  {
-   "date": "2026-12-16",
-   "intro_greeting": null,
-   "channel": "instagram",
-   "type": "story",
-   "pillar": "smart tech habits",
-   "format": "question teaser",
-   "hook": "question",
-   "topic": "authenticator-app-vs-sms carousel teaser",
-   "buffer_id": "6b211bc772da545c1b4223ff",
-   "dueAt": "2026-12-16T18:00:00+04:00"
-  },
-  {
-   "date": "2026-12-16",
-   "intro_greeting": null,
-   "channel": "x",
-   "type": "thread",
-   "pillar": "smart tech habits",
-   "format": "5-post how-to-choose thread",
-   "hook": "bold claim",
-   "topic": "authenticator-app-vs-sms",
-   "buffer_id": "6b211bbae773efa2260d5de4",
-   "dueAt": "2026-12-16T18:30:00+04:00"
-  },
-  {
-   "date": "2026-12-16",
-   "intro_greeting": null,
-   "channel": "tiktok",
-   "type": "video",
-   "platform": "tiktok",
-   "pillar": "smart tech habits",
-   "format": "one surprising number explained",
-   "scene_kinds": [
-    "stat",
-    "media",
-    "compare",
-    "text"
-   ],
-   "theme": "emerald",
-   "music": {
-    "bpm": 126,
-    "progression": 0,
-    "semitones": -1
-   },
-   "hook": "result first",
-   "opening": "surprised question over the 17% result (cold open)",
-   "ending": "question to the comments",
-   "topic": "ai-homework-hints (PNAS 2025 study: answers vs hints)",
-   "media_credits": [
-    "Video: Dx21 / Pixabay id-131990 (Pixabay Content License, no attribution required; same clip as 15 Dec IG reel, use another next time)"
-   ],
-   "buffer_id": "6b211bb9d886d15729b8eef7",
-   "dueAt": "2026-12-16T21:00:00+04:00"
-  },
-  {
-   "date": "2026-12-17",
-   "channel": "x",
-   "type": "post",
-   "intro_greeting": null,
-   "buffer_id": "6b22706172fba15f742e2931",
-   "dueAt": "2026-12-17T09:30:00+04:00",
-   "pillar": "tech & science news",
-   "format": "news one-liner",
-   "hook": "bold claim",
-   "topic": "rocket-lab-iridium-fcc-approval"
-  },
-  {
    "date": "2026-12-17",
    "channel": "instagram",
    "type": "story",
@@ -1139,6 +1061,113 @@
    "buffer_id": "6b30eff3d03096894377474d",
    "dueAt": "2026-12-28T18:30:00+04:00",
    "note": "Buffer draft"
+  },
+  {
+   "date": "2026-12-29",
+   "channel": "tiktok",
+   "type": "video",
+   "platform": "tiktok",
+   "slug": "2026-12-29-tt-imessage-send-later",
+   "pillar": "smart tech habits",
+   "format": "quick demo of a real tool",
+   "scene_kinds": [
+    "media",
+    "media",
+    "compare",
+    "text"
+   ],
+   "theme": "night",
+   "cover": {
+    "layout": "photo",
+    "palette": "coral"
+   },
+   "search_phrase": "schedule a text on iPhone",
+   "music": {
+    "bpm": 120,
+    "progression": 2,
+    "semitones": 1
+   },
+   "hook_type": "result first",
+   "opening": "result-first line over real screen (cold open, 7 words)",
+   "ending": "question to the comments (loops to the opening: midnight)",
+   "topic": "imessage-send-later (+ > Send Later > pick time; iMessage only, iOS 18, up to 14 days; New Year midnight text)",
+   "intro": null,
+   "media_credits": [
+    "Screen: support.apple.com"
+   ],
+   "voice_engine": "chatterbox-turbo",
+   "buffer_id": "6b32447e566862e1b5c54503",
+   "dueAt": "2026-12-29T21:00:00+04:00"
+  },
+  {
+   "date": "2026-12-29",
+   "channel": "instagram",
+   "type": "reel",
+   "platform": "instagram",
+   "slug": "2026-12-29-bank-scam-call",
+   "pillar": "tech & science news",
+   "format": "news in 3 beats",
+   "scene_kinds": [
+    "hook",
+    "stat",
+    "talk",
+    "compare",
+    "text"
+   ],
+   "theme": "blue",
+   "cover": {
+    "layout": "classic",
+    "palette": "violet"
+   },
+   "search_phrase": "bank scam call",
+   "music": {
+    "bpm": 100,
+    "progression": 3,
+    "semitones": -1
+   },
+   "hook_type": "question",
+   "opening": "question headline = first line (cold open, no greeting)",
+   "ending": "send this to a friend",
+   "topic": "bank-scam-call (Vodafone UK breach <25,000; FCA: hang up, call number on card; Spot the Scam)",
+   "intro": null,
+   "media_credits": [],
+   "voice_engine": "chatterbox-turbo",
+   "buffer_id": "6b32447fc62895d0de69be45",
+   "dueAt": "2026-12-29T20:00:00+04:00"
+  },
+  {
+   "date": "2026-12-29",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "tech & science news",
+   "format": "tonight question teaser",
+   "topic": "bank scam call reel teaser (links Spot the Scam)",
+   "buffer_id": "6b32447f71989f398816e92b",
+   "dueAt": "2026-12-29T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-29",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "news + catch",
+   "hook_type": "news + catch",
+   "topic": "nothing-phone-4c (X)",
+   "buffer_id": "6b32447fc62895d0de69be47",
+   "dueAt": "2026-12-29T09:30:00+04:00",
+   "note": "Buffer draft"
+  },
+  {
+   "date": "2026-12-29",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "number + what it does",
+   "hook_type": "surprising number",
+   "topic": "grid-scale-batteries (X)",
+   "buffer_id": "6b324480c62895d0de69be4e",
+   "dueAt": "2026-12-29T18:30:00+04:00",
+   "note": "Buffer draft"
   }
  ],
  "greetings": [
@@ -1607,6 +1636,36 @@
    "date": "2026-12-28",
    "topic": "four-day-week-trials (X)",
    "pillar": "career & online income",
+   "hook": "surprising number"
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "imessage-send-later (+ > Send Later > pick time; iMessage only, iOS 18, up to 14 days; New Year midnight text)",
+   "pillar": "smart tech habits",
+   "hook": "result first"
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "bank-scam-call (Vodafone UK breach <25,000; FCA: hang up, call number on card; Spot the Scam)",
+   "pillar": "tech & science news",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "bank scam call reel teaser (links Spot the Scam)",
+   "pillar": "tech & science news",
+   "hook": ""
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "nothing-phone-4c (X)",
+   "pillar": "tech & science news",
+   "hook": "news + catch"
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "grid-scale-batteries (X)",
+   "pillar": "tech & science news",
    "hook": "surprising number"
   }
  ],
@@ -2084,6 +2143,61 @@
    "media_credits": [
     "Screen: support.google.com"
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "platform": "tiktok",
+   "slug": "2026-12-29-tt-imessage-send-later",
+   "format": "quick demo of a real tool",
+   "scene_kinds": [
+    "media",
+    "media",
+    "compare",
+    "text"
+   ],
+   "theme": "night",
+   "music": {
+    "bpm": 120,
+    "progression": 2,
+    "semitones": 1
+   },
+   "cover": {
+    "layout": "photo",
+    "palette": "coral"
+   },
+   "search_phrase": "schedule a text on iPhone",
+   "opening": "result-first line over real screen (cold open, 7 words)",
+   "ending": "question to the comments (loops to the opening: midnight)",
+   "media_credits": [
+    "Screen: support.apple.com"
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "platform": "instagram",
+   "slug": "2026-12-29-bank-scam-call",
+   "format": "news in 3 beats",
+   "scene_kinds": [
+    "hook",
+    "stat",
+    "talk",
+    "compare",
+    "text"
+   ],
+   "theme": "blue",
+   "music": {
+    "bpm": 100,
+    "progression": 3,
+    "semitones": -1
+   },
+   "cover": {
+    "layout": "classic",
+    "palette": "violet"
+   },
+   "search_phrase": "bank scam call",
+   "opening": "question headline = first line (cold open, no greeting)",
+   "ending": "send this to a friend",
+   "media_credits": []
   }
  ]
 }
