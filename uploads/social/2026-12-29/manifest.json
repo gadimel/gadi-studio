@@ -9,9 +9,9 @@
    ],
    "ok": true,
    "platform": "instagram",
-   "seconds": 29.85,
+   "seconds": 29.53,
    "scene_kinds": [
-    "media",
+    "hook",
     "stat",
     "talk",
     "compare",
@@ -19,19 +19,10 @@
    ],
    "theme": "blue",
    "cover": {
-    "layout": "split",
+    "layout": "classic",
     "palette": "violet"
    },
-   "credits": [
-    {
-     "library": "screenshot",
-     "page_url": "https://fca.org.uk/consumers/banking-online-account-scams",
-     "license": "screenshot of the product's public page, shown while discussing it",
-     "attribution_required": false,
-     "text": "fca.org.uk",
-     "scene": 0
-    }
-   ],
+   "credits": [],
    "warnings": [],
    "voice_engine": {
     "engine": "chatterbox-turbo",
@@ -46,10 +37,10 @@
       "tries": 1,
       "seconds": 5.96
      },
-     "t8b0021d1cce4": {
-      "wer": 0.118,
+     "t903fddf06269": {
+      "wer": 0.125,
       "tries": 1,
-      "seconds": 5.32
+      "seconds": 5.4
      },
      "tc5e2c75ed02f": {
       "wer": 0.053,
@@ -65,11 +56,11 @@
    },
    "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-29/2026-12-29-bank-scam-call-frames.jpg",
    "qa": {
-    "word_error_rate": 0.066,
-    "voice_over_music_db": 19.8,
+    "word_error_rate": 0.08,
+    "voice_over_music_db": 19.7,
     "clipping_samples": 0,
-    "transcript_heard": "your bank is calling or is it bank scam calls now know your name beat one vodafone and britain had a data breach bank details of up to 25 000 people beat two weeks like this make scam calls sound real they say they're your bank's fraud team beat three just hang up call back on the number on your card never the number they give you send this to someone who always picks up",
-    "median_words_per_sec": 3.47,
+    "transcript_heard": "your bank is calling or is it bank scam calls now know your name beat one vodafone and britain had a data breach bank details of up to 25 000 people beat two stolen details make scam calls sound real they say their bank's fraud team beat three just hang up call back on the number on your card never the number they give you send this to someone who always picks up",
+    "median_words_per_sec": 3.43,
     "speech_rules": {
      "pauses": "0/0",
      "unexpected_pauses": 0,
@@ -95,7 +86,7 @@
    ],
    "ok": true,
    "platform": "tiktok",
-   "seconds": 19.14,
+   "seconds": 20.37,
    "scene_kinds": [
     "media",
     "media",
@@ -130,34 +121,34 @@
     "engine": "chatterbox-turbo",
     "takes": {
      "t1f833757ed87": {
-      "wer": 0.2,
+      "wer": 0.0,
       "tries": 1,
       "seconds": 3.32
      },
-     "t779db1680580": {
+     "t5d77943f55a6": {
       "wer": 0.0,
       "tries": 1,
-      "seconds": 4.44
+      "seconds": 4.88
      },
      "t19b15b91af86": {
       "wer": 0.167,
       "tries": 1,
       "seconds": 3.8
      },
-     "tfdb08c629224": {
-      "wer": 0.071,
+     "t9b666882a3a4": {
+      "wer": 0.0,
       "tries": 1,
-      "seconds": 4.6
+      "seconds": 5.4
      }
     }
    },
    "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-29/2026-12-29-tt-imessage-send-later-frames.jpg",
    "qa": {
-    "word_error_rate": 0.08,
-    "voice_over_music_db": 17.0,
+    "word_error_rate": 0.038,
+    "voice_over_music_db": 17.8,
     "clipping_samples": 0,
-    "transcript_heard": "you're new your text sent at midnight while you sleep here's how to schedule a text on iphone tap the plus then sun later pick midnight type it tap send it can even wait two weeks one touch it only works with blue bubbles so who's getting your midnight text",
-    "median_words_per_sec": 3.49,
+    "transcript_heard": "you're new your text sent at midnight while you sleep here's how to schedule a text on iphone tap the plus then choose send later pick midnight type it tap send it can even wait two weeks just one catch it only works with blue bubbles so who's getting your midnight text",
+    "median_words_per_sec": 3.21,
     "speech_rules": {
      "pauses": "0/0",
      "unexpected_pauses": 0,
