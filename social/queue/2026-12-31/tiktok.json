@@ -42,12 +42,6 @@
    "kind": "count",
    "n": "3",
    "title": "Tap your picture",
-   "media": {
-    "source": "screen",
-    "url": "https://support.google.com/maps/answer/15437054?hl=en",
-    "device": "mobile",
-    "label": "support.google.com"
-   },
    "say": [
     {
      "t": "Three. Tap your picture, then *Location* sharing.",
