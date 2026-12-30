@@ -7,7 +7,7 @@
     "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-31/2026-12-31-vpn-at-home.mp4",
     "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-31/2026-12-31-vpn-at-home-cover.jpg"
    ],
-   "ok": true,
+   "ok": false,
    "platform": "instagram",
    "seconds": 35.32,
    "scene_kinds": [
@@ -67,16 +67,16 @@
    },
    "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-31/2026-12-31-vpn-at-home-frames.jpg",
    "qa": {
-    "word_error_rate": 0.049,
+    "word_error_rate": 0.171,
     "voice_over_music_db": 17.2,
     "clipping_samples": 0,
-    "transcript_heard": "hey browsing buddy it's me gadi need a vpn at home most people don't your browser already locks most pages on android over 99 of chrome visits use https that's the padlock it hides your passwords so what is a vpn change who sees which sites you visit your provider or the vpn company and free vpn apps careful some collect and sell your data who you trust matters more than the app so do you use one at home",
-    "median_words_per_sec": 3.35,
+    "transcript_heard": "hey browsing buddy it's me gadi need a vpn at home most people don't your browser already locks most pages on android over 99 of chrome visits use https that's the padlock it hides your passwords so what is a vpn change who sees which sites you visit your provider or the vpn company and free you trust matters more than the app so do you use one at home",
+    "median_words_per_sec": 3.42,
     "speech_rules": {
      "pauses": "0/0",
      "unexpected_pauses": 0,
-     "emphasis": "2/6",
-     "yes_no_questions_rising": "4/4",
+     "emphasis": "2/5",
+     "yes_no_questions_rising": "3/3",
      "engine": "natural (emphasis and planned pauses are reported, not gated)",
      "ok": true
     }
@@ -157,7 +157,7 @@
     "voice_over_music_db": 16.2,
     "clipping_samples": 0,
     "transcript_heard": "lost your friends at midnight share your location in google maps 3 tap your picture then location sharing 2 tap new share then choose how long 1 pick your friend and tap share no gmail copy the link instead so who always gets lost at midnight",
-    "median_words_per_sec": 3.75,
+    "median_words_per_sec": 3.8,
     "speech_rules": {
      "pauses": "0/0",
      "unexpected_pauses": 0,
