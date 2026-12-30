@@ -1,0 +1,99 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2026-12-31-tt-share-location-google-maps",
+ "intro": false,
+ "theme": "emerald",
+ "music": {
+  "bpm": 110,
+  "progression": 3,
+  "semitones": 0
+ },
+ "cover": {
+  "title": "Never lose friends at *midnight*",
+  "face": "wink",
+  "move": "point",
+  "layout": "split",
+  "palette": "navy",
+  "badge": "MAPS TIP"
+ },
+ "scenes": [
+  {
+   "kind": "media",
+   "gadi": "right",
+   "media": {
+    "source": "screen",
+    "url": "https://support.google.com/maps/answer/15437054?hl=en",
+    "device": "mobile",
+    "label": "support.google.com"
+   },
+   "say": [
+    {
+     "t": "Lost your *friends* at midnight?",
+     "emo": "surprised"
+    },
+    {
+     "t": "Share your location in Google Maps.",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "kind": "count",
+   "n": "3",
+   "title": "Tap your picture",
+   "media": {
+    "source": "screen",
+    "url": "https://support.google.com/maps/answer/15437054?hl=en",
+    "device": "mobile",
+    "label": "support.google.com"
+   },
+   "say": [
+    {
+     "t": "Three. Tap your picture, then *Location* sharing.",
+     "emo": "firm"
+    }
+   ]
+  },
+  {
+   "kind": "count",
+   "n": "2",
+   "title": "New share > how long",
+   "say": [
+    {
+     "t": "Two. Tap New *share*, then choose how long.",
+     "emo": "neutral"
+    }
+   ]
+  },
+  {
+   "kind": "count",
+   "n": "1",
+   "title": "Pick a friend > Share",
+   "say": [
+    {
+     "t": "One. Pick your *friend* and tap Share!",
+     "emo": "excited"
+    },
+    {
+     "t": "No Gmail? Copy the link instead.",
+     "emo": "playful"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "headline": [
+    "Who always",
+    "gets lost?"
+   ],
+   "stamp": "TAG",
+   "say": [
+    {
+     "t": "So who *always* gets lost at midnight?",
+     "emo": "playful"
+    }
+   ]
+  }
+ ]
+}

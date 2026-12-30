@@ -1,0 +1,123 @@
+{
+ "type": "reel",
+ "platform": "instagram",
+ "slug": "2026-12-31-vpn-at-home",
+ "intro": [
+  {
+   "t": "Hey, browsing buddy!",
+   "emo": "playful",
+   "pause_after": 0.4
+  },
+  {
+   "t": "It's me, *Gadi*!",
+   "emo": "excited"
+  }
+ ],
+ "intro_style": "auto",
+ "theme": "night",
+ "music": {
+  "bpm": 112,
+  "progression": 1,
+  "semitones": 2
+ },
+ "cover": {
+  "title": "VPN at home? *Usually* not",
+  "face": "think",
+  "move": "think",
+  "layout": "minimal",
+  "palette": "yellow",
+  "badge": "MYTH CHECK"
+ },
+ "scenes": [
+  {
+   "kind": "myth",
+   "myth": "A VPN keeps you safe at home",
+   "fact": "HTTPS already locks most pages",
+   "at": 0.55,
+   "say": [
+    {
+     "t": "Need a *VPN* at home? Most people don't.",
+     "emo": "surprised"
+    },
+    {
+     "t": "Your browser already locks most pages.",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": "99%",
+   "label": "of Chrome visits on Android use HTTPS",
+   "source": "Google Chrome Security Team, 2025",
+   "say": [
+    {
+     "t": "On Android, over ninety-nine percent of Chrome visits use *HTTPS*.",
+     "emo": "excited"
+    },
+    {
+     "t": "That's the padlock. It hides your passwords.",
+     "emo": "neutral"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "at": 0.4,
+   "left": {
+    "label": "Without a VPN",
+    "text": "Your provider sees the sites"
+   },
+   "right": {
+    "label": "With a VPN",
+    "text": "The VPN company sees them"
+   },
+   "say": [
+    {
+     "t": "So what does a VPN change?",
+     "emo": "thinking"
+    },
+    {
+     "t": "*Who* sees which sites you visit.",
+     "emo": "firm"
+    },
+    {
+     "t": "Your provider, or the VPN company.",
+     "emo": "neutral"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "title": "Free VPN apps?",
+   "say": [
+    {
+     "t": "And free VPN apps? Careful!",
+     "emo": "firm"
+    },
+    {
+     "t": "Some collect and *sell* your data.",
+     "emo": "firm"
+    },
+    {
+     "t": "Who you trust matters more than the app.",
+     "emo": "warm"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "headline": [
+    "VPN at home",
+    "or not?"
+   ],
+   "stamp": "YOU?",
+   "say": [
+    {
+     "t": "So, do *you* use one at home?",
+     "emo": "playful"
+    }
+   ]
+  }
+ ]
+}

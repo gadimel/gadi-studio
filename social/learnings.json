@@ -1,6 +1,10 @@
 {
  "insights": [
   {
+   "date": "2026-12-30",
+   "text": "Buffer metrics unchanged: settled TikToks 22 Dec 246 views, 1.64 s; 23 Dec 133 views, 1.59 s; 24 Dec 149 views, 1.26 s avg watch. IG reel 22 Dec still best (294 views, 225 reach, 3 saves, 2 shares); carousel 23 Dec 52 views, 21 reach, 1 save. Owner-published posts from 25-29 Dec still show no numbers in Buffer, so the mistake-line hook test (26-28 Dec) cannot be judged yet; it stays open and unchanged. No queue folder exists for 30 Dec. Applied 31 Dec: a New Year's Eve how-to on TikTok (Google Maps location sharing, countdown format, question hook; not counted in the test) and the best-shared pillar (security/privacy) as an IG myth-vs-fact reel on VPNs at home from the new sourced article."
+  },
+  {
    "date": "2026-12-28",
    "text": "Buffer still shows no numbers for 25-28 Dec posts (owner-published, not synced yet). Settled: TikTok 22 Dec 245 views, 1.64 s; 23 Dec 133 views, 1.59 s; 24 Dec 148 views, 1.26 s avg watch. IG reel 22 Dec (stolen phone, security) 294 views, 225 reach, 3 saves, 2 shares: still the best-shared post. The mistake-line hook test (26-28 Dec TikToks) is complete in set-up and waits for 48 h data; 29 Dec TikTok uses a result-first line and is NOT counted in it. Applied 29 Dec: the best-shared pillar (phone/account security) as a new IG reel in a new format (news in 3 beats, bank scam calls after the Vodafone UK breach), and a timely New Year iPhone how-to (Send Later) on TikTok."
   },
@@ -115,10 +119,6 @@
   {
    "date": "2026-12-12",
    "text": "Applied 13 Dec: best-shared pillar (device and screen care, 7 IG shares on battery) gets a new reel topic: screen-tired eyes, 3 fixes, sourced from the site's eye-strain article. X keeps 1 post on Sunday with a surprising-number hook on a career stat; X still 0-1 impressions per post (12 Dec recap: 0), a distribution issue for the owner to check."
-  },
-  {
-   "date": "2026-12-11",
-   "text": "TEST result (open-loop bold-claim hook, 10 Dec): IG Reel 208 views, 177 reach, 3.34 s avg watch, 7 shares (best ever), 1 save; TikTok only 52 views, 1.53 s avg (early data). TikTok rule (>= 3.8 s) not met, so back to numbered-promise hooks for 12 Dec; re-check 10 Dec TikTok once it matures before closing the test."
   }
  ]
 }
