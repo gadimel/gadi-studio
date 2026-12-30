@@ -71,7 +71,7 @@
     "voice_over_music_db": 17.2,
     "clipping_samples": 0,
     "transcript_heard": "hey browsing buddy it's me gadi need a vpn at home most people don't your browser already locks most pages on android over 99 of chrome visits use https that's the padlock it hides your passwords so what is a vpn change who sees which sites you visit your provider or the vpn company and free vpn apps careful some collect and sell your data who you trust matters more than the app so do you use one at home",
-    "median_words_per_sec": 3.39,
+    "median_words_per_sec": 3.35,
     "speech_rules": {
      "pauses": "0/0",
      "unexpected_pauses": 0,
@@ -118,14 +118,6 @@
      "attribution_required": false,
      "text": "support.google.com",
      "scene": 0
-    },
-    {
-     "library": "screenshot",
-     "page_url": "https://support.google.com/maps/answer/15437054?hl=en",
-     "license": "screenshot of the product's public page, shown while discussing it",
-     "attribution_required": false,
-     "text": "support.google.com",
-     "scene": 1
     }
    ],
    "warnings": [],
@@ -165,7 +157,7 @@
     "voice_over_music_db": 16.2,
     "clipping_samples": 0,
     "transcript_heard": "lost your friends at midnight share your location in google maps 3 tap your picture then location sharing 2 tap new share then choose how long 1 pick your friend and tap share no gmail copy the link instead so who always gets lost at midnight",
-    "median_words_per_sec": 3.76,
+    "median_words_per_sec": 3.75,
     "speech_rules": {
      "pauses": "0/0",
      "unexpected_pauses": 0,
