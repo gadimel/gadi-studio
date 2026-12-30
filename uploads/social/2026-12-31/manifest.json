@@ -1,0 +1,180 @@
+{
+ "date": "2026-12-31",
+ "items": {
+  "2026-12-31-vpn-at-home": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-31/2026-12-31-vpn-at-home.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-31/2026-12-31-vpn-at-home-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "instagram",
+   "seconds": 35.32,
+   "scene_kinds": [
+    "intro",
+    "myth",
+    "stat",
+    "compare",
+    "talk",
+    "text"
+   ],
+   "theme": "night",
+   "cover": {
+    "layout": "minimal",
+    "palette": "yellow"
+   },
+   "credits": [],
+   "warnings": [],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "teeda09456320": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 1.36
+     },
+     "t90f8bddc3864": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 1.44
+     },
+     "t52377af5137f": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 5.04
+     },
+     "t565bfb518ffd": {
+      "wer": 0.167,
+      "tries": 1,
+      "seconds": 6.92
+     },
+     "tf3aeb0e4e802": {
+      "wer": 0.056,
+      "tries": 1,
+      "seconds": 6.72
+     },
+     "t0455c829390b": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 7.08
+     },
+     "t2358eb3d87e3": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.04
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-31/2026-12-31-vpn-at-home-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.049,
+    "voice_over_music_db": 17.2,
+    "clipping_samples": 0,
+    "transcript_heard": "hey browsing buddy it's me gadi need a vpn at home most people don't your browser already locks most pages on android over 99 of chrome visits use https that's the padlock it hides your passwords so what is a vpn change who sees which sites you visit your provider or the vpn company and free vpn apps careful some collect and sell your data who you trust matters more than the app so do you use one at home",
+    "median_words_per_sec": 3.39,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "2/6",
+     "yes_no_questions_rising": "4/4",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  },
+  "2026-12-31-story": {
+   "type": "story",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-31/2026-12-31-story.jpg"
+   ],
+   "ok": true
+  },
+  "2026-12-31-tt-share-location-google-maps": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-31/2026-12-31-tt-share-location-google-maps.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-31/2026-12-31-tt-share-location-google-maps-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "tiktok",
+   "seconds": 19.91,
+   "scene_kinds": [
+    "media",
+    "count",
+    "count",
+    "count",
+    "text"
+   ],
+   "theme": "emerald",
+   "cover": {
+    "layout": "split",
+    "palette": "navy"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.google.com/maps/answer/15437054?hl=en",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.google.com",
+     "scene": 0
+    },
+    {
+     "library": "screenshot",
+     "page_url": "https://support.google.com/maps/answer/15437054?hl=en",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.google.com",
+     "scene": 1
+    }
+   ],
+   "warnings": [],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t4a854f378f8a": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.44
+     },
+     "t64a654886be1": {
+      "wer": 0.143,
+      "tries": 1,
+      "seconds": 3.04
+     },
+     "t8f892c45f3eb": {
+      "wer": 0.125,
+      "tries": 1,
+      "seconds": 3.24
+     },
+     "tb8835340d337": {
+      "wer": 0.077,
+      "tries": 1,
+      "seconds": 5.68
+     },
+     "t6376381742f4": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.36
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2026-12-31/2026-12-31-tt-share-location-google-maps-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.065,
+    "voice_over_music_db": 16.2,
+    "clipping_samples": 0,
+    "transcript_heard": "lost your friends at midnight share your location in google maps 3 tap your picture then location sharing 2 tap new share then choose how long 1 pick your friend and tap share no gmail copy the link instead so who always gets lost at midnight",
+    "median_words_per_sec": 3.76,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "4/5",
+     "yes_no_questions_rising": "3/3",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  }
+ }
+}

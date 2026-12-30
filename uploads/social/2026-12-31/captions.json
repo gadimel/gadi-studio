@@ -1,0 +1,16 @@
+{
+ "tiktok": {
+  "title": "Share location in Google Maps for New Year's Eve",
+  "text": "Share location in Google Maps before the countdown, and turn it off with Stop when you're home. Friend without Gmail? Copy a link instead: it works for up to 24 hours.\nAll steps written out: gadimel.com/tips\n#googlemaps #locationsharing #newyearseve #techtips #gadimel"
+ },
+ "instagram_reel": "Do you need a VPN at home? Usually not for security 🔒\n\nHTTPS, the padlock in your browser, already encrypts the pages you load: Google says over 99% of Chrome visits to public sites on Android and Mac use it.\nWhat a VPN changes is who sees which sites you visit: your internet provider, or the VPN company.\nIt won't stop phishing, reused passwords or ad trackers. And some free VPN apps collect and sell your data.\n\nDo you use one at home?\n\nWhat a VPN hides, what it doesn't, and when it's worth paying for: our guide \"Do I Need a VPN at Home?\" at gadimel.com (link in bio). Follow @gadimel.co for one smart habit a day.\n\n#vpn #onlineprivacy #cybersecurity #techtips #gadimel",
+ "instagram_story_link": "https://gadimel.com/articles/do-i-need-a-vpn-at-home",
+ "x": [
+  "Google says an attacker stole code from two Gemini 4 models over Christmas, through a flaw involving an employee credential. It says no customer data was reached.\n\nThe open question: were model weights taken? Code that runs a model matters far less than the model.",
+  "US regulators widened their Tesla door handle probe to about 3.7 million cars. 29 complaints say someone was trapped inside after the 12-volt battery died.\n\nRide in one? Find the mechanical door release inside before you ever need it."
+ ],
+ "x_first_reply": [
+  "https://gadimel.com/news/gemini-code-stolen-hack",
+  "https://gadimel.com/news/tesla-door-handle-probe"
+ ]
+}
