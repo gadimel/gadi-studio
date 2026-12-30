@@ -1,105 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-12-17",
-   "channel": "instagram",
-   "type": "story",
-   "intro_greeting": null,
-   "buffer_id": "6b22706b72fba15f742e2e5c",
-   "dueAt": "2026-12-17T18:00:00+04:00",
-   "pillar": "smart tech habits",
-   "format": "question teaser",
-   "hook": "question",
-   "topic": "lost-phone-plan reel teaser (links free e-book Lock Down Your Accounts)"
-  },
-  {
-   "date": "2026-12-17",
-   "channel": "x",
-   "type": "post",
-   "intro_greeting": null,
-   "buffer_id": "6b2270612df6227ba0387f4e",
-   "dueAt": "2026-12-17T18:30:00+04:00",
-   "pillar": "smart tech habits",
-   "format": "question + evidence",
-   "hook": "question",
-   "topic": "handwriting-vs-typing-notes"
-  },
-  {
-   "date": "2026-12-17",
-   "channel": "instagram",
-   "type": "reel",
-   "intro_greeting": null,
-   "buffer_id": "6b22706a72fba15f742e2db2",
-   "dueAt": "2026-12-17T20:00:00+04:00",
-   "pillar": "smart tech habits",
-   "hook": "POV",
-   "topic": "lost-phone-plan (icloud.com/find, android.com/find, Mark as lost)",
-   "platform": "instagram",
-   "format": "POV mini story",
-   "scene_kinds": [
-    "media",
-    "text",
-    "compare",
-    "media",
-    "talk",
-    "text"
-   ],
-   "theme": "violet",
-   "music": {
-    "bpm": 118,
-    "progression": 0,
-    "semitones": -2
-   },
-   "opening": "POV over real footage (cold open, no greeting)",
-   "ending": "send this to a friend",
-   "media_credits": [
-    "Video: Coverr-Free-Footage / Pixabay id-1043 (Pixabay Content License, no attribution required)",
-    "Screen: support.google.com (Android Help)"
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "channel": "tiktok",
-   "type": "video",
-   "intro_greeting": null,
-   "buffer_id": "6b2270602df6227ba0387f42",
-   "dueAt": "2026-12-17T21:00:00+04:00",
-   "pillar": "smart tech habits",
-   "hook": "POV",
-   "topic": "gmail-undo-send (5 to 30 seconds)",
-   "platform": "tiktok",
-   "format": "mistake-and-fix",
-   "scene_kinds": [
-    "talk",
-    "stat",
-    "media",
-    "text"
-   ],
-   "theme": "blue",
-   "music": {
-    "bpm": 108,
-    "progression": 3,
-    "semitones": 3
-   },
-   "opening": "Gadi mid-panic, one 4-word line (cold open)",
-   "ending": "loops back to the opening",
-   "media_credits": [
-    "Screen: support.google.com (Gmail Help)"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "channel": "x",
-   "type": "post",
-   "intro_greeting": null,
-   "buffer_id": "6b23beeeb516047b46074923",
-   "dueAt": "2026-12-18T09:30:00+04:00",
-   "pillar": "tech & science news",
-   "format": "news one-liner",
-   "hook": "surprising number",
-   "topic": "gemini-titanium"
-  },
-  {
    "date": "2026-12-18",
    "channel": "instagram",
    "type": "carousel",
@@ -1168,6 +1069,115 @@
    "buffer_id": "6b324480c62895d0de69be4e",
    "dueAt": "2026-12-29T18:30:00+04:00",
    "note": "Buffer draft"
+  },
+  {
+   "date": "2026-12-31",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "news + open question",
+   "hook_type": "news + catch",
+   "topic": "gemini-code-stolen-hack (X)",
+   "buffer_id": "6b34ea862d966fc1e391cfc6",
+   "dueAt": "2026-12-31T09:30:00+04:00",
+   "note": "Buffer draft"
+  },
+  {
+   "date": "2026-12-31",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "smart tech habits",
+   "format": "tonight question teaser",
+   "topic": "VPN reel teaser (links article do-i-need-a-vpn-at-home)",
+   "buffer_id": "6b34ea8598eccc947caaa0c6",
+   "dueAt": "2026-12-31T18:00:00+04:00"
+  },
+  {
+   "date": "2026-12-31",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "news + what to do",
+   "hook_type": "surprising number",
+   "topic": "tesla-door-handle-probe (X)",
+   "buffer_id": "6b34ea871ce30ac4b7da531c",
+   "dueAt": "2026-12-31T18:30:00+04:00",
+   "note": "Buffer draft"
+  },
+  {
+   "date": "2026-12-31",
+   "channel": "instagram",
+   "type": "reel",
+   "platform": "instagram",
+   "slug": "2026-12-31-vpn-at-home",
+   "pillar": "smart tech habits",
+   "format": "myth vs fact",
+   "scene_kinds": [
+    "intro",
+    "myth",
+    "stat",
+    "compare",
+    "talk",
+    "text"
+   ],
+   "theme": "night",
+   "cover": {
+    "layout": "minimal",
+    "palette": "yellow"
+   },
+   "search_phrase": "VPN at home",
+   "music": {
+    "bpm": 112,
+    "progression": 1,
+    "semitones": 2
+   },
+   "hook_type": "myth vs fact (question)",
+   "opening": "greeting, then 'Need a VPN at home?' myth question",
+   "ending": "question to the comments",
+   "topic": "vpn-at-home (HTTPS 99% Chrome Android; VPN shifts who sees sites; free VPNs may sell data; article do-i-need-a-vpn-at-home)",
+   "intro": "Hey, browsing buddy! / It's me, Gadi!",
+   "media_credits": [],
+   "voice_engine": "chatterbox-turbo",
+   "buffer_id": "6b34ea85897ea29066751d7b",
+   "dueAt": "2026-12-31T20:00:00+04:00"
+  },
+  {
+   "date": "2026-12-31",
+   "channel": "tiktok",
+   "type": "video",
+   "platform": "tiktok",
+   "slug": "2026-12-31-tt-share-location-google-maps",
+   "pillar": "smart tech habits",
+   "format": "countdown (3-2-1)",
+   "scene_kinds": [
+    "media",
+    "count",
+    "count",
+    "count",
+    "text"
+   ],
+   "theme": "emerald",
+   "cover": {
+    "layout": "split",
+    "palette": "navy"
+   },
+   "search_phrase": "share location Google Maps",
+   "music": {
+    "bpm": 110,
+    "progression": 3,
+    "semitones": 0
+   },
+   "hook_type": "question",
+   "opening": "question line over real screen (cold open, 5 words)",
+   "ending": "question to the comments (tag a friend, loops to 'midnight')",
+   "topic": "share-location-google-maps (profile picture > Location sharing > New share > how long > person > Share; link up to 24 h; Stop)",
+   "intro": null,
+   "media_credits": [
+    "Screen: support.google.com"
+   ],
+   "voice_engine": "chatterbox-turbo",
+   "buffer_id": "6b34ea841ce30ac4b7da5281",
+   "dueAt": "2026-12-31T21:00:00+04:00"
   }
  ],
  "greetings": [
@@ -1214,6 +1224,11 @@
   {
    "date": "2026-12-27",
    "intro": "Hey, resolution maker! / Gadi here, with a quick reality check.",
+   "intro_style": "auto"
+  },
+  {
+   "date": "2026-12-31",
+   "intro": "Hey, browsing buddy! / It's me, Gadi!",
    "intro_style": "auto"
   }
  ],
@@ -1665,6 +1680,36 @@
   {
    "date": "2026-12-29",
    "topic": "grid-scale-batteries (X)",
+   "pillar": "tech & science news",
+   "hook": "surprising number"
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "share-location-google-maps (profile picture > Location sharing > New share > how long > person > Share; link up to 24 h; Stop)",
+   "pillar": "smart tech habits",
+   "hook": "question"
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "vpn-at-home (HTTPS 99% Chrome Android; VPN shifts who sees sites; free VPNs may sell data; article do-i-need-a-vpn-at-home)",
+   "pillar": "smart tech habits",
+   "hook": "myth vs fact (question)"
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "VPN reel teaser (links article do-i-need-a-vpn-at-home)",
+   "pillar": "smart tech habits",
+   "hook": ""
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "gemini-code-stolen-hack (X)",
+   "pillar": "tech & science news",
+   "hook": "news + catch"
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "tesla-door-handle-probe (X)",
    "pillar": "tech & science news",
    "hook": "surprising number"
   }
@@ -2197,6 +2242,63 @@
    "search_phrase": "bank scam call",
    "opening": "question headline = first line (cold open, no greeting)",
    "ending": "send this to a friend",
+   "media_credits": []
+  },
+  {
+   "date": "2026-12-31",
+   "platform": "tiktok",
+   "slug": "2026-12-31-tt-share-location-google-maps",
+   "format": "countdown (3-2-1)",
+   "scene_kinds": [
+    "media",
+    "count",
+    "count",
+    "count",
+    "text"
+   ],
+   "theme": "emerald",
+   "music": {
+    "bpm": 110,
+    "progression": 3,
+    "semitones": 0
+   },
+   "cover": {
+    "layout": "split",
+    "palette": "navy"
+   },
+   "search_phrase": "share location Google Maps",
+   "opening": "question line over real screen (cold open, 5 words)",
+   "ending": "question to the comments (tag a friend, loops to 'midnight')",
+   "media_credits": [
+    "Screen: support.google.com"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "platform": "instagram",
+   "slug": "2026-12-31-vpn-at-home",
+   "format": "myth vs fact",
+   "scene_kinds": [
+    "intro",
+    "myth",
+    "stat",
+    "compare",
+    "talk",
+    "text"
+   ],
+   "theme": "night",
+   "music": {
+    "bpm": 112,
+    "progression": 1,
+    "semitones": 2
+   },
+   "cover": {
+    "layout": "minimal",
+    "palette": "yellow"
+   },
+   "search_phrase": "VPN at home",
+   "opening": "greeting, then 'Need a VPN at home?' myth question",
+   "ending": "question to the comments",
    "media_credits": []
   }
  ]
