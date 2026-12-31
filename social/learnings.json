@@ -1,6 +1,10 @@
 {
  "insights": [
   {
+   "date": "2026-12-31",
+   "text": "Buffer metrics unchanged again (refreshed 31 Dec): TikTok 22 Dec 246 views, 1.64 s; 23 Dec 133 views, 1.59 s; 24 Dec 152 views, 1.28 s avg watch. IG reel 22 Dec still best (294 views, 225 reach, 3 saves, 2 shares); carousel 23 Dec 52 views, 21 reach, 1 save. Owner-published posts from 25 Dec on still show no numbers, so the mistake-line hook test (26-28 Dec) stays open and unjudged. Applied 1 Jan: a New Year inbox clean-up how-to on TikTok (Gmail Manage subscriptions, challenge format, surprise-question hook over the real help screen; not counted in the test) and the best-saved type (practical device fixes) as a symptom-to-cause carousel for the new free e-book Fix a Slow Computer."
+  },
+  {
    "date": "2026-12-30",
    "text": "Buffer metrics unchanged: settled TikToks 22 Dec 246 views, 1.64 s; 23 Dec 133 views, 1.59 s; 24 Dec 149 views, 1.26 s avg watch. IG reel 22 Dec still best (294 views, 225 reach, 3 saves, 2 shares); carousel 23 Dec 52 views, 21 reach, 1 save. Owner-published posts from 25-29 Dec still show no numbers in Buffer, so the mistake-line hook test (26-28 Dec) cannot be judged yet; it stays open and unchanged. No queue folder exists for 30 Dec. Applied 31 Dec: a New Year's Eve how-to on TikTok (Google Maps location sharing, countdown format, question hook; not counted in the test) and the best-shared pillar (security/privacy) as an IG myth-vs-fact reel on VPNs at home from the new sourced article."
   },
@@ -115,10 +119,6 @@
   {
    "date": "2026-12-12",
    "text": "TEST closed (open-loop bold-claim hook, 10 Dec): matured TikTok 229 views but 2.14 s avg watch (rule >= 3.8 s not met); IG Reel 235 views, 195 reach, 3.2 s, 7 shares, 1 save. Decision: numbered-promise hooks stay the default (12 and 13 Dec). No new test opened until 12 Dec numbers mature, so the baseline is clean."
-  },
-  {
-   "date": "2026-12-12",
-   "text": "Applied 13 Dec: best-shared pillar (device and screen care, 7 IG shares on battery) gets a new reel topic: screen-tired eyes, 3 fixes, sourced from the site's eye-strain article. X keeps 1 post on Sunday with a surprising-number hook on a career stat; X still 0-1 impressions per post (12 Dec recap: 0), a distribution issue for the owner to check."
   }
  ]
 }

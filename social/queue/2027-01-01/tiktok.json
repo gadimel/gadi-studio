@@ -1,0 +1,57 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2027-01-01-tt-gmail-unsubscribe",
+ "intro": false,
+ "theme": "blue",
+ "music": {"bpm": 118, "progression": 0, "semitones": 2},
+ "cover": {
+  "title": "Let Gmail *unsubscribe* for you",
+  "face": "wink",
+  "move": "point",
+  "layout": "minimal",
+  "palette": "yellow",
+  "badge": "INBOX TIP"
+ },
+ "scenes": [
+  {
+   "kind": "media",
+   "gadi": "right",
+   "media": {"source": "screen", "url": "https://support.google.com/mail/answer/15621070?hl=en", "device": "mobile", "label": "support.google.com"},
+   "say": [
+    {"t": "Wait. Gmail *unsubscribes* for you?", "emo": "surprised"},
+    {"t": "Yep. Unsubscribe emails in Gmail, all from one list.", "emo": "excited"}
+   ]
+  },
+  {
+   "kind": "quiz",
+   "question": "Who fills your inbox most?",
+   "options": ["Your friends", "Shops and newsletters"],
+   "answer": 1,
+   "at": 0.55,
+   "say": [
+    {"t": "Quick guess. Who fills your *inbox* most?", "emo": "thinking"},
+    {"t": "Gmail lists the *busiest* senders first.", "emo": "neutral"}
+   ]
+  },
+  {
+   "kind": "compare",
+   "left": {"label": "Before", "text": "Open every email, hunt for the tiny link"},
+   "right": {"label": "After", "text": "Menu > Manage subscriptions > Unsubscribe"},
+   "at": 0.4,
+   "say": [
+    {"t": "Open the menu, tap Manage *subscriptions*.", "emo": "firm"},
+    {"t": "Tap Unsubscribe. Gmail asks the *sender* for you!", "emo": "excited"}
+   ]
+  },
+  {
+   "kind": "text",
+   "headline": ["Your challenge:", "unsubscribe from five"],
+   "stamp": "TRY IT",
+   "say": [
+    {"t": "Your challenge? Unsubscribe from *five* today.", "emo": "playful"},
+    {"t": "How many did you get rid of?", "emo": "warm"}
+   ]
+  }
+ ]
+}
