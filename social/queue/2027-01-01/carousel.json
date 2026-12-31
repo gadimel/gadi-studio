@@ -1,10 +1,48 @@
-{"type": "carousel", "slug": "2027-01-01-slow-computer-symptoms",
+{
+ "type": "carousel",
+ "slug": "2027-01-01-slow-computer-symptoms",
  "slides": [
-  {"kind": "cover", "eyebrow": "Free e-book", "title": "Slow computer? Find the cause in 5 minutes", "body": "Match what you notice to the likely cause, then fix that first. Back up your files before any big clean-up.", "image": "uploads/Fix-a-Slow-Computer-cover.jpg"},
-  {"kind": "tip", "n": "01", "title": "Slow for minutes after you switch on", "body": "Likely: too many startup apps. Windows: Task Manager > Startup apps > Disable. Mac: System Settings > General > Login Items."},
-  {"kind": "tip", "n": "02", "title": "Slower with every tab you open", "body": "Likely: not enough free memory. In Chrome: Settings > Performance > Memory Saver puts tabs you aren't using to sleep."},
-  {"kind": "tip", "n": "03", "title": "Updates fail, disk almost full", "body": "Likely: storage. Windows: Settings > System > Storage > Storage Sense. Mac: System Settings > General > Storage."},
-  {"kind": "tip", "n": "04", "title": "Loud fan, hot, slow with little open", "body": "Likely: one app hogging the processor. Open Task Manager (Ctrl + Shift + Esc) or Activity Monitor on a Mac and sort by CPU."},
-  {"kind": "tip", "n": "05", "title": "Pop-ups and settings you didn't change", "body": "Possible malware. On Windows, run Windows Security > Quick scan. Never pay a pop-up for a \"free scan\": the FTC warns these are often scams."},
-  {"kind": "cta", "title": "The full fix list, free", "body": "Fix a Slow Computer: a 24-page guide for Windows and Mac, with a 7-day plan. Free at gadimel.com.", "button": "Link in bio", "image": "uploads/Fix-a-Slow-Computer-cover.jpg"}
- ]}
+  {
+   "kind": "cover",
+   "eyebrow": "Free e-book",
+   "title": "Slow computer? Find the cause in 5 minutes",
+   "body": "Match what you notice to the likely cause, then fix that first. Back up your files before any big clean-up."
+  },
+  {
+   "kind": "tip",
+   "n": "01",
+   "title": "Slow for minutes after you switch on",
+   "body": "Likely: too many startup apps. Windows: Task Manager > Startup apps > Disable. Mac: System Settings > General > Login Items."
+  },
+  {
+   "kind": "tip",
+   "n": "02",
+   "title": "Slower with every tab you open",
+   "body": "Likely: not enough free memory. In Chrome: Settings > Performance > Memory Saver puts tabs you aren't using to sleep."
+  },
+  {
+   "kind": "tip",
+   "n": "03",
+   "title": "Updates fail, disk almost full",
+   "body": "Likely: storage. Windows: Settings > System > Storage > Storage Sense. Mac: System Settings > General > Storage."
+  },
+  {
+   "kind": "tip",
+   "n": "04",
+   "title": "Loud fan, hot, slow with little open",
+   "body": "Likely: one app hogging the processor. Open Task Manager (Ctrl + Shift + Esc) or Activity Monitor on a Mac and sort by CPU."
+  },
+  {
+   "kind": "tip",
+   "n": "05",
+   "title": "Pop-ups and settings you didn't change",
+   "body": "Possible malware. On Windows, run Windows Security > Quick scan. Never pay a pop-up for a \"free scan\": the FTC warns these are often scams."
+  },
+  {
+   "kind": "cta",
+   "title": "The full fix list, free",
+   "body": "Fix a Slow Computer: a 24-page guide for Windows and Mac, with a 7-day plan. Free at gadimel.com.",
+   "button": "Link in bio"
+  }
+ ]
+}
