@@ -1,0 +1,98 @@
+{
+ "date": "2027-01-01",
+ "items": {
+  "2027-01-01-slow-computer-symptoms": {
+   "type": "carousel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-01/2027-01-01-slow-computer-symptoms-01.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-01/2027-01-01-slow-computer-symptoms-02.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-01/2027-01-01-slow-computer-symptoms-03.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-01/2027-01-01-slow-computer-symptoms-04.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-01/2027-01-01-slow-computer-symptoms-05.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-01/2027-01-01-slow-computer-symptoms-06.jpg",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-01/2027-01-01-slow-computer-symptoms-07.jpg"
+   ],
+   "ok": true
+  },
+  "2027-01-01-story": {
+   "type": "story",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-01/2027-01-01-story.jpg"
+   ],
+   "ok": true
+  },
+  "2027-01-01-tt-gmail-unsubscribe": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-01/2027-01-01-tt-gmail-unsubscribe.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-01/2027-01-01-tt-gmail-unsubscribe-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "tiktok",
+   "seconds": 23.7,
+   "scene_kinds": [
+    "media",
+    "quiz",
+    "compare",
+    "text"
+   ],
+   "theme": "blue",
+   "cover": {
+    "layout": "minimal",
+    "palette": "yellow"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.google.com/mail/answer/15621070?hl=en",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.google.com",
+     "scene": 0
+    }
+   ],
+   "warnings": [],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t222ca0f298c2": {
+      "wer": 0.071,
+      "tries": 1,
+      "seconds": 6.48
+     },
+     "td2b39360e481": {
+      "wer": 0.077,
+      "tries": 1,
+      "seconds": 5.48
+     },
+     "t1adf3fc45bd3": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 6.24
+     },
+     "t0303ef22f18b": {
+      "wer": 0.077,
+      "tries": 1,
+      "seconds": 4.52
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-01/2027-01-01-tt-gmail-unsubscribe-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.037,
+    "voice_over_music_db": 15.0,
+    "clipping_samples": 0,
+    "transcript_heard": "wait gmail unsubscribes for you yep unsubscribe emails and gmail all from one list quick guess who fills your inbox most gmail lists the busiest senders first open the menu tap manage subscriptions tap unsubscribe gmail asks the sender for you your challenge unsubscribe from 5 today how many did you get rid of",
+    "median_words_per_sec": 2.88,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "3/5",
+     "yes_no_questions_rising": "2/2",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  }
+ }
+}
