@@ -1,85 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-12-18",
-   "channel": "instagram",
-   "type": "carousel",
-   "intro_greeting": null,
-   "buffer_id": "6b23befbb516047b460750d6",
-   "dueAt": "2026-12-18T13:00:00+04:00",
-   "pillar": "Gadimel e-books",
-   "format": "one idea explained with numbers (7 slides)",
-   "hook": "bold claim",
-   "topic": "sync-is-not-a-backup (free e-book Back Up Everything)"
-  },
-  {
-   "date": "2026-12-18",
-   "channel": "instagram",
-   "type": "story",
-   "intro_greeting": null,
-   "buffer_id": "6b23befcb516047b460750d8",
-   "dueAt": "2026-12-18T18:00:00+04:00",
-   "pillar": "Gadimel e-books",
-   "format": "question teaser",
-   "hook": "question",
-   "topic": "sync-is-not-a-backup teaser (links Back Up Everything)"
-  },
-  {
-   "date": "2026-12-18",
-   "channel": "x",
-   "type": "post",
-   "intro_greeting": null,
-   "buffer_id": "6b23beef8cfd9177f9291411",
-   "dueAt": "2026-12-18T18:30:00+04:00",
-   "pillar": "career & online income",
-   "format": "question + evidence",
-   "hook": "question",
-   "topic": "ai-at-work-helps-newer-staff (NBER, 34%)"
-  },
-  {
-   "date": "2026-12-18",
-   "channel": "tiktok",
-   "type": "video",
-   "intro_greeting": null,
-   "buffer_id": "6b23beee77c31a06189ffc1b",
-   "dueAt": "2026-12-18T21:00:00+04:00",
-   "pillar": "tech & science news",
-   "format": "quiz/guess with answer revealed",
-   "hook": "question",
-   "topic": "guess-the-power-hog (fridge vs oven vs dryer, kw-vs-kwh)",
-   "platform": "tiktok",
-   "scene_kinds": [
-    "text",
-    "quiz",
-    "stat",
-    "media",
-    "talk"
-   ],
-   "theme": "violet",
-   "music": {
-    "bpm": 118,
-    "progression": 2,
-    "semitones": -3
-   },
-   "opening": "challenge to guess, one 4-word line (cold open)",
-   "ending": "question to the comments (first guess)",
-   "media_credits": [
-    "Video: conte_public / Pixabay id-199841 (Pixabay Content License, no attribution required)"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "intro_greeting": null,
-   "channel": "x",
-   "type": "post",
-   "pillar": "tech & science news",
-   "format": "week-in-tech recap",
-   "hook": "bold claim",
-   "topic": "week-in-tech recap (TikTok EU fine, Samsung Texas, Mac mini Houston, iOS 27.3)",
-   "buffer_id": "6b2518fe860507697de19122",
-   "dueAt": "2026-12-19T12:00:00+04:00"
-  },
-  {
    "date": "2026-12-19",
    "intro_greeting": null,
    "channel": "tiktok",
@@ -1178,6 +1099,89 @@
    "voice_engine": "chatterbox-turbo",
    "buffer_id": "6b34ea841ce30ac4b7da5281",
    "dueAt": "2026-12-31T21:00:00+04:00"
+  },
+  {
+   "date": "2027-01-01",
+   "channel": "tiktok",
+   "type": "video",
+   "platform": "tiktok",
+   "slug": "2027-01-01-tt-gmail-unsubscribe",
+   "pillar": "smart tech habits",
+   "format": "challenge (try this today)",
+   "scene_kinds": [
+    "media",
+    "quiz",
+    "compare",
+    "text"
+   ],
+   "theme": "blue",
+   "cover": {
+    "layout": "minimal",
+    "palette": "yellow"
+   },
+   "search_phrase": "unsubscribe emails Gmail",
+   "music": {
+    "bpm": 118,
+    "progression": 0,
+    "semitones": 2
+   },
+   "hook_type": "question (surprise)",
+   "opening": "surprise question over real screen (cold open, 5 words)",
+   "ending": "challenge + question to the comments",
+   "topic": "gmail-manage-subscriptions",
+   "intro": null,
+   "media_credits": [
+    "Screen: support.google.com"
+   ],
+   "voice_engine": "chatterbox-turbo",
+   "buffer_id": "6b363598066df54c82043635",
+   "dueAt": "2027-01-01T21:00:00+04:00"
+  },
+  {
+   "date": "2027-01-01",
+   "channel": "instagram",
+   "type": "carousel",
+   "pillar": "Gadimel e-books",
+   "format": "symptom-to-cause decoder (7 slides)",
+   "hook_type": "question",
+   "search_phrase": "why is my computer so slow",
+   "topic": "slow-computer-symptoms (Fix a Slow Computer)",
+   "buffer_id": "6b3635992d966fc1e32232e6",
+   "dueAt": "2027-01-01T13:00:00+04:00"
+  },
+  {
+   "date": "2027-01-01",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "smart tech habits",
+   "format": "tonight teaser",
+   "topic": "Gmail unsubscribe TikTok teaser (links gadimel.com/tips)",
+   "buffer_id": "6b363599bb0f54f22dcfffa2",
+   "dueAt": "2027-01-01T18:00:00+04:00"
+  },
+  {
+   "date": "2027-01-01",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "news + twist",
+   "hook_type": "news + catch",
+   "topic": "snapchat-teen-time-limit (X)",
+   "buffer_id": "6b363599066df54c82043684",
+   "dueAt": "2027-01-01T09:30:00+04:00",
+   "note": "Buffer draft"
+  },
+  {
+   "date": "2027-01-01",
+   "channel": "x",
+   "type": "post",
+   "pillar": "career & online income",
+   "format": "question + numbers + verdict",
+   "hook_type": "question",
+   "topic": "ai-entry-level-jobs (X)",
+   "buffer_id": "6b36359a066df54c82043685",
+   "dueAt": "2027-01-01T18:30:00+04:00",
+   "note": "Buffer draft"
   }
  ],
  "greetings": [
@@ -1712,6 +1716,36 @@
    "topic": "tesla-door-handle-probe (X)",
    "pillar": "tech & science news",
    "hook": "surprising number"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "gmail-manage-subscriptions (Menu > Manage subscriptions > Unsubscribe; rolling out)",
+   "pillar": "smart tech habits",
+   "hook": "question (surprise)"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "slow-computer symptom-to-cause carousel (Fix a Slow Computer e-book)",
+   "pillar": "Gadimel e-books",
+   "hook": "question"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "Gmail unsubscribe TikTok teaser (links gadimel.com/tips)",
+   "pillar": "smart tech habits",
+   "hook": ""
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "snapchat-teen-time-limit (X)",
+   "pillar": "tech & science news",
+   "hook": "news + catch"
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "ai-entry-level-jobs (X)",
+   "pillar": "career & online income",
+   "hook": "question"
   }
  ],
  "videos": [
@@ -2300,6 +2334,33 @@
    "opening": "greeting, then 'Need a VPN at home?' myth question",
    "ending": "question to the comments",
    "media_credits": []
+  },
+  {
+   "date": "2027-01-01",
+   "platform": "tiktok",
+   "slug": "2027-01-01-tt-gmail-unsubscribe",
+   "format": "challenge (try this today)",
+   "scene_kinds": [
+    "media",
+    "quiz",
+    "compare",
+    "text"
+   ],
+   "theme": "blue",
+   "music": {
+    "bpm": 118,
+    "progression": 0,
+    "semitones": 2
+   },
+   "cover": {
+    "layout": "minimal",
+    "palette": "yellow"
+   },
+   "opening": "surprise question over real screen (cold open, 5 words)",
+   "ending": "challenge + question to the comments",
+   "media_credits": [
+    "Screen: support.google.com"
+   ]
   }
  ]
 }
