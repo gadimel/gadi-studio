@@ -1,120 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-12-19",
-   "intro_greeting": null,
-   "channel": "tiktok",
-   "type": "video",
-   "pillar": "smart tech habits",
-   "hook": "myth vs fact",
-   "topic": "night-mode-sleep (Night Shift study, 24 min per hour in bed, charge across the room)",
-   "buffer_id": "6b2518f170da5208e0624a60",
-   "dueAt": "2026-12-19T13:00:00+04:00",
-   "platform": "tiktok",
-   "format": "myth vs fact",
-   "scene_kinds": [
-    "media",
-    "myth",
-    "stat",
-    "compare",
-    "talk"
-   ],
-   "theme": "night",
-   "music": {
-    "bpm": 104,
-    "progression": 1,
-    "semitones": 0
-   },
-   "cover": {
-    "layout": "photo",
-    "palette": "navy"
-   },
-   "opening": "bold claim, one 5-word line over real footage (cold open)",
-   "ending": "joke to the viewer in bed (go to sleep)",
-   "media_credits": [
-    "Video: mephala1980 / Pixabay id-38084 (Pixabay Content License, no attribution required)"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "intro_greeting": null,
-   "channel": "instagram",
-   "type": "story",
-   "pillar": "smart tech habits",
-   "format": "question teaser",
-   "hook": "question",
-   "topic": "old-phone-handover reel teaser (links free e-book Back Up Everything)",
-   "buffer_id": "6b2518fd860507697de19120",
-   "dueAt": "2026-12-19T18:00:00+04:00"
-  },
-  {
-   "date": "2026-12-19",
-   "intro_greeting": null,
-   "channel": "instagram",
-   "type": "reel",
-   "pillar": "smart tech habits",
-   "hook": "stop doing X",
-   "topic": "old-phone-handover (back up, sign out, erase; free e-book in caption)",
-   "buffer_id": "6b2518fd18f908a548cd1702",
-   "dueAt": "2026-12-19T20:00:00+04:00",
-   "platform": "instagram",
-   "format": "countdown (3-2-1)",
-   "scene_kinds": [
-    "media",
-    "compare",
-    "count",
-    "count",
-    "media",
-    "talk"
-   ],
-   "theme": "emerald",
-   "music": {
-    "bpm": 112,
-    "progression": 2,
-    "semitones": 2
-   },
-   "cover": {
-    "layout": "split",
-    "palette": "coral"
-   },
-   "opening": "'don't do it yet' warning over real footage (cold open, no greeting)",
-   "ending": "question to the comments",
-   "media_credits": [
-    "Video: Vimeo-Free-Videos / Pixabay id-568 (Pixabay Content License, no attribution required; letterboxed and dark, use another next time)",
-    "Screen: support.apple.com (HT201351)"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "channel": "tiktok",
-   "type": "video",
-   "format": "quick demo of a real tool",
-   "scene_kinds": [
-    "media",
-    "count",
-    "count",
-    "media",
-    "talk"
-   ],
-   "theme": "teal",
-   "cover": {
-    "layout": "bold",
-    "palette": "mint"
-   },
-   "search_phrase": "save parking Google Maps",
-   "music": {
-    "bpm": 118,
-    "progression": 2,
-    "semitones": -1
-   },
-   "topic": "google-maps-save-parking",
-   "opening_type": "real screen",
-   "ending_type": "question to the comments",
-   "buffer_post_id": "6b26ae648853afb10bd0536f",
-   "dueAt": "2026-12-20T13:00:00+04:00",
-   "made_by": "task thread (routine could not reach gadi-studio)"
-  },
-  {
    "date": "2026-12-20",
    "channel": "instagram",
    "type": "story",
@@ -1182,6 +1068,103 @@
    "buffer_id": "6b36359a066df54c82043685",
    "dueAt": "2027-01-01T18:30:00+04:00",
    "note": "Buffer draft"
+  },
+  {
+   "date": "2027-01-02",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "week-in-tech recap",
+   "hook_type": "question",
+   "topic": "week-in-tech (Coinbase $80M bug, Zoho breach, Starcloud 88,000 satellites, California browser opt-out law) (X)",
+   "buffer_id": "6b3787837dc5efb2732bcb72",
+   "dueAt": "2027-01-02T12:00:00+04:00",
+   "note": "Buffer draft"
+  },
+  {
+   "date": "2027-01-02",
+   "channel": "tiktok",
+   "type": "video",
+   "platform": "tiktok",
+   "slug": "2027-01-02-tt-wifi-password-iphone",
+   "pillar": "smart tech habits",
+   "format": "POV mini story",
+   "scene_kinds": [
+    "media",
+    "talk",
+    "media",
+    "compare"
+   ],
+   "theme": "sunset",
+   "cover": {
+    "layout": "photo",
+    "palette": "coral"
+   },
+   "search_phrase": "see Wi-Fi password iPhone",
+   "music": {
+    "bpm": 122,
+    "progression": 3,
+    "semitones": -1
+   },
+   "hook_type": "question (forgot)",
+   "opening": "question line over real screen (cold open, 5 words)",
+   "ending": "question to the comments",
+   "topic": "wifi-password-iphone (Settings > Wi-Fi > (i) > Password > Face ID; iOS 16+; Passwords app iOS 18)",
+   "intro": null,
+   "media_credits": [
+    "Screen: support.apple.com"
+   ],
+   "voice_engine": "chatterbox-turbo",
+   "buffer_id": "6b3787814ded4d9c91e4926d",
+   "dueAt": "2027-01-02T13:00:00+04:00"
+  },
+  {
+   "date": "2027-01-02",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "career & online income",
+   "format": "tonight question teaser",
+   "topic": "booking page reel teaser (links article how-to-get-your-first-freelance-client)",
+   "buffer_id": "6b3787821ce30ac4b7f92c35",
+   "dueAt": "2027-01-02T18:00:00+04:00"
+  },
+  {
+   "date": "2027-01-02",
+   "channel": "instagram",
+   "type": "reel",
+   "platform": "instagram",
+   "slug": "2027-01-02-google-calendar-booking-page",
+   "pillar": "career & online income",
+   "format": "mistake-and-fix",
+   "scene_kinds": [
+    "media",
+    "compare",
+    "media",
+    "talk",
+    "quiz"
+   ],
+   "theme": "teal",
+   "cover": {
+    "layout": "split",
+    "palette": "mint"
+   },
+   "search_phrase": "Google Calendar booking page",
+   "music": {
+    "bpm": 104,
+    "progression": 2,
+    "semitones": -2
+   },
+   "hook_type": "mistake (question)",
+   "opening": "mistake question over real screen (cold open, no greeting)",
+   "ending": "question to the comments (quiz)",
+   "topic": "google-calendar-booking-page (Create > Appointment schedule, computer only, free account = one booking page)",
+   "intro": null,
+   "media_credits": [
+    "Screen: support.google.com"
+   ],
+   "voice_engine": "chatterbox-turbo",
+   "buffer_id": "6b3787815871fb99d55cbb1d",
+   "dueAt": "2027-01-02T20:00:00+04:00"
   }
  ],
  "greetings": [
@@ -1745,6 +1728,30 @@
    "date": "2027-01-01",
    "topic": "ai-entry-level-jobs (X)",
    "pillar": "career & online income",
+   "hook": "question"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "wifi-password-iphone (Settings > Wi-Fi > (i) > Password > Face ID; iOS 16+; Passwords app iOS 18)",
+   "pillar": "smart tech habits",
+   "hook": "question"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "google-calendar-booking-page (Create > Appointment schedule, computer only, free account = one booking page)",
+   "pillar": "career & online income",
+   "hook": "mistake (question)"
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "booking page reel teaser (links article how-to-get-your-first-freelance-client)",
+   "pillar": "career & online income",
+   "hook": ""
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "week-in-tech (Coinbase $80M bug, Zoho breach, Starcloud 88,000 satellites, California browser opt-out law) (X)",
+   "pillar": "tech & science news",
    "hook": "question"
   }
  ],
@@ -2361,6 +2368,65 @@
    "media_credits": [
     "Screen: support.google.com"
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "platform": "tiktok",
+   "slug": "2027-01-02-tt-wifi-password-iphone",
+   "format": "POV mini story",
+   "scene_kinds": [
+    "media",
+    "talk",
+    "media",
+    "compare"
+   ],
+   "theme": "sunset",
+   "music": {
+    "bpm": 122,
+    "progression": 3,
+    "semitones": -1
+   },
+   "cover": {
+    "layout": "photo",
+    "palette": "coral"
+   },
+   "opening": "question line over real screen (cold open, 5 words)",
+   "ending": "question to the comments",
+   "media_credits": [
+    "Screen: support.apple.com"
+   ],
+   "search_phrase": "see Wi-Fi password iPhone",
+   "hook_type": "question (forgot)"
+  },
+  {
+   "date": "2027-01-02",
+   "platform": "instagram",
+   "slug": "2027-01-02-google-calendar-booking-page",
+   "format": "mistake-and-fix",
+   "scene_kinds": [
+    "media",
+    "compare",
+    "media",
+    "talk",
+    "quiz"
+   ],
+   "theme": "teal",
+   "music": {
+    "bpm": 104,
+    "progression": 2,
+    "semitones": -2
+   },
+   "cover": {
+    "layout": "split",
+    "palette": "mint"
+   },
+   "opening": "mistake question over real screen (cold open, no greeting)",
+   "ending": "question to the comments (quiz)",
+   "media_credits": [
+    "Screen: support.google.com"
+   ],
+   "search_phrase": "Google Calendar booking page",
+   "hook_type": "mistake (question)"
   }
  ]
 }
