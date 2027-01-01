@@ -1,0 +1,180 @@
+{
+ "date": "2027-01-02",
+ "items": {
+  "2027-01-02-google-calendar-booking-page": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-02/2027-01-02-google-calendar-booking-page.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-02/2027-01-02-google-calendar-booking-page-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "instagram",
+   "seconds": 32.44,
+   "scene_kinds": [
+    "media",
+    "compare",
+    "media",
+    "talk",
+    "quiz"
+   ],
+   "theme": "teal",
+   "cover": {
+    "layout": "split",
+    "palette": "mint"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.google.com/calendar/answer/11608416?hl=en",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.google.com",
+     "scene": 0
+    },
+    {
+     "library": "screenshot",
+     "page_url": "https://support.google.com/calendar/answer/10729749?hl=en",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.google.com",
+     "scene": 2
+    }
+   ],
+   "warnings": [],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t20ace8cdf3ab": {
+      "wer": 0.077,
+      "tries": 1,
+      "seconds": 4.36
+     },
+     "td7047dcc0e9b": {
+      "wer": 0.167,
+      "tries": 1,
+      "seconds": 6.36
+     },
+     "te576a7444b2b": {
+      "wer": 0.053,
+      "tries": 1,
+      "seconds": 7.72
+     },
+     "t11b671b8322e": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 5.16
+     },
+     "t9ea1cebc7162": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.48
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-02/2027-01-02-google-calendar-booking-page-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.038,
+    "voice_over_music_db": 15.5,
+    "clipping_samples": 0,
+    "transcript_heard": "10 emails to book one call use a google calendar booking page instead the four you juggle days over email after you send one link and they pick a free slot themselves open google calendar on a computer click create then appointment schedule set your hours click save share the link with a free google account you get one booking page for most freelancers one is plenty so how do you book calls right now tell me in the comments",
+    "median_words_per_sec": 3.33,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "5/7",
+     "yes_no_questions_rising": "2/2",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  },
+  "2027-01-02-story": {
+   "type": "story",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-02/2027-01-02-story.jpg"
+   ],
+   "ok": true
+  },
+  "2027-01-02-tt-wifi-password-iphone": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-02/2027-01-02-tt-wifi-password-iphone.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-02/2027-01-02-tt-wifi-password-iphone-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "tiktok",
+   "seconds": 24.81,
+   "scene_kinds": [
+    "media",
+    "talk",
+    "media",
+    "compare"
+   ],
+   "theme": "sunset",
+   "cover": {
+    "layout": "photo",
+    "palette": "coral"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.apple.com/en-us/104961",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.apple.com",
+     "scene": 0
+    },
+    {
+     "library": "screenshot",
+     "page_url": "https://support.apple.com/guide/iphone/find-and-share-your-wi-fi-password-iph96e6aa9bb/ios",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.apple.com",
+     "scene": 2
+    }
+   ],
+   "warnings": [],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t4467c48cc110": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 4.32
+     },
+     "tec6aaf293a1e": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 4.24
+     },
+     "tb496dcf5f120": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 8.08
+     },
+     "t19a2e4e01705": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 4.28
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-02/2027-01-02-tt-wifi-password-iphone-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.0,
+    "voice_over_music_db": 17.7,
+    "clipping_samples": 0,
+    "transcript_heard": "forgot your own wi fi password your iphone lets you see the wi fi password your friend asks for it and the router is behind the sofa oops open settings then wi fi tap the little i next to your network tap password use face id boom there it is no crawling behind the router anymore who always asks you for the wi fi",
+    "median_words_per_sec": 3.57,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "2/4",
+     "yes_no_questions_rising": "1/1",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  }
+ }
+}
