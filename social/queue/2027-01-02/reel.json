@@ -1,0 +1,67 @@
+{
+ "type": "reel",
+ "platform": "instagram",
+ "slug": "2027-01-02-google-calendar-booking-page",
+ "intro": false,
+ "theme": "teal",
+ "music": {"bpm": 104, "progression": 2, "semitones": -2},
+ "cover": {
+  "title": "Stop emailing to *book* calls",
+  "face": "serious",
+  "move": "point",
+  "layout": "split",
+  "palette": "mint",
+  "badge": "FREELANCE TIP"
+ },
+ "scenes": [
+  {
+   "kind": "media",
+   "gadi": "right",
+   "media": {"source": "screen", "url": "https://support.google.com/calendar/answer/11608416?hl=en", "device": "mobile", "label": "support.google.com"},
+   "say": [
+    {"t": "Ten emails to book one call?", "emo": "surprised"},
+    {"t": "Use a Google Calendar *booking* page instead.", "emo": "firm"}
+   ]
+  },
+  {
+   "kind": "compare",
+   "left": {"label": "Before", "text": "Tuesday? No. Thursday? Maybe."},
+   "right": {"label": "After", "text": "One link. They pick a free slot."},
+   "at": 0.45,
+   "say": [
+    {"t": "Before, you *juggle* days over email.", "emo": "neutral"},
+    {"t": "After, you send one link, and they pick a free *slot* themselves.", "emo": "excited"}
+   ]
+  },
+  {
+   "kind": "media",
+   "gadi": "left",
+   "title": "Create > Appointment schedule",
+   "media": {"source": "screen", "url": "https://support.google.com/calendar/answer/10729749?hl=en", "device": "mobile", "label": "support.google.com"},
+   "say": [
+    {"t": "Open Google Calendar on a *computer*.", "emo": "firm"},
+    {"t": "Click Create, then Appointment *schedule*.", "emo": "neutral"},
+    {"t": "Set your hours, click Save, share the link.", "emo": "warm"}
+   ]
+  },
+  {
+   "kind": "talk",
+   "title": "Free Google account?",
+   "say": [
+    {"t": "With a free Google account, you get one *booking* page.", "emo": "warm"},
+    {"t": "For most freelancers, one is plenty.", "emo": "playful"}
+   ]
+  },
+  {
+   "kind": "quiz",
+   "question": "How do you book calls now?",
+   "options": ["Email ping-pong", "A booking link"],
+   "answer": 1,
+   "at": 0.5,
+   "say": [
+    {"t": "So, how do *you* book calls right now?", "emo": "playful"},
+    {"t": "Tell me in the comments!", "emo": "excited"}
+   ]
+  }
+ ]
+}

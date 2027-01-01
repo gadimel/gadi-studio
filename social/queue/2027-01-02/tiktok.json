@@ -1,0 +1,56 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2027-01-02-tt-wifi-password-iphone",
+ "intro": false,
+ "theme": "sunset",
+ "music": {"bpm": 122, "progression": 3, "semitones": -1},
+ "cover": {
+  "title": "Wi-Fi password? It's in *Settings*",
+  "face": "wink",
+  "move": "point",
+  "layout": "photo",
+  "palette": "coral",
+  "badge": "IPHONE TIP"
+ },
+ "scenes": [
+  {
+   "kind": "media",
+   "gadi": "right",
+   "media": {"source": "screen", "url": "https://support.apple.com/en-us/104961", "device": "mobile", "label": "support.apple.com"},
+   "say": [
+    {"t": "Forgot your own Wi-Fi password?", "emo": "surprised"},
+    {"t": "Your iPhone lets you *see* the Wi-Fi password.", "emo": "excited"}
+   ]
+  },
+  {
+   "kind": "talk",
+   "title": "POV: a friend asks for the Wi-Fi",
+   "say": [
+    {"t": "Your friend asks for it.", "emo": "playful"},
+    {"t": "And the router is behind the *sofa*. Oops.", "emo": "surprised"}
+   ]
+  },
+  {
+   "kind": "media",
+   "gadi": "left",
+   "title": "Settings > Wi-Fi > (i) > Password",
+   "media": {"source": "screen", "url": "https://support.apple.com/guide/iphone/find-and-share-your-wi-fi-password-iph96e6aa9bb/ios", "device": "mobile", "label": "support.apple.com"},
+   "say": [
+    {"t": "Open *Settings*, then Wi-Fi.", "emo": "firm"},
+    {"t": "Tap the little i next to your network.", "emo": "neutral"},
+    {"t": "Tap Password, use Face ID. *Boom*, there it is!", "emo": "excited"}
+   ]
+  },
+  {
+   "kind": "compare",
+   "left": {"label": "Before", "text": "Crawl behind the router"},
+   "right": {"label": "After", "text": "Settings > Wi-Fi > Password"},
+   "at": 0.4,
+   "say": [
+    {"t": "No crawling behind the *router* anymore.", "emo": "warm"},
+    {"t": "Who always asks you for the Wi-Fi?", "emo": "playful"}
+   ]
+  }
+ ]
+}
