@@ -1,65 +1,6 @@
 {
  "posts": [
   {
-   "date": "2026-12-20",
-   "channel": "instagram",
-   "type": "story",
-   "format": "question teaser",
-   "topic": "copy-text-from-photo reel teaser (links gadimel.com/tips)",
-   "buffer_post_id": "6b26ae64c7a6e541bdd40966",
-   "dueAt": "2026-12-20T18:00:00+04:00"
-  },
-  {
-   "date": "2026-12-20",
-   "channel": "instagram",
-   "type": "reel",
-   "format": "stop doing X, do Y",
-   "scene_kinds": [
-    "media",
-    "compare",
-    "media",
-    "media",
-    "talk"
-   ],
-   "theme": "sunset",
-   "cover": {
-    "layout": "minimal",
-    "palette": "cream"
-   },
-   "search_phrase": "copy text from a photo",
-   "music": {
-    "bpm": 100,
-    "progression": 3,
-    "semitones": 1
-   },
-   "topic": "copy-text-from-photo (iPhone Live Text, Google Lens)",
-   "intro_greeting": null,
-   "opening_type": "question",
-   "ending_type": "question to the comments",
-   "buffer_post_id": "6b26ae64425e7504c4443588",
-   "dueAt": "2026-12-20T20:00:00+04:00"
-  },
-  {
-   "date": "2026-12-20",
-   "channel": "x",
-   "type": "post",
-   "format": "surprising number",
-   "topic": "ai-felt-faster-measured-slower (developer study)",
-   "buffer_post_id": "6b265ea0a35e6e409db9b617",
-   "dueAt": "2026-12-20T12:00:00+04:00",
-   "note": "Buffer draft, made by the routine on 19 Dec"
-  },
-  {
-   "date": "2026-12-21",
-   "channel": "instagram",
-   "type": "carousel",
-   "format": "sort into piles (keep, batch, off), 7 slides",
-   "topic": "notification-audit (free e-book Tame Your Notifications)",
-   "buffer_post_id": "6b27fe36544619e1601df729",
-   "dueAt": "2026-12-21T13:00:00+04:00",
-   "made_by": "task thread (routine could not reach gadi-studio)"
-  },
-  {
    "date": "2026-12-21",
    "channel": "instagram",
    "type": "story",
@@ -1165,6 +1106,103 @@
    "voice_engine": "chatterbox-turbo",
    "buffer_id": "6b3787815871fb99d55cbb1d",
    "dueAt": "2027-01-02T20:00:00+04:00"
+  },
+  {
+   "date": "2027-01-03",
+   "channel": "x",
+   "type": "post",
+   "pillar": "tech & science news",
+   "format": "news + what to do",
+   "hook_type": "surprising number",
+   "topic": "pixel-11-price-increase (X)",
+   "buffer_id": "6b38dbec5491fab350ac9a62",
+   "dueAt": "2027-01-03T12:00:00+04:00",
+   "note": "Buffer draft"
+  },
+  {
+   "date": "2027-01-03",
+   "channel": "tiktok",
+   "type": "video",
+   "platform": "tiktok",
+   "slug": "2027-01-03-tt-back-tap-iphone",
+   "pillar": "smart tech habits",
+   "format": "before/after",
+   "scene_kinds": [
+    "media",
+    "compare",
+    "media",
+    "quiz"
+   ],
+   "theme": "emerald",
+   "cover": {
+    "layout": "split",
+    "palette": "violet"
+   },
+   "search_phrase": "back tap iPhone screenshot",
+   "music": {
+    "bpm": 108,
+    "progression": 0,
+    "semitones": 2
+   },
+   "hook_type": "question (surprise)",
+   "opening": "surprise question over real screen (cold open, 7 words)",
+   "ending": "question to the comments",
+   "topic": "back-tap-iphone (Settings > Accessibility > Touch > Back Tap > Double Tap > Screenshot; iPhone 8+, iOS 14+)",
+   "intro": null,
+   "media_credits": [
+    "Screen: support.apple.com"
+   ],
+   "voice_engine": "chatterbox-turbo",
+   "buffer_id": "6b38dbeb5871fb99d5f2d8c0",
+   "dueAt": "2027-01-03T13:00:00+04:00"
+  },
+  {
+   "date": "2027-01-03",
+   "channel": "instagram",
+   "type": "story",
+   "pillar": "tech & science news",
+   "format": "tonight question teaser",
+   "topic": "QWERTY reel teaser (links article why-are-keyboards-qwerty)",
+   "buffer_id": "6b38dbec5491fab350ac9a61",
+   "dueAt": "2027-01-03T18:00:00+04:00"
+  },
+  {
+   "date": "2027-01-03",
+   "channel": "instagram",
+   "type": "reel",
+   "platform": "instagram",
+   "slug": "2027-01-03-why-keyboards-qwerty",
+   "pillar": "tech & science news",
+   "format": "POV mini story",
+   "scene_kinds": [
+    "media",
+    "talk",
+    "compare",
+    "stat",
+    "text"
+   ],
+   "theme": "violet",
+   "cover": {
+    "layout": "photo",
+    "palette": "cream"
+   },
+   "search_phrase": "why are keyboards QWERTY",
+   "music": {
+    "bpm": 112,
+    "progression": 1,
+    "semitones": 1
+   },
+   "hook_type": "question",
+   "opening": "question over real photo (cold open, no greeting)",
+   "ending": "loop to the opening + send to a friend",
+   "topic": "why-keyboards-qwerty (telegraph operators; American Morse Z vs S-E; 14 years of changes 1868-1882; no proof of slow-down design; article why-are-keyboards-qwerty)",
+   "intro": null,
+   "media_credits": [
+    "Image: Ralph Steiner / Clarence H. White School of Photography, Wikimedia Commons, public domain"
+   ],
+   "voice_engine": "chatterbox-turbo",
+   "buffer_id": "6b38dbec85d68a419cbd5aa7",
+   "dueAt": "2027-01-03T20:00:00+04:00"
   }
  ],
  "greetings": [
@@ -1753,6 +1791,30 @@
    "topic": "week-in-tech (Coinbase $80M bug, Zoho breach, Starcloud 88,000 satellites, California browser opt-out law) (X)",
    "pillar": "tech & science news",
    "hook": "question"
+  },
+  {
+   "date": "2027-01-03",
+   "topic": "back-tap-iphone (Settings > Accessibility > Touch > Back Tap > Double Tap > Screenshot; iPhone 8+, iOS 14+)",
+   "pillar": "smart tech habits",
+   "hook": "question (surprise)"
+  },
+  {
+   "date": "2027-01-03",
+   "topic": "why-keyboards-qwerty (telegraph operators; American Morse Z vs S-E; 14 years of changes 1868-1882; no proof of slow-down design; article why-are-keyboards-qwerty)",
+   "pillar": "tech & science news",
+   "hook": "question"
+  },
+  {
+   "date": "2027-01-03",
+   "topic": "QWERTY reel teaser (links article why-are-keyboards-qwerty)",
+   "pillar": "tech & science news",
+   "hook": ""
+  },
+  {
+   "date": "2027-01-03",
+   "topic": "pixel-11-price-increase (X)",
+   "pillar": "tech & science news",
+   "hook": "surprising number"
   }
  ],
  "videos": [
@@ -2427,6 +2489,61 @@
    ],
    "search_phrase": "Google Calendar booking page",
    "hook_type": "mistake (question)"
+  },
+  {
+   "date": "2027-01-03",
+   "platform": "tiktok",
+   "slug": "2027-01-03-tt-back-tap-iphone",
+   "format": "before/after",
+   "scene_kinds": [
+    "media",
+    "compare",
+    "media",
+    "quiz"
+   ],
+   "theme": "emerald",
+   "music": {
+    "bpm": 108,
+    "progression": 0,
+    "semitones": 2
+   },
+   "cover": {
+    "layout": "split",
+    "palette": "violet"
+   },
+   "opening": "surprise question over real screen (cold open, 7 words)",
+   "ending": "question to the comments",
+   "media_credits": [
+    "Screen: support.apple.com"
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "platform": "instagram",
+   "slug": "2027-01-03-why-keyboards-qwerty",
+   "format": "POV mini story",
+   "scene_kinds": [
+    "media",
+    "talk",
+    "compare",
+    "stat",
+    "text"
+   ],
+   "theme": "violet",
+   "music": {
+    "bpm": 112,
+    "progression": 1,
+    "semitones": 1
+   },
+   "cover": {
+    "layout": "photo",
+    "palette": "cream"
+   },
+   "opening": "question over real photo (cold open, no greeting)",
+   "ending": "loop to the opening + send to a friend",
+   "media_credits": [
+    "Image: Ralph Steiner / Clarence H. White School of Photography, Wikimedia Commons, public domain"
+   ]
   }
  ]
 }
