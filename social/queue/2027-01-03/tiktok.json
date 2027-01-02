@@ -1,0 +1,101 @@
+{
+ "type": "reel",
+ "platform": "tiktok",
+ "slug": "2027-01-03-tt-back-tap-iphone",
+ "intro": false,
+ "theme": "emerald",
+ "music": {
+  "bpm": 108,
+  "progression": 0,
+  "semitones": 2
+ },
+ "cover": {
+  "title": "Your iPhone's back is a *button*",
+  "face": "wow",
+  "move": "point",
+  "layout": "split",
+  "palette": "violet",
+  "badge": "IPHONE TIP"
+ },
+ "scenes": [
+  {
+   "kind": "media",
+   "gadi": "right",
+   "media": {
+    "source": "screen",
+    "url": "https://support.apple.com/111772",
+    "device": "mobile",
+    "label": "support.apple.com"
+   },
+   "say": [
+    {
+     "t": "Wait. Your iPhone's *back* is a button?",
+     "emo": "surprised"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "left": {
+    "label": "Before",
+    "text": "Two buttons, one hand, missed it"
+   },
+   "right": {
+    "label": "After",
+    "text": "Tap the back twice"
+   },
+   "at": 0.45,
+   "say": [
+    {
+     "t": "It's called *Back Tap*.",
+     "emo": "excited"
+    },
+    {
+     "t": "Tap the back twice, and boom, a screenshot!",
+     "emo": "playful"
+    }
+   ]
+  },
+  {
+   "kind": "media",
+   "gadi": "left",
+   "title": "Settings > Accessibility > Touch > Back Tap",
+   "media": {
+    "source": "screen",
+    "url": "https://support.apple.com/111772",
+    "device": "mobile",
+    "label": "support.apple.com"
+   },
+   "say": [
+    {
+     "t": "Open Settings, then Accessibility, then Touch.",
+     "emo": "firm"
+    },
+    {
+     "t": "Tap Back Tap, pick Double Tap, choose *Screenshot*.",
+     "emo": "neutral"
+    }
+   ]
+  },
+  {
+   "kind": "quiz",
+   "question": "Triple tap could open...",
+   "options": [
+    "Control Center",
+    "Nothing at all"
+   ],
+   "answer": 0,
+   "at": 0.35,
+   "say": [
+    {
+     "t": "Triple tap gets its own *shortcut* too.",
+     "emo": "excited"
+    },
+    {
+     "t": "What would you put on yours?",
+     "emo": "playful"
+    }
+   ]
+  }
+ ]
+}

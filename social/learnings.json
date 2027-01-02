@@ -1,6 +1,10 @@
 {
  "insights": [
   {
+   "date": "2027-01-02",
+   "text": "Buffer metrics refreshed 2 Jan: TikTok 22 Dec 247 views, 1.28 s avg watch; 23 Dec 133 views, 1.16 s; 24 Dec 155 views, 1.28 s. IG reel 22 Dec still best (294 views, 225 reach, 3 saves, 2 shares, 3.5 s). Owner-published posts from 25 Dec on still show no numbers in Buffer, so the mistake-line hook test (26-28 Dec) stays open and unjudged; the owner can read those in TikTok Studio. Applied 3 Jan: a practical iPhone how-to on TikTok (Back Tap screenshot, before/after format, surprise-question hook over the real Apple help screen; not counted in the test) and a tech-history reel on IG (why keyboards are QWERTY, POV mini story over stock footage, from the sourced article) to test a non-how-to topic for shares."
+  },
+  {
    "date": "2027-01-01",
    "text": "Buffer metrics (refreshed 1 Jan): owner-published TikToks 22 Dec 247 views, avg watch now reads 1.28 s (was 1.64 s); 23 Dec 133 views, 1.59 s; 24 Dec 154 views, 1.28 s. IG reel 22 Dec still best (294 views, 225 reach, 3 saves, 2 shares, 3.5 s). Posts from 25 Dec on still show no numbers, so the mistake-line hook test (26-28 Dec) stays open and unjudged; the owner can read those three in TikTok Studio. Applied 2 Jan: a practical iPhone how-to on TikTok (see Wi-Fi password, POV mini story, real Apple help screen first; not counted in the test) and the underused career pillar on IG (Google Calendar booking page for freelancers, mistake-and-fix, cold open)."
   },
@@ -115,10 +119,6 @@
   {
    "date": "2026-12-13",
    "text": "IG reel 12 Dec (phone storage, numbered promise): 65 views, 49 reach, 3 saves, 1 share, 3.02 s avg: best save rate so far (~6% of reach). Battery reel (10 Dec) settled at 240 views, 197 reach, 7 shares, 3 saves. Applied 14 Dec: best-saved/shared topic (battery myths) repeated as a carousel with all verdicts; device care stays the strongest pillar."
-  },
-  {
-   "date": "2026-12-13",
-   "text": "X 10-13 Dec: 0-1 impressions per post, 0 clicks (incl. the 12 Dec recap and 13 Dec Gallup stat). Still distribution, not copy; owner should check the X account. Stories: 6-15 views, 1-3 reactions."
   }
  ]
 }

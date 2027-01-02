@@ -1,0 +1,112 @@
+{
+ "type": "reel",
+ "platform": "instagram",
+ "slug": "2027-01-03-why-keyboards-qwerty",
+ "intro": false,
+ "theme": "violet",
+ "music": {
+  "bpm": 112,
+  "progression": 1,
+  "semitones": 1
+ },
+ "cover": {
+  "title": "Your keyboard was built for *Morse*",
+  "face": "wink",
+  "move": "point",
+  "layout": "photo",
+  "palette": "cream",
+  "badge": "TECH HISTORY"
+ },
+ "scenes": [
+  {
+   "kind": "media",
+   "gadi": "right",
+   "media": {
+    "source": "stock",
+    "query": "vintage typewriter typing close up",
+    "kind": "video"
+   },
+   "say": [
+    {
+     "t": "Why is your *keyboard* so weird?",
+     "emo": "surprised"
+    },
+    {
+     "t": "Blame the telegraph!",
+     "emo": "playful"
+    }
+   ]
+  },
+  {
+   "kind": "talk",
+   "title": "POV: telegraph office, 1870s",
+   "say": [
+    {
+     "t": "Picture this. You're a telegraph operator.",
+     "emo": "warm"
+    },
+    {
+     "t": "Morse code is clicking in fast, and you type every *word*.",
+     "emo": "excited"
+    }
+   ]
+  },
+  {
+   "kind": "compare",
+   "left": {
+    "label": "Old Morse: Z",
+    "text": "Sounds like S then E"
+   },
+   "right": {
+    "label": "The keys",
+    "text": "S sits between Z and E"
+   },
+   "at": 0.5,
+   "say": [
+    {
+     "t": "Problem! In old American Morse, a Z sounded like S then E.",
+     "emo": "surprised"
+    },
+    {
+     "t": "So S landed right between Z and *E*.",
+     "emo": "firm"
+    }
+   ]
+  },
+  {
+   "kind": "stat",
+   "value": "14",
+   "label": "years of fixes, 1868 to 1882",
+   "source": "Yasuoka & Yasuoka, Kyoto University",
+   "say": [
+    {
+     "t": "The layout kept changing for *fourteen* years.",
+     "emo": "neutral"
+    },
+    {
+     "t": "The famous jam story? Nobody found proof.",
+     "emo": "thinking"
+    }
+   ]
+  },
+  {
+   "kind": "text",
+   "headline": [
+    "Weird?",
+    "Nope.",
+    "Just old."
+   ],
+   "stamp": "OLD",
+   "say": [
+    {
+     "t": "So is it weird? Nope. It's just *old* tech.",
+     "emo": "playful"
+    },
+    {
+     "t": "Send this to your fastest typing friend!",
+     "emo": "warm"
+    }
+   ]
+  }
+ ]
+}
