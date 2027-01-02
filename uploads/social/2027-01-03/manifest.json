@@ -9,7 +9,7 @@
    ],
    "ok": true,
    "platform": "instagram",
-   "seconds": 32.33,
+   "seconds": 33.62,
    "scene_kinds": [
     "media",
     "talk",
@@ -19,13 +19,22 @@
    ],
    "theme": "violet",
    "cover": {
-    "layout": "bold",
+    "layout": "photo",
     "palette": "cream"
    },
-   "credits": [],
-   "warnings": [
-    "scene 0 (media): media skipped: no licensed media found (pexels: no API key; pixabay: no licensed match; commons: no licensed match)"
+   "credits": [
+    {
+     "library": "Wikimedia Commons",
+     "author": "Steiner, Ralph, 1899-1986, photographer; Clarence H. White School of Photography",
+     "page_url": "https://commons.wikimedia.org/wiki/File:Typewriter_keys_LCCN2004666344.jpg",
+     "license": "Public domain",
+     "license_url": "",
+     "attribution_required": false,
+     "text": "Image: Steiner, Ralph, 1899-1986, photographer; Clarence H. White School of Photography / Wikimedia Commons, Public domain",
+     "scene": 0
+    }
    ],
+   "warnings": [],
    "voice_engine": {
     "engine": "chatterbox-turbo",
     "takes": {
@@ -44,30 +53,30 @@
       "tries": 1,
       "seconds": 7.84
      },
-     "t0a0c3fb9fe7e": {
-      "wer": 0.143,
+     "tc8436f44288c": {
+      "wer": 0.062,
       "tries": 1,
-      "seconds": 5.6
+      "seconds": 6.04
      },
-     "t03d6a848c895": {
-      "wer": 0.0,
+     "tb08c79755d91": {
+      "wer": 0.125,
       "tries": 1,
-      "seconds": 4.8
+      "seconds": 5.24
      }
     }
    },
    "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-03/2027-01-03-why-keyboards-qwerty-frames.jpg",
    "qa": {
-    "word_error_rate": 0.092,
-    "voice_over_music_db": 17.6,
+    "word_error_rate": 0.051,
+    "voice_over_music_db": 16.5,
     "clipping_samples": 0,
-    "transcript_heard": "why is your keyboard so weird blame the telegraph picture this you're a telegraph operator morse code is clicking and fast and you type every word problem in old american morse a z sounded like s then e so s landed right between z and e the layout kept changing for 14 years the famous gem story nobody thumbproof so is it weird no it's just old tack send this to your fastest typing friend",
-    "median_words_per_sec": 3.31,
+    "transcript_heard": "why is your keyboard so weird blame the telegraph picture this you're a telegraph operator morse code is clicking and fast and you type every word problem in old american morse a z sounded like s then e so s landed right between z and e the layout kept changing for 14 years built to slow typists down nobody has found proof so is it weird nope it's just really old semis to your fastest typing friend",
+    "median_words_per_sec": 3.27,
     "speech_rules": {
      "pauses": "0/0",
      "unexpected_pauses": 0,
-     "emphasis": "2/4",
-     "yes_no_questions_rising": "2/2",
+     "emphasis": "4/5",
+     "yes_no_questions_rising": "1/1",
      "engine": "natural (emphasis and planned pauses are reported, not gated)",
      "ok": true
     }
@@ -147,7 +156,7 @@
    "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-03/2027-01-03-tt-back-tap-iphone-frames.jpg",
    "qa": {
     "word_error_rate": 0.022,
-    "voice_over_music_db": 15.5,
+    "voice_over_music_db": 15.4,
     "clipping_samples": 0,
     "transcript_heard": "wait your iphone's back is a button it's called back tap tap the back twice and boom a screenshot open settings then accessibility then touch tap back tap pick double tap two screenshot triple tap gets its own shortcut too what would you put on yours",
     "median_words_per_sec": 3.17,
