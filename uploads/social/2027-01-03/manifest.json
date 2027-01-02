@@ -1,0 +1,165 @@
+{
+ "date": "2027-01-03",
+ "items": {
+  "2027-01-03-why-keyboards-qwerty": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-03/2027-01-03-why-keyboards-qwerty.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-03/2027-01-03-why-keyboards-qwerty-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "instagram",
+   "seconds": 32.33,
+   "scene_kinds": [
+    "media",
+    "talk",
+    "compare",
+    "stat",
+    "text"
+   ],
+   "theme": "violet",
+   "cover": {
+    "layout": "bold",
+    "palette": "cream"
+   },
+   "credits": [],
+   "warnings": [
+    "scene 0 (media): media skipped: no licensed media found (pexels: no API key; pixabay: no licensed match; commons: no licensed match)"
+   ],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t9eec710cbf03": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.24
+     },
+     "tad910f64d51b": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 6.52
+     },
+     "t397b8141f3dd": {
+      "wer": 0.05,
+      "tries": 1,
+      "seconds": 7.84
+     },
+     "t0a0c3fb9fe7e": {
+      "wer": 0.143,
+      "tries": 1,
+      "seconds": 5.6
+     },
+     "t03d6a848c895": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 4.8
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-03/2027-01-03-why-keyboards-qwerty-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.092,
+    "voice_over_music_db": 17.6,
+    "clipping_samples": 0,
+    "transcript_heard": "why is your keyboard so weird blame the telegraph picture this you're a telegraph operator morse code is clicking and fast and you type every word problem in old american morse a z sounded like s then e so s landed right between z and e the layout kept changing for 14 years the famous gem story nobody thumbproof so is it weird no it's just old tack send this to your fastest typing friend",
+    "median_words_per_sec": 3.31,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "2/4",
+     "yes_no_questions_rising": "2/2",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  },
+  "2027-01-03-story": {
+   "type": "story",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-03/2027-01-03-story.jpg"
+   ],
+   "ok": true
+  },
+  "2027-01-03-tt-back-tap-iphone": {
+   "type": "reel",
+   "files": [
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-03/2027-01-03-tt-back-tap-iphone.mp4",
+    "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-03/2027-01-03-tt-back-tap-iphone-cover.jpg"
+   ],
+   "ok": true,
+   "platform": "tiktok",
+   "seconds": 19.61,
+   "scene_kinds": [
+    "media",
+    "compare",
+    "media",
+    "quiz"
+   ],
+   "theme": "emerald",
+   "cover": {
+    "layout": "split",
+    "palette": "violet"
+   },
+   "credits": [
+    {
+     "library": "screenshot",
+     "page_url": "https://support.apple.com/111772",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.apple.com",
+     "scene": 0
+    },
+    {
+     "library": "screenshot",
+     "page_url": "https://support.apple.com/111772",
+     "license": "screenshot of the product's public page, shown while discussing it",
+     "attribution_required": false,
+     "text": "support.apple.com",
+     "scene": 2
+    }
+   ],
+   "warnings": [],
+   "voice_engine": {
+    "engine": "chatterbox-turbo",
+    "takes": {
+     "t5660e76015ab": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 2.2
+     },
+     "tf0326729c901": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 4.36
+     },
+     "tae7c5a57fe5b": {
+      "wer": 0.071,
+      "tries": 1,
+      "seconds": 7.2
+     },
+     "tddcb00c86501": {
+      "wer": 0.0,
+      "tries": 1,
+      "seconds": 3.84
+     }
+    }
+   },
+   "frames": "https://gadimel.github.io/gadi-studio/uploads/social/2027-01-03/2027-01-03-tt-back-tap-iphone-frames.jpg",
+   "qa": {
+    "word_error_rate": 0.022,
+    "voice_over_music_db": 15.5,
+    "clipping_samples": 0,
+    "transcript_heard": "wait your iphone's back is a button it's called back tap tap the back twice and boom a screenshot open settings then accessibility then touch tap back tap pick double tap two screenshot triple tap gets its own shortcut too what would you put on yours",
+    "median_words_per_sec": 3.17,
+    "speech_rules": {
+     "pauses": "0/0",
+     "unexpected_pauses": 0,
+     "emphasis": "2/3",
+     "yes_no_questions_rising": "1/1",
+     "engine": "natural (emphasis and planned pauses are reported, not gated)",
+     "ok": true
+    }
+   }
+  }
+ }
+}
