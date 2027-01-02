@@ -19,22 +19,13 @@
    ],
    "theme": "violet",
    "cover": {
-    "layout": "photo",
+    "layout": "bold",
     "palette": "cream"
    },
-   "credits": [
-    {
-     "library": "Wikimedia Commons",
-     "author": "Steiner, Ralph, 1899-1986, photographer; Clarence H. White School of Photography",
-     "page_url": "https://commons.wikimedia.org/wiki/File:Typewriter_keys_LCCN2004666344.jpg",
-     "license": "Public domain",
-     "license_url": "",
-     "attribution_required": false,
-     "text": "Image: Steiner, Ralph, 1899-1986, photographer; Clarence H. White School of Photography / Wikimedia Commons, Public domain",
-     "scene": 0
-    }
+   "credits": [],
+   "warnings": [
+    "scene 0 (media): media skipped: no licensed media found (pexels: no API key; pixabay: no licensed match; commons: no licensed match)"
    ],
-   "warnings": [],
    "voice_engine": {
     "engine": "chatterbox-turbo",
     "takes": {
