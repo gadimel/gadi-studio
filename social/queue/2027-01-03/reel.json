@@ -23,8 +23,8 @@
    "gadi": "right",
    "media": {
     "source": "stock",
-    "query": "vintage typewriter typing close up",
-    "kind": "video"
+    "query": "typewriter keys",
+    "kind": "photo"
    },
    "say": [
     {
@@ -84,7 +84,7 @@
      "emo": "neutral"
     },
     {
-     "t": "The famous jam story? Nobody found proof.",
+     "t": "Built to slow typists down? Nobody has found *proof*.",
      "emo": "thinking"
     }
    ]
@@ -99,7 +99,7 @@
    "stamp": "OLD",
    "say": [
     {
-     "t": "So is it weird? Nope. It's just *old* tech.",
+     "t": "So is it weird? Nope. It's just really *old*!",
      "emo": "playful"
     },
     {
